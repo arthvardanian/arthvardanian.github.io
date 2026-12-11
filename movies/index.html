@@ -354,7 +354,7 @@ $('#kSave').addEventListener('click',async()=>{
  $('#kMsg').textContent='Checking…';
  try{await tmdb('/configuration');$('#kMsg').textContent='✓ Connected to TMDB';render();
   // fill in posters for films saved without one
-  for(const m of movies.filter(m=>!m.tmdb)){try{const r=await search(m.title);const hit=r.find(x=>m.year&&parseInt(x.release_date,10)===m.year)||r[0];if(hit){const d=await details(hit.id);Object.assign(m,{...d,title:m.title||d.title,year:m.year||d.year,genre:m.genre||d.genre,director:m.director||d.director});save();render()}}catch(e){}}
+  fillMissing();
  }catch(e){$('#kMsg').textContent=e.message==='badkey'?'That key doesn’t work — check you copied all of it.':'Couldn’t reach TMDB right now.'}
 });
 function dl(n){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(movies,null,1)],{type:'application/json'}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
@@ -368,9 +368,13 @@ $('#imp').addEventListener('change',async e=>{
  try{
   const data=JSON.parse(await f.text());if(!Array.isArray(data))throw 0;
   const added=merge(data);
-  save();render();closeAll();toast(`Restored ${added} film${added===1?'':'s'}`);
+  save();render();closeAll();toast(`Restored ${added} film${added===1?'':'s'}`);fillMissing();
  }catch(err){toast('That file isn’t a films backup')}
 });
+async function fillMissing(){
+ if(!cfg.key)return;
+ for(const m of movies.filter(m=>!m.tmdb&&!m.tried)){m.tried=1;try{const r=await search(m.title);const hit=r.find(x=>m.year&&parseInt(x.release_date,10)===m.year)||r[0];if(hit){const d=await details(hit.id);Object.assign(m,{...d,title:d.title||m.title,year:m.year||d.year,genre:m.genre||d.genre,director:m.director||d.director})}}catch(e){}save();render()}
+}
 function merge(data){
   let added=0;
   for(const x of data){if(!x||typeof x.title!=='string')continue;
