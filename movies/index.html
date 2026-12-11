@@ -45,6 +45,11 @@ h1{font-size:clamp(44px,8vw,84px)}
 .sugg b{display:block;line-height:1.25}
 .sugg small{color:var(--mute)}
 .sugg .msg{padding:14px 16px;color:var(--mute)}
+ .tabs{display:flex;gap:6px;margin-top:18px}
+.tabs button{min-height:44px;padding:0 20px;border-radius:999px;border:2px solid #1a0d0a;background:none;font-weight:700;font-size:16px;color:#1a0d0a}
+.tabs button.on{background:#1a0d0a;color:#fff}
+body.fy .stats,body.fy .bar,body.fy main{display:none}
+body:not(.fy) #fy{display:none}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:22px;border-radius:14px;overflow:hidden}
 .stat{background:#ff6a57;padding:12px 16px}
 .stat b{display:block;font:900 clamp(30px,5vw,46px)/1 "Big Shoulders Display",sans-serif;overflow-wrap:anywhere}
@@ -65,6 +70,7 @@ h1{font-size:clamp(44px,8vw,84px)}
    </form>
    <div class="sugg" id="sugg" role="listbox"></div>
   </div>
+  <nav class="tabs" id="tabs"><button data-v="films" class="on">My films</button><button data-v="foryou">For you</button></nav>
   <div class="stats">
    <div class="stat"><b id="sTotal">0</b><span>films seen</span></div>
    <div class="stat"><b id="sYear">0</b><span id="sYearL">this year</span></div>
@@ -152,6 +158,37 @@ ol.how{margin:0;padding-left:20px;font-size:15px}
 .toast button{background:var(--acc);border:0;border-radius:999px;min-height:40px;padding:0 16px;font-weight:700;color:#1a0d0a}
 </style>
 
+<style>
+#fy{padding:28px 0 60px}
+#fy h2{font-size:clamp(30px,4vw,42px);margin:0 0 4px}
+#fy .lead{color:var(--mute);margin:0 0 16px;max-width:70ch}
+.fysec{margin-bottom:44px}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.rec{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px}
+.rec .poster{padding:0;box-shadow:none;border-radius:8px}
+.rec h3{margin:0;font-size:16px;line-height:1.25}
+.rec h3 span{color:var(--mute);font-weight:400}
+.rec p{margin:6px 0;font-size:14px;line-height:1.45}
+.rec .because{color:var(--mute);font-size:13px}
+.rec .acts{gap:6px;margin-top:8px}
+.rec .acts .btn{min-height:36px;padding:0 12px;font-size:13px}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--bg);background:var(--star);border-radius:999px;padding:1px 8px;margin-top:4px}
+.hrow{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.hrow .card{flex:0 0 150px;scroll-snap-align:start}
+.hrow .card .btn{min-height:34px;font-size:13px;padding:0 10px;margin-top:4px}
+.fymsg{color:var(--mute);font-size:15px}
+body.visitor .owner-only{display:none}
+</style>
+<section id="fy"><div class="wrap">
+ <div class="fysec">
+  <h2>Claude’s picks for you</h2>
+  <p class="lead">Chosen from what you rated 9 and 10: crime thrillers with twists, mind-bending sci-fi, Ghibli, shonen anime and big prestige series.</p>
+  <div class="chips" id="rChips" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"></div>
+  <div class="rgrid" id="recs"></div>
+ </div>
+ <div id="auto"></div>
+</div></section>
+
 <div class="veil" id="eVeil">
  <form class="dlg" id="eForm" autocomplete="off">
   <div class="ehead"><div class="poster" id="ePoster"></div><h2 id="eH">Edit film</h2></div>
@@ -221,7 +258,7 @@ movies.forEach(m=>{if(!m.kp&&/^kp\d+$/.test(m.id||''))m.kp=+m.id.slice(2)});
 const TYPES=[['all','All'],['movie','Movies'],['series','Series'],['anime','Anime'],['cartoon','Cartoons'],['documentary','Documentaries'],['short','Shorts']];
 const tl=m=>m.types||[];
 const isType=(m,t)=>t==='all'||(t==='movie'?!['series','anime','cartoon','documentary','short'].some(x=>tl(m).includes(x)):tl(m).includes(t));
-let curType=location.hash.slice(1)||'all';if(!TYPES.some(x=>x[0]===curType))curType='all';
+let curType=location.hash.slice(1)||'all';if(curType==='for-you')curType='all';if(!TYPES.some(x=>x[0]===curType))curType='all';
 const typesFrom=(genres,lang,tv)=>{const g=(genres||[]).map(x=>x.name||x);const t=[];if(tv)t.push('series');const an=g.includes('Animation')||g.includes('мультфильм');if(an)t.push(lang==='ja'?'anime':'cartoon');if(g.includes('Documentary')||g.includes('документальный'))t.push('documentary');return t};
 const save=()=>store.set('films.v1',movies);
 const hue=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))%360;return h};
@@ -362,6 +399,66 @@ $('#grid').addEventListener('click',e=>{
 $('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;curType=b.dataset.t;history.replaceState(null,'',curType==='all'?location.pathname:'#'+curType);render()});
 ['#q','#fGenre','#fSeen','#fRel','#sort'].forEach(s=>$(s).addEventListener('input',render));
 
+/* ---------- for you ---------- */
+let recs=[],rType='all';const hidden=new Set(store.get('films.hide',[]));
+const seenKp=()=>new Set(movies.map(m=>+m.kp).filter(Boolean));
+const seenTmdb=()=>new Set(movies.map(m=>String(m.tmdb||'')).filter(Boolean));
+const seenTY=()=>new Set(movies.map(m=>(m.title||'').toLowerCase()+'|'+(m.year||'')));
+function kpPoster(kp,t){return `<div class="poster" style="background:hsl(${hue(t)} 45% 30%)"><img src="https://st.kp.yandex.net/images/film_iphone/iphone360_${+kp}.jpg" alt="" loading="lazy" onerror="this.remove()"></div>`}
+function drawRecs(){
+ const sk=seenKp();const list=recs.filter(x=>!sk.has(+x.kp)&&!hidden.has(+x.kp));
+ const tk=[['all','All'],['movie','Movies'],['series','Series'],['anime','Anime'],['cartoon','Cartoons']];
+ $('#rChips').innerHTML=tk.map(([k,l])=>{const n=list.filter(x=>k==='all'||x.type===k).length;return n?`<button class="chip${k===rType?' on':''}" data-rt="${k}">${l}<span>${n}</span></button>`:''}).join('');
+ const sh=list.filter(x=>rType==='all'||x.type===rType);
+ $('#recs').innerHTML=sh.length?sh.map(x=>`<div class="rec">${kpPoster(x.kp,x.title)}<div>
+  <h3>${esc(x.title)} <span>(${esc(x.year)})</span></h3><span class="tag">${esc({movie:'Movie',series:'Series',anime:'Anime',cartoon:'Animation'}[x.type]||'')}</span>
+  <p>${esc(x.reason)}</p>${x.why?.length?`<div class="because">Because you loved ${x.why.map(esc).join(' and ')}</div>`:''}
+  <div class="acts"><button class="btn owner-only" data-seen="${+x.kp}">I’ve seen it</button><button class="btn owner-only" data-hide="${+x.kp}">Not for me</button><a class="btn" href="https://www.kinopoisk.ru/film/${+x.kp}/" target="_blank" rel="noopener">Kinopoisk</a></div></div></div>`).join(''):'<p class="fymsg">You’ve gone through all my picks here. Nice!</p>';
+}
+$('#rChips').addEventListener('click',e=>{const b=e.target.closest('[data-rt]');if(b){rType=b.dataset.rt;drawRecs()}});
+$('#recs').addEventListener('click',e=>{
+ const s=e.target.closest('[data-seen]'),h=e.target.closest('[data-hide]');
+ if(h){hidden.add(+h.dataset.hide);store.set('films.hide',[...hidden]);drawRecs()}
+ if(s){const x=recs.find(r=>+r.kp===+s.dataset.seen);if(!x)return;
+  const m={id:'kp'+x.kp,kp:+x.kp,title:x.title,original:x.original||'',year:x.year,seenYear:thisYear,genre:'',director:'',poster:'',tmdb:null,types:x.type==='movie'?[]:x.type==='anime'?['anime']:x.type==='cartoon'?['cartoon']:['series'],rating:0,notes:'',added:Date.now()};
+  movies.push(m);save();render();drawRecs();openEdit(m);fillMissing();}
+});
+fetch('recs.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(d=>{recs=Array.isArray(d)?d:[];drawRecs()});
+
+/* automatic rows from TMDB (owner with key) */
+let autoDone=false;
+function tCard(x){const y=parseInt(x.release_date,10)||'';return `<div class="card">${x.poster_path?`<div class="poster"><img src="${IMG}w342${esc(x.poster_path)}" alt="" loading="lazy"><span class="badge">★ ${(+x.vote_average||0).toFixed(1)}</span></div>`:posterHTML({title:x.title,year:y})}
+ <div class="ttl">${esc(x.title)} <span>(${esc(y)})</span></div><button class="btn owner-only" data-tadd="${+x.id}">I’ve seen it</button></div>`}
+const tPool=new Map();
+function unseen(list){const st=seenTmdb(),ty=seenTY();return list.filter(x=>x.poster_path&&!st.has(String(x.id))&&!ty.has((x.title||'').toLowerCase()+'|'+(parseInt(x.release_date,10)||'')))}
+async function buildAuto(){
+ if(autoDone)return;const box=$('#auto');
+ if(visitor){box.innerHTML='';return}
+ if(!cfg.key){box.innerHTML='<div class="fysec"><h2>More for you</h2><p class="fymsg">Add your TMDB key in Settings to get automatic suggestions based on your favourite actors and your 10/10 films.</p></div>';return}
+ autoDone=true;
+ box.innerHTML='<div class="fysec"><h2>With the actors you watch most</h2><p class="fymsg" id="aMsg">Looking at the cast of your favourite films…</p><div id="aRows"></div></div><div class="fysec"><h2>Because you loved…</h2><div id="bRows"><p class="fymsg">Loading…</p></div></div>';
+ const ids=movies.filter(m=>m.rating>=8&&m.tmdb&&/^\d+$/.test(String(m.tmdb))).sort((a,b)=>b.rating-a.rating).slice(0,160);
+ const cache=store.get('films.cast',{});let i=0;
+ for(const m of ids){if(!cache[m.tmdb]){try{const c=await tmdb('/movie/'+m.tmdb+'/credits');cache[m.tmdb]=(c.cast||[]).slice(0,6).map(a=>[a.id,a.name])}catch(e){cache[m.tmdb]=[]}if(++i%10===0){$('#aMsg').textContent=`Looking at the cast of your favourite films… ${i} of ${ids.length}`;store.set('films.cast',cache)}}}
+ store.set('films.cast',cache);
+ const cnt=new Map();for(const m of ids)for(const [id,name] of cache[m.tmdb]||[]){const c=cnt.get(id)||{name,n:0};c.n++;cnt.set(id,c)}
+ const top=[...cnt.entries()].sort((a,b)=>b[1].n-a[1].n).slice(0,6);
+ $('#aMsg').textContent=top.length?'':'Not enough data yet: rate more films and open this page again.';
+ let html='';
+ for(const [id,{name,n}] of top){try{const c=await tmdb('/person/'+id+'/movie_credits');const l=unseen((c.cast||[]).filter(x=>x.vote_count>800&&x.vote_average>=6.8)).sort((a,b)=>b.vote_average-a.vote_average).slice(0,10);l.forEach(x=>tPool.set(x.id,x));if(l.length)html+=`<h3 style="margin:18px 0 8px">${esc(name)} <span style="color:var(--mute);font-weight:400;font-size:15px">· in ${n} of your favourites</span></h3><div class="hrow">${l.map(tCard).join('')}</div>`}catch(e){}}
+ $('#aRows').innerHTML=html;
+ const tens=movies.filter(m=>m.rating===10&&m.tmdb&&/^\d+$/.test(String(m.tmdb)));
+ const pick=tens.sort(()=>Math.random()-.5).slice(0,4);let bh='';
+ for(const m of pick){try{const c=await tmdb('/movie/'+m.tmdb+'/recommendations');const l=unseen(c.results||[]).filter(x=>x.vote_average>=6.5).slice(0,10);l.forEach(x=>tPool.set(x.id,x));if(l.length)bh+=`<h3 style="margin:18px 0 8px">${esc(m.title)} <span style="color:var(--mute);font-weight:400;font-size:15px">· you rated it 10</span></h3><div class="hrow">${l.map(tCard).join('')}</div>`}catch(e){}}
+ $('#bRows').innerHTML=bh||'<p class="fymsg">Rate a few films 10/10 to see suggestions here.</p>';
+}
+$('#auto').addEventListener('click',async e=>{const b=e.target.closest('[data-tadd]');if(!b)return;const x=tPool.get(+b.dataset.tadd);if(!x)return;
+ b.closest('.card').remove();
+ const m={id:newId(),title:x.title,original:x.original_title||'',year:parseInt(x.release_date,10)||null,seenYear:thisYear,genre:'',director:'',poster:x.poster_path||'',tmdb:x.id,types:[],rating:0,notes:'',added:Date.now()};
+ movies.push(m);save();render();openEdit(m);try{Object.assign(m,await details(x.id));save();render()}catch(e){}});
+function setView(v){document.body.classList.toggle('fy',v==='foryou');document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));if(v==='foryou'){drawRecs();buildAuto()}}
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;const v=b.dataset.v;history.replaceState(null,'',v==='foryou'?'#for-you':location.pathname+(curType!=='all'?'#'+curType:''));setView(v);window.scrollTo({top:0})});
+
 /* ---------- settings & backup ---------- */
 function openSettings(){$('#kInput').value=cfg.key;$('#lang').value=cfg.lang;$('#kMsg').textContent='';$('#sVeil').classList.add('on')}
 $('#setBtn').addEventListener('click',openSettings);
@@ -427,6 +524,7 @@ $('#qYear').value=store.get('films.qy','')||thisYear;
 let visitor=!movies.length&&!store.get('films.owner',false)&&!cfg.key;
 if(movies.length)store.set('films.owner',true);
 document.body.classList.toggle('visitor',visitor);
+if(location.hash==='#for-you')setTimeout(()=>setView('foryou'));
 render();
 fetch('films.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(data=>{
  if(!Array.isArray(data))data=[];

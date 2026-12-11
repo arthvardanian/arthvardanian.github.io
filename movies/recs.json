@@ -1,0 +1,494 @@
+[
+{
+"kp": 571,
+"title": "Heat",
+"original": "Схватка",
+"year": 1995,
+"type": "movie",
+"reason": "The crime epic behind half the heist films you love: Pacino vs De Niro, one legendary shootout.",
+"why": [
+"The Departed",
+"Gran Torino"
+]
+},
+{
+"kp": 817324,
+"title": "Sicario",
+"original": "Убийца",
+"year": 2015,
+"type": "movie",
+"reason": "Villeneuve again: tense, quiet and brutal, like Prisoners on the Mexican border.",
+"why": [
+"Prisoners",
+"Incendies"
+]
+},
+{
+"kp": 673910,
+"title": "Enemy",
+"original": "Враг",
+"year": 2013,
+"type": "movie",
+"reason": "Villeneuve and Gyllenhaal in a short, eerie puzzle you will want to rewatch.",
+"why": [
+"Prisoners",
+"Nightcrawler"
+]
+},
+{
+"kp": 589290,
+"title": "Blade Runner 2049",
+"original": "Бегущий по лезвию 2049",
+"year": 2017,
+"type": "movie",
+"reason": "Villeneuve’s sci-fi before Dune: huge, slow-burning and gorgeous.",
+"why": [
+"Dune: Part Two",
+"Interstellar"
+]
+},
+{
+"kp": 1435399,
+"title": "Decision to Leave",
+"original": "Решение уйти",
+"year": 2022,
+"type": "movie",
+"reason": "Park Chan-wook’s detective romance, Oldboy’s director at his most elegant.",
+"why": [
+"Oldeuboi",
+"Salinui chueok"
+]
+},
+{
+"kp": 851960,
+"title": "The Handmaiden",
+"original": "Служанка",
+"year": 2016,
+"type": "movie",
+"reason": "Park Chan-wook’s twisty con-artist thriller; it flips three times.",
+"why": [
+"Oldeuboi",
+"Gone Girl"
+]
+},
+{
+"kp": 497027,
+"title": "I Saw the Devil",
+"original": "Я видел дьявола",
+"year": 2010,
+"type": "movie",
+"reason": "A merciless Korean revenge thriller for when Oldboy wasn’t dark enough.",
+"why": [
+"Oldeuboi",
+"Celda 211"
+]
+},
+{
+"kp": 405704,
+"title": "The Chaser",
+"original": "Преследователь",
+"year": 2008,
+"type": "movie",
+"reason": "A one-night Korean manhunt; if Memories of Murder stuck with you, this will too.",
+"why": [
+"Salinui chueok",
+"Zodiac"
+]
+},
+{
+"kp": 410597,
+"title": "Mother",
+"original": "Мать",
+"year": 2009,
+"type": "movie",
+"reason": "Bong Joon-ho between Memories of Murder and Parasite: a mother turns detective.",
+"why": [
+"Gisaengchung",
+"Salinui chueok"
+]
+},
+{
+"kp": 6803,
+"title": "Children of Men",
+"original": "Дитя человеческое",
+"year": 2006,
+"type": "movie",
+"reason": "Grounded dystopia with jaw-dropping one-take scenes.",
+"why": [
+"V for Vendetta",
+"Gattaca"
+]
+},
+{
+"kp": 406671,
+"title": "Moon",
+"original": "Луна 2112",
+"year": 2009,
+"type": "movie",
+"reason": "A small, smart sci-fi with one man on the Moon. Pure Gattaca energy.",
+"why": [
+"Gattaca",
+"Interstellar"
+]
+},
+{
+"kp": 760829,
+"title": "Coherence",
+"original": "Связь",
+"year": 2012,
+"type": "movie",
+"reason": "Dinner party, comet, parallel realities. Made for fans of I Origins and Mr. Nobody.",
+"why": [
+"I Origins",
+"Mr. Nobody"
+]
+},
+{
+"kp": 3730,
+"title": "Mystic River",
+"original": "Таинственная река",
+"year": 2003,
+"type": "movie",
+"reason": "Eastwood directs a devastating Boston crime drama.",
+"why": [
+"Gran Torino",
+"Prisoners"
+]
+},
+{
+"kp": 104926,
+"title": "Gone Baby Gone",
+"original": "Прощай, детка, прощай",
+"year": 2007,
+"type": "movie",
+"reason": "A missing-child case with a moral gut-punch ending.",
+"why": [
+"Prisoners",
+"Gone Girl"
+]
+},
+{
+"kp": 47250,
+"title": "Layer Cake",
+"original": "Слоеный торт",
+"year": 2004,
+"type": "movie",
+"reason": "The London-gangster film from Guy Ritchie’s producer, with Daniel Craig.",
+"why": [
+"Snatch",
+"Lock, Stock and Two Smoking Barrels"
+]
+},
+{
+"kp": 439,
+"title": "City of God",
+"original": "Город бога",
+"year": 2002,
+"type": "movie",
+"reason": "A kinetic Rio crime saga: fast, funny and shocking.",
+"why": [
+"La haine",
+"Pulp Fiction"
+]
+},
+{
+"kp": 441,
+"title": "Princess Mononoke",
+"original": "Принцесса Мононоке",
+"year": 1997,
+"type": "anime",
+"reason": "The Ghibli epic you are missing next to Spirited Away and Howl.",
+"why": [
+"Sen to Chihiro no kamikakushi",
+"Howl no Ugoku Shiro"
+]
+},
+{
+"kp": 958722,
+"title": "Your Name",
+"original": "Твоё имя",
+"year": 2016,
+"type": "anime",
+"reason": "Body-swap romance with a twist; the most beloved anime film of the decade.",
+"why": [
+"Sen to Chihiro no kamikakushi",
+"About Time"
+]
+},
+{
+"kp": 8219,
+"title": "Grave of the Fireflies",
+"original": "Могила светлячков",
+"year": 1988,
+"type": "anime",
+"reason": "Ghibli’s war drama. Heartbreaking, have tissues ready.",
+"why": [
+"Tonari no Totoro",
+"La vita è bella"
+]
+},
+{
+"kp": 428003,
+"title": "The Secret in Their Eyes",
+"original": "Тайна в его глазах",
+"year": 2009,
+"type": "movie",
+"reason": "Oscar-winning Argentine crime mystery with a killer final scene.",
+"why": [
+"Incendies",
+"Prisoners"
+]
+},
+{
+"kp": 1263705,
+"title": "Another Round",
+"original": "Еще по одной",
+"year": 2020,
+"type": "movie",
+"reason": "Mads Mikkelsen and friends test a drinking theory. Funny, then wise.",
+"why": [
+"En man som heter Ove",
+"Intouchables"
+]
+},
+{
+"kp": 8350,
+"title": "Following",
+"original": "Преследование",
+"year": 1998,
+"type": "movie",
+"reason": "Nolan’s 70-minute debut, Memento’s little brother.",
+"why": [
+"Memento",
+"Inception"
+]
+},
+{
+"kp": 103733,
+"title": "Pan’s Labyrinth",
+"original": "Лабиринт Фавна",
+"year": 2006,
+"type": "movie",
+"reason": "Dark fairy tale in war-torn Spain from Guillermo del Toro.",
+"why": [
+"La vita è bella",
+"The Shape of Water"
+]
+},
+{
+"kp": 9617,
+"title": "Big Fish",
+"original": "Крупная рыба",
+"year": 2003,
+"type": "movie",
+"reason": "Tim Burton’s warm tall tale about a father, like Walter Mitty and Forrest Gump.",
+"why": [
+"The Secret Life of Walter Mitty",
+"Forrest Gump"
+]
+},
+{
+"kp": 767379,
+"title": "Fargo (series)",
+"original": "Фарго",
+"year": 2014,
+"type": "series",
+"reason": "You gave the Coen film a 9. The series is even better, every season a new crime.",
+"why": [
+"Fargo",
+"Breaking Bad"
+]
+},
+{
+"kp": 749374,
+"title": "Attack on Titan",
+"original": "Атака титанов",
+"year": 2013,
+"type": "anime",
+"reason": "The anime everyone points to after Vinland Saga and Demon Slayer.",
+"why": [
+"Vinland Saga",
+"Kimetsu no Yaiba"
+]
+},
+{
+"kp": 452838,
+"title": "Fullmetal Alchemist: Brotherhood",
+"original": "Стальной алхимик: Братство",
+"year": 2009,
+"type": "anime",
+"reason": "Often called the best anime ever made. Adventure with a big heart.",
+"why": [
+"Kimetsu no Yaiba",
+"Vinland Saga"
+]
+},
+{
+"kp": 5401195,
+"title": "Frieren: Beyond Journey’s End",
+"original": "Фрирен, провожающая в последний путь",
+"year": 2023,
+"type": "anime",
+"reason": "A calm, beautiful fantasy anime about what comes after the quest.",
+"why": [
+"Vinland Saga",
+"Howl no Ugoku Shiro"
+]
+},
+{
+"kp": 1381125,
+"title": "Jujutsu Kaisen",
+"original": "Магическая битва",
+"year": 2020,
+"type": "anime",
+"reason": "Same energy as Dandadan and Chainsaw Man: wild fights, great characters.",
+"why": [
+"Dandadan",
+"Chainsaw Man"
+]
+},
+{
+"kp": 4445150,
+"title": "Arcane",
+"original": "Аркейн",
+"year": 2021,
+"type": "cartoon",
+"reason": "Stunning animated drama; you don’t need to know the game.",
+"why": [
+"Love, Death & Robots",
+"Spider-Man: Into the Spider-Verse"
+]
+},
+{
+"kp": 2000102,
+"title": "Cyberpunk: Edgerunners",
+"original": "Киберпанк: Бегущие по краю",
+"year": 2022,
+"type": "anime",
+"reason": "Ten episodes, pure adrenaline, very emotional ending.",
+"why": [
+"Love, Death & Robots",
+"Altered Carbon"
+]
+},
+{
+"kp": 258582,
+"title": "Monster",
+"original": "Монстр",
+"year": 2004,
+"type": "anime",
+"reason": "A doctor hunts a killer he once saved. The anime for Death Note fans.",
+"why": [
+"Desu noto",
+"Zodiac"
+]
+},
+{
+"kp": 986788,
+"title": "Succession",
+"original": "Наследники",
+"year": 2018,
+"type": "series",
+"reason": "A family fighting over a media empire: sharp, savage and very funny.",
+"why": [
+"The Wolf of Wall Street",
+"Big Little Lies"
+]
+},
+{
+"kp": 972587,
+"title": "Barry",
+"original": "Барри",
+"year": 2018,
+"type": "series",
+"reason": "A hitman wants to be an actor. Dark comedy that turns into a great drama.",
+"why": [
+"Breaking Bad",
+"In Bruges"
+]
+},
+{
+"kp": 1045553,
+"title": "Ozark",
+"original": "Озарк",
+"year": 2017,
+"type": "series",
+"reason": "A money-laundering family drama, the closest thing to Breaking Bad.",
+"why": [
+"Breaking Bad",
+"Narcos"
+]
+},
+{
+"kp": 655800,
+"title": "Black Mirror",
+"original": "Чёрное зеркало",
+"year": 2011,
+"type": "series",
+"reason": "Standalone tech nightmares, each one a mini-movie.",
+"why": [
+"Dark",
+"Mr. Robot"
+]
+},
+{
+"kp": 402955,
+"title": "The Wire",
+"original": "Прослушка",
+"year": 2002,
+"type": "series",
+"reason": "The crime series critics rate above everything: Baltimore from every side.",
+"why": [
+"Narcos",
+"Breaking Bad"
+]
+},
+{
+"kp": 1331649,
+"title": "Slow Horses",
+"original": "Медленные лошади",
+"year": 2022,
+"type": "series",
+"reason": "Gary Oldman leads a team of failed spies. Witty, tense, addictive.",
+"why": [
+"Sherlock",
+"The Gentlemen"
+]
+},
+{
+"kp": 749562,
+"title": "Shōgun",
+"original": "Сёгун",
+"year": 2024,
+"type": "series",
+"reason": "Samurai politics in 1600 Japan, as epic as Game of Thrones.",
+"why": [
+"Game of Thrones",
+"Vinland Saga"
+]
+},
+{
+"kp": 4481731,
+"title": "The Bear",
+"original": "Медведь",
+"year": 2022,
+"type": "series",
+"reason": "A chef saves his family’s sandwich shop. Stressful in the best way.",
+"why": [
+"Whiplash",
+"How I Met Your Mother"
+]
+},
+{
+"kp": 1209850,
+"title": "Andor",
+"original": "Андор",
+"year": 2022,
+"type": "series",
+"reason": "Grown-up Star Wars: a spy thriller about how rebellions start.",
+"why": [
+"Game of Thrones",
+"Captain America: The Winter Soldier"
+]
+}
+]
