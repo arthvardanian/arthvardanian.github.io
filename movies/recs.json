@@ -9,6 +9,10 @@
 "why": [
 "The Departed",
 "Gran Torino"
+],
+"because": [
+"The Departed",
+"Gran Torino"
 ]
 },
 {
@@ -19,6 +23,10 @@
 "type": "movie",
 "reason": "Villeneuve again: tense, quiet and brutal, like Prisoners on the Mexican border.",
 "why": [
+"Prisoners",
+"Incendies"
+],
+"because": [
 "Prisoners",
 "Incendies"
 ]
@@ -33,6 +41,10 @@
 "why": [
 "Prisoners",
 "Nightcrawler"
+],
+"because": [
+"Prisoners",
+"Nightcrawler"
 ]
 },
 {
@@ -43,6 +55,10 @@
 "type": "movie",
 "reason": "Villeneuve’s sci-fi before Dune: huge, slow-burning and gorgeous.",
 "why": [
+"Dune: Part Two",
+"Interstellar"
+],
+"because": [
 "Dune: Part Two",
 "Interstellar"
 ]
@@ -57,6 +73,10 @@
 "why": [
 "Oldeuboi",
 "Salinui chueok"
+],
+"because": [
+"Oldboy",
+"Memories of Murder"
 ]
 },
 {
@@ -68,6 +88,10 @@
 "reason": "Park Chan-wook’s twisty con-artist thriller; it flips three times.",
 "why": [
 "Oldeuboi",
+"Gone Girl"
+],
+"because": [
+"Oldboy",
 "Gone Girl"
 ]
 },
@@ -81,6 +105,10 @@
 "why": [
 "Oldeuboi",
 "Celda 211"
+],
+"because": [
+"Oldboy",
+"Cell 211"
 ]
 },
 {
@@ -92,6 +120,10 @@
 "reason": "A one-night Korean manhunt; if Memories of Murder stuck with you, this will too.",
 "why": [
 "Salinui chueok",
+"Zodiac"
+],
+"because": [
+"Memories of Murder",
 "Zodiac"
 ]
 },
@@ -105,6 +137,10 @@
 "why": [
 "Gisaengchung",
 "Salinui chueok"
+],
+"because": [
+"Parasite",
+"Memories of Murder"
 ]
 },
 {
@@ -115,6 +151,10 @@
 "type": "movie",
 "reason": "Grounded dystopia with jaw-dropping one-take scenes.",
 "why": [
+"V for Vendetta",
+"Gattaca"
+],
+"because": [
 "V for Vendetta",
 "Gattaca"
 ]
@@ -129,6 +169,10 @@
 "why": [
 "Gattaca",
 "Interstellar"
+],
+"because": [
+"Gattaca",
+"Interstellar"
 ]
 },
 {
@@ -139,6 +183,10 @@
 "type": "movie",
 "reason": "Dinner party, comet, parallel realities. Made for fans of I Origins and Mr. Nobody.",
 "why": [
+"I Origins",
+"Mr. Nobody"
+],
+"because": [
 "I Origins",
 "Mr. Nobody"
 ]
@@ -153,6 +201,10 @@
 "why": [
 "Gran Torino",
 "Prisoners"
+],
+"because": [
+"Gran Torino",
+"Prisoners"
 ]
 },
 {
@@ -163,6 +215,10 @@
 "type": "movie",
 "reason": "A missing-child case with a moral gut-punch ending.",
 "why": [
+"Prisoners",
+"Gone Girl"
+],
+"because": [
 "Prisoners",
 "Gone Girl"
 ]
@@ -177,6 +233,10 @@
 "why": [
 "Snatch",
 "Lock, Stock and Two Smoking Barrels"
+],
+"because": [
+"Snatch",
+"Lock, Stock…"
 ]
 },
 {
@@ -187,6 +247,10 @@
 "type": "movie",
 "reason": "A kinetic Rio crime saga: fast, funny and shocking.",
 "why": [
+"La haine",
+"Pulp Fiction"
+],
+"because": [
 "La haine",
 "Pulp Fiction"
 ]
@@ -201,6 +265,10 @@
 "why": [
 "Sen to Chihiro no kamikakushi",
 "Howl no Ugoku Shiro"
+],
+"because": [
+"Spirited Away",
+"Howl's Moving Castle"
 ]
 },
 {
@@ -212,6 +280,10 @@
 "reason": "Body-swap romance with a twist; the most beloved anime film of the decade.",
 "why": [
 "Sen to Chihiro no kamikakushi",
+"About Time"
+],
+"because": [
+"Spirited Away",
 "About Time"
 ]
 },
@@ -225,6 +297,10 @@
 "why": [
 "Tonari no Totoro",
 "La vita è bella"
+],
+"because": [
+"My Neighbor Totoro",
+"Life Is Beautiful"
 ]
 },
 {
@@ -235,6 +311,10 @@
 "type": "movie",
 "reason": "Oscar-winning Argentine crime mystery with a killer final scene.",
 "why": [
+"Incendies",
+"Prisoners"
+],
+"because": [
 "Incendies",
 "Prisoners"
 ]
@@ -249,6 +329,10 @@
 "why": [
 "En man som heter Ove",
 "Intouchables"
+],
+"because": [
+"A Man Called Ove",
+"Intouchables"
 ]
 },
 {
@@ -259,6 +343,10 @@
 "type": "movie",
 "reason": "Nolan’s 70-minute debut, Memento’s little brother.",
 "why": [
+"Memento",
+"Inception"
+],
+"because": [
 "Memento",
 "Inception"
 ]
@@ -273,6 +361,10 @@
 "why": [
 "La vita è bella",
 "The Shape of Water"
+],
+"because": [
+"Life Is Beautiful",
+"The Shape of Water"
 ]
 },
 {
@@ -285,6 +377,10 @@
 "why": [
 "The Secret Life of Walter Mitty",
 "Forrest Gump"
+],
+"because": [
+"Walter Mitty",
+"Forrest Gump"
 ]
 },
 {
@@ -295,6 +391,10 @@
 "type": "series",
 "reason": "You gave the Coen film a 9. The series is even better, every season a new crime.",
 "why": [
+"Fargo",
+"Breaking Bad"
+],
+"because": [
 "Fargo",
 "Breaking Bad"
 ]
@@ -309,6 +409,10 @@
 "why": [
 "Vinland Saga",
 "Kimetsu no Yaiba"
+],
+"because": [
+"Vinland Saga",
+"Demon Slayer"
 ]
 },
 {
@@ -320,6 +424,10 @@
 "reason": "Often called the best anime ever made. Adventure with a big heart.",
 "why": [
 "Kimetsu no Yaiba",
+"Vinland Saga"
+],
+"because": [
+"Demon Slayer",
 "Vinland Saga"
 ]
 },
@@ -333,6 +441,10 @@
 "why": [
 "Vinland Saga",
 "Howl no Ugoku Shiro"
+],
+"because": [
+"Vinland Saga",
+"Howl's Moving Castle"
 ]
 },
 {
@@ -343,6 +455,10 @@
 "type": "anime",
 "reason": "Same energy as Dandadan and Chainsaw Man: wild fights, great characters.",
 "why": [
+"Dandadan",
+"Chainsaw Man"
+],
+"because": [
 "Dandadan",
 "Chainsaw Man"
 ]
@@ -357,6 +473,10 @@
 "why": [
 "Love, Death & Robots",
 "Spider-Man: Into the Spider-Verse"
+],
+"because": [
+"Love, Death & Robots",
+"Into the Spider-Verse"
 ]
 },
 {
@@ -367,6 +487,10 @@
 "type": "anime",
 "reason": "Ten episodes, pure adrenaline, very emotional ending.",
 "why": [
+"Love, Death & Robots",
+"Altered Carbon"
+],
+"because": [
 "Love, Death & Robots",
 "Altered Carbon"
 ]
@@ -381,6 +505,10 @@
 "why": [
 "Desu noto",
 "Zodiac"
+],
+"because": [
+"Death Note",
+"Zodiac"
 ]
 },
 {
@@ -391,6 +519,10 @@
 "type": "series",
 "reason": "A family fighting over a media empire: sharp, savage and very funny.",
 "why": [
+"The Wolf of Wall Street",
+"Big Little Lies"
+],
+"because": [
 "The Wolf of Wall Street",
 "Big Little Lies"
 ]
@@ -405,6 +537,10 @@
 "why": [
 "Breaking Bad",
 "In Bruges"
+],
+"because": [
+"Breaking Bad",
+"In Bruges"
 ]
 },
 {
@@ -415,6 +551,10 @@
 "type": "series",
 "reason": "A money-laundering family drama, the closest thing to Breaking Bad.",
 "why": [
+"Breaking Bad",
+"Narcos"
+],
+"because": [
 "Breaking Bad",
 "Narcos"
 ]
@@ -429,6 +569,10 @@
 "why": [
 "Dark",
 "Mr. Robot"
+],
+"because": [
+"Dark",
+"Mr. Robot"
 ]
 },
 {
@@ -439,6 +583,10 @@
 "type": "series",
 "reason": "The crime series critics rate above everything: Baltimore from every side.",
 "why": [
+"Narcos",
+"Breaking Bad"
+],
+"because": [
 "Narcos",
 "Breaking Bad"
 ]
@@ -453,6 +601,10 @@
 "why": [
 "Sherlock",
 "The Gentlemen"
+],
+"because": [
+"Sherlock",
+"The Gentlemen"
 ]
 },
 {
@@ -463,6 +615,10 @@
 "type": "series",
 "reason": "Samurai politics in 1600 Japan, as epic as Game of Thrones.",
 "why": [
+"Game of Thrones",
+"Vinland Saga"
+],
+"because": [
 "Game of Thrones",
 "Vinland Saga"
 ]
@@ -477,6 +633,10 @@
 "why": [
 "Whiplash",
 "How I Met Your Mother"
+],
+"because": [
+"Whiplash",
+"How I Met Your Mother"
 ]
 },
 {
@@ -489,6 +649,10 @@
 "why": [
 "Game of Thrones",
 "Captain America: The Winter Soldier"
+],
+"because": [
+"Game of Thrones",
+"The Winter Soldier"
 ]
 }
 ]

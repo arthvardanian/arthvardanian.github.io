@@ -159,36 +159,52 @@ ol.how{margin:0;padding-left:20px;font-size:15px}
 </style>
 
 <style>
-#fy{padding:28px 0 60px}
-#fy h2{font-size:clamp(30px,4vw,42px);margin:0 0 4px}
-#fy .lead{color:var(--mute);margin:0 0 16px;max-width:70ch}
-.fysec{margin-bottom:44px}
-.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
-.rec{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px}
-.rec .poster{padding:0;box-shadow:none;border-radius:8px}
-.rec h3{margin:0;font-size:16px;line-height:1.25}
-.rec h3 span{color:var(--mute);font-weight:400}
-.rec p{margin:6px 0;font-size:14px;line-height:1.45}
-.rec .because{color:var(--mute);font-size:13px}
-.rec .acts{gap:6px;margin-top:8px}
-.rec .acts .btn{min-height:36px;padding:0 12px;font-size:13px}
-.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--bg);background:var(--star);border-radius:999px;padding:1px 8px;margin-top:4px}
-.hrow{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+#fy{padding:24px 0 60px}
+.fyhead{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between;margin-bottom:6px}
+#fy h2{font-size:clamp(30px,4vw,42px);margin:0}
+#fy .lead{color:var(--mute);margin:6px 0 16px;max-width:70ch}
+.fysec{margin-bottom:48px}
+.fysec h3{font-size:20px;margin:22px 0 10px}
+.fysec h3 span{color:var(--mute);font-weight:400;font-size:15px}
+.rcard .why{font-size:13px;color:var(--mute);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.kind{position:absolute;left:8px;top:8px;background:#15101fe6;color:var(--ink);border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700}
+.hrow{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
 .hrow .card{flex:0 0 150px;scroll-snap-align:start}
-.hrow .card .btn{min-height:34px;font-size:13px;padding:0 10px;margin-top:4px}
 .fymsg{color:var(--mute);font-size:15px}
-body.visitor .owner-only{display:none}
+.surprise{background:var(--star);border-color:var(--star);color:#1a0d0a}
+.dhead{display:grid;grid-template-columns:140px minmax(0,1fr);gap:16px;align-items:start}
+.dhead .poster{padding:0;box-shadow:none}
+.dhead h2{font-size:32px!important}
+.dhead .sub2{color:var(--mute);font-size:15px;margin-top:4px}
+.dtext{font-size:16px;line-height:1.55;color:var(--ink)!important}
+.dbec{background:var(--bg);border-radius:12px;padding:10px 14px;font-size:15px}
+.dbec b{color:var(--star)}
+@media(max-width:480px){.dhead{grid-template-columns:100px minmax(0,1fr)}}
+body.visitor .owner-only{display:none!important}
 </style>
 <section id="fy"><div class="wrap">
  <div class="fysec">
-  <h2>Claude’s picks for you</h2>
-  <p class="lead">Chosen from what you rated 9 and 10: crime thrillers with twists, mind-bending sci-fi, Ghibli, shonen anime and big prestige series.</p>
-  <div class="chips" id="rChips" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"></div>
-  <div class="rgrid" id="recs"></div>
+  <div class="fyhead"><h2>Picked for you</h2><button class="btn surprise" id="surprise" type="button">🎲 Surprise me</button></div>
+  <p class="lead">Based on the films you rated 9 and 10. Tap a poster to see why I picked it.</p>
+  <div class="chips" id="rChips" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px"></div>
+  <div class="grid" id="recs"></div>
  </div>
  <div id="auto"></div>
 </div></section>
 
+<div class="veil" id="dVeil">
+ <div class="dlg">
+  <div class="dhead"><div id="dPoster"></div><div><h2 id="dTitle"></h2><div class="sub2" id="dSub"></div></div></div>
+  <p class="dtext" id="dText"></p>
+  <div class="dbec" id="dBec"></div>
+  <div class="acts">
+   <button class="btn pri owner-only" id="dSeen" type="button">✓ I’ve seen it</button>
+   <button class="btn owner-only" id="dHide" type="button">Not for me</button>
+   <a class="btn" id="dLink" target="_blank" rel="noopener">Open on Kinopoisk</a>
+   <button class="btn" data-close type="button">Close</button>
+  </div>
+ </div>
+</div>
 <div class="veil" id="eVeil">
  <form class="dlg" id="eForm" autocomplete="off">
   <div class="ehead"><div class="poster" id="ePoster"></div><h2 id="eH">Edit film</h2></div>
@@ -390,7 +406,7 @@ $('#del').addEventListener('click',()=>{
  const b=$('#del');if(!b.classList.contains('arm')){b.classList.add('arm');b.textContent='Tap again to delete';return}
  lastDeleted=editing;movies=movies.filter(m=>m!==editing);save();closeAll();render();toast(`Deleted “${lastDeleted.title}”`);
 });
-$('#undo').addEventListener('click',()=>{if(lastDeleted){movies.push(lastDeleted);lastDeleted=null;save();render()}$('#toast').classList.remove('on')});
+$('#undo').addEventListener('click',()=>{if(undoFn){undoFn();undoFn=null;$('#toast').classList.remove('on');return}if(lastDeleted){movies.push(lastDeleted);lastDeleted=null;save();render()}$('#toast').classList.remove('on')});
 function toast(msg){$('#undo').style.display=lastDeleted?'':'none';$('#tMsg').textContent=msg;$('#toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('#toast').classList.remove('on'),5000)}
 $('#grid').addEventListener('click',e=>{
  if(e.target.closest('#setup2'))return openSettings();
@@ -404,39 +420,51 @@ let recs=[],rType='all';const hidden=new Set(store.get('films.hide',[]));
 const seenKp=()=>new Set(movies.map(m=>+m.kp).filter(Boolean));
 const seenTmdb=()=>new Set(movies.map(m=>String(m.tmdb||'')).filter(Boolean));
 const seenTY=()=>new Set(movies.map(m=>(m.title||'').toLowerCase()+'|'+(m.year||'')));
-function kpPoster(kp,t){return `<div class="poster" style="background:hsl(${hue(t)} 45% 30%)"><img src="https://st.kp.yandex.net/images/film_iphone/iphone360_${+kp}.jpg" alt="" loading="lazy" onerror="this.remove()"></div>`}
+const KIND={movie:'Movie',series:'Series',anime:'Anime',cartoon:'Animation'};
+function kpSrc(kp){return 'https://st.kp.yandex.net/images/film_iphone/iphone360_'+(+kp)+'.jpg'}
+function pBox(src,t,kind,score){return `<div class="poster" style="background:hsl(${hue(t)} 45% 30%)">${src?`<img src="${esc(src)}" alt="" loading="lazy" onerror="this.remove()">`:`<span class="disp">${esc(t)}</span>`}${kind?`<span class="kind">${esc(kind)}</span>`:''}${score?`<span class="badge">★ ${esc(score)}</span>`:''}</div>`}
+let cur=null;const items=new Map();
+function openD(it){cur=it;
+ $('#dPoster').innerHTML=pBox(it.src,it.title,'','');$('#dTitle').textContent=it.title;
+ $('#dSub').textContent=[it.year,it.kind,it.score?'TMDB ★ '+it.score:''].filter(Boolean).join(' · ');
+ $('#dText').textContent=it.text||'';
+ $('#dBec').innerHTML=it.because?.length?`Because you loved <b>${it.because.map(esc).join('</b> and <b>')}</b>`:'';$('#dBec').style.display=it.because?.length?'':'none';
+ const l=$('#dLink');if(it.kp){l.href='https://www.kinopoisk.ru/film/'+(+it.kp)+'/';l.textContent='Open on Kinopoisk'}else{l.href='https://www.themoviedb.org/movie/'+(+it.tmdb);l.textContent='Open on TMDB'}
+ $('#dHide').style.display=it.kp?'':'none';
+ $('#dVeil').classList.add('on')}
+function cardFor(it){items.set(it.key,it);return `<button class="card rcard" data-key="${esc(it.key)}" aria-label="${esc(it.title)}">${pBox(it.src,it.title,it.kind,it.score)}<div class="ttl">${esc(it.title)} ${it.year?`<span>(${esc(it.year)})</span>`:''}</div>${it.line?`<div class="why">${esc(it.line)}</div>`:''}</button>`}
+function recItem(x){return{key:'kp'+x.kp,kp:+x.kp,title:x.title,original:x.original,year:x.year,kind:KIND[x.type]||'',type:x.type,src:kpSrc(x.kp),text:x.reason,because:x.because||x.why,line:(x.because||x.why)?.length?'Because you loved '+(x.because||x.why)[0]:''}}
+function recList(){const sk=seenKp();return recs.filter(x=>!sk.has(+x.kp)&&!hidden.has(+x.kp))}
 function drawRecs(){
- const sk=seenKp();const list=recs.filter(x=>!sk.has(+x.kp)&&!hidden.has(+x.kp));
- const tk=[['all','All'],['movie','Movies'],['series','Series'],['anime','Anime'],['cartoon','Cartoons']];
- $('#rChips').innerHTML=tk.map(([k,l])=>{const n=list.filter(x=>k==='all'||x.type===k).length;return n?`<button class="chip${k===rType?' on':''}" data-rt="${k}">${l}<span>${n}</span></button>`:''}).join('');
+ const list=recList();
+ const tk=[['all','All'],['movie','Movies'],['series','Series'],['anime','Anime'],['cartoon','Animation']];
+ $('#rChips').innerHTML=tk.map(([k,l])=>{const n=list.filter(x=>k==='all'||x.type===k).length;return n||k==='all'?`<button class="chip${k===rType?' on':''}" data-rt="${k}">${l}<span>${n}</span></button>`:''}).join('');
  const sh=list.filter(x=>rType==='all'||x.type===rType);
- $('#recs').innerHTML=sh.length?sh.map(x=>`<div class="rec">${kpPoster(x.kp,x.title)}<div>
-  <h3>${esc(x.title)} <span>(${esc(x.year)})</span></h3><span class="tag">${esc({movie:'Movie',series:'Series',anime:'Anime',cartoon:'Animation'}[x.type]||'')}</span>
-  <p>${esc(x.reason)}</p>${x.why?.length?`<div class="because">Because you loved ${x.why.map(esc).join(' and ')}</div>`:''}
-  <div class="acts"><button class="btn owner-only" data-seen="${+x.kp}">I’ve seen it</button><button class="btn owner-only" data-hide="${+x.kp}">Not for me</button><a class="btn" href="https://www.kinopoisk.ru/film/${+x.kp}/" target="_blank" rel="noopener">Kinopoisk</a></div></div></div>`).join(''):'<p class="fymsg">You’ve gone through all my picks here. Nice!</p>';
+ $('#recs').innerHTML=sh.length?sh.map(x=>cardFor(recItem(x))).join(''):'<p class="fymsg">You’ve gone through all my picks here. Nice!</p>';
 }
 $('#rChips').addEventListener('click',e=>{const b=e.target.closest('[data-rt]');if(b){rType=b.dataset.rt;drawRecs()}});
-$('#recs').addEventListener('click',e=>{
- const s=e.target.closest('[data-seen]'),h=e.target.closest('[data-hide]');
- if(h){hidden.add(+h.dataset.hide);store.set('films.hide',[...hidden]);drawRecs()}
- if(s){const x=recs.find(r=>+r.kp===+s.dataset.seen);if(!x)return;
-  const m={id:'kp'+x.kp,kp:+x.kp,title:x.title,original:x.original||'',year:x.year,seenYear:thisYear,genre:'',director:'',poster:'',tmdb:null,types:x.type==='movie'?[]:x.type==='anime'?['anime']:x.type==='cartoon'?['cartoon']:['series'],rating:0,notes:'',added:Date.now()};
-  movies.push(m);save();render();drawRecs();openEdit(m);fillMissing();}
-});
+$('#fy').addEventListener('click',e=>{const c=e.target.closest('.rcard,[data-key]');if(c&&items.has(c.dataset.key))openD(items.get(c.dataset.key))});
+$('#surprise').addEventListener('click',()=>{const l=recList().filter(x=>rType==='all'||x.type===rType);if(l.length)openD(recItem(l[Math.floor(Math.random()*l.length)]))});
+let undoFn=null;
+$('#dHide').addEventListener('click',()=>{const it=cur;if(!it?.kp)return;hidden.add(it.kp);store.set('films.hide',[...hidden]);closeAll();drawRecs();
+ lastDeleted=null;undoFn=()=>{hidden.delete(it.kp);store.set('films.hide',[...hidden]);drawRecs()};toastU(`Hidden “${it.title}”`)});
+$('#dSeen').addEventListener('click',async()=>{const it=cur;if(!it)return;closeAll();
+ const m={id:it.kp?'kp'+it.kp:newId(),kp:it.kp||null,title:it.title,original:it.original||'',year:+it.year||null,seenYear:thisYear,genre:'',director:'',poster:it.tmdbPoster||'',tmdb:it.tmdb||null,types:it.type==='anime'?['anime']:it.type==='cartoon'?['cartoon']:it.type==='series'?['series']:[],rating:0,notes:'',added:Date.now()};
+ movies.push(m);save();render();drawRecs();document.querySelectorAll(`[data-key="${it.key}"]`).forEach(c=>c.remove());openEdit(m);
+ if(it.tmdb){try{Object.assign(m,await details(it.tmdb));save();render()}catch(e){}}else fillMissing()});
+function toastU(msg){$('#undo').style.display='';$('#tMsg').textContent=msg;$('#toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>{$('#toast').classList.remove('on');undoFn=null},5000)}
 fetch('recs.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(d=>{recs=Array.isArray(d)?d:[];drawRecs()});
 
 /* automatic rows from TMDB (owner with key) */
 let autoDone=false;
-function tCard(x){const y=parseInt(x.release_date,10)||'';return `<div class="card">${x.poster_path?`<div class="poster"><img src="${IMG}w342${esc(x.poster_path)}" alt="" loading="lazy"><span class="badge">★ ${(+x.vote_average||0).toFixed(1)}</span></div>`:posterHTML({title:x.title,year:y})}
- <div class="ttl">${esc(x.title)} <span>(${esc(y)})</span></div><button class="btn owner-only" data-tadd="${+x.id}">I’ve seen it</button></div>`}
-const tPool=new Map();
+function tItem(x,why){const y=parseInt(x.release_date,10)||'';return{key:'t'+x.id,tmdb:x.id,title:x.title,original:x.original_title,year:y,kind:'',type:'movie',src:x.poster_path?IMG+'w342'+x.poster_path:'',tmdbPoster:x.poster_path||'',score:(+x.vote_average||0).toFixed(1),text:x.overview||'',because:why?[why]:[],line:''}}
 function unseen(list){const st=seenTmdb(),ty=seenTY();return list.filter(x=>x.poster_path&&!st.has(String(x.id))&&!ty.has((x.title||'').toLowerCase()+'|'+(parseInt(x.release_date,10)||'')))}
 async function buildAuto(){
  if(autoDone)return;const box=$('#auto');
  if(visitor){box.innerHTML='';return}
- if(!cfg.key){box.innerHTML='<div class="fysec"><h2>More for you</h2><p class="fymsg">Add your TMDB key in Settings to get automatic suggestions based on your favourite actors and your 10/10 films.</p></div>';return}
+ if(!cfg.key){box.innerHTML='<div class="fysec"><h2>More for you</h2><p class="fymsg">Add your TMDB key in Settings & backup to also get suggestions from your favourite actors and your 10/10 films.</p></div>';return}
  autoDone=true;
- box.innerHTML='<div class="fysec"><h2>With the actors you watch most</h2><p class="fymsg" id="aMsg">Looking at the cast of your favourite films…</p><div id="aRows"></div></div><div class="fysec"><h2>Because you loved…</h2><div id="bRows"><p class="fymsg">Loading…</p></div></div>';
+ box.innerHTML='<div class="fysec"><h2>Your favourite actors</h2><p class="lead">Their best films you haven’t seen yet.</p><p class="fymsg" id="aMsg">Looking at the cast of your favourite films…</p><div id="aRows"></div></div><div class="fysec"><h2>Because you loved…</h2><p class="lead">Similar films to some of your 10/10s. Different ones every visit.</p><div id="bRows"><p class="fymsg">Loading…</p></div></div>';
  const ids=movies.filter(m=>m.rating>=8&&m.tmdb&&/^\d+$/.test(String(m.tmdb))).sort((a,b)=>b.rating-a.rating).slice(0,160);
  const cache=store.get('films.cast',{});let i=0;
  for(const m of ids){if(!cache[m.tmdb]){try{const c=await tmdb('/movie/'+m.tmdb+'/credits');cache[m.tmdb]=(c.cast||[]).slice(0,6).map(a=>[a.id,a.name])}catch(e){cache[m.tmdb]=[]}if(++i%10===0){$('#aMsg').textContent=`Looking at the cast of your favourite films… ${i} of ${ids.length}`;store.set('films.cast',cache)}}}
@@ -445,17 +473,13 @@ async function buildAuto(){
  const top=[...cnt.entries()].sort((a,b)=>b[1].n-a[1].n).slice(0,6);
  $('#aMsg').textContent=top.length?'':'Not enough data yet: rate more films and open this page again.';
  let html='';
- for(const [id,{name,n}] of top){try{const c=await tmdb('/person/'+id+'/movie_credits');const l=unseen((c.cast||[]).filter(x=>x.vote_count>800&&x.vote_average>=6.8)).sort((a,b)=>b.vote_average-a.vote_average).slice(0,10);l.forEach(x=>tPool.set(x.id,x));if(l.length)html+=`<h3 style="margin:18px 0 8px">${esc(name)} <span style="color:var(--mute);font-weight:400;font-size:15px">· in ${n} of your favourites</span></h3><div class="hrow">${l.map(tCard).join('')}</div>`}catch(e){}}
+ for(const [id,{name,n}] of top){try{const c=await tmdb('/person/'+id+'/movie_credits');const l=unseen((c.cast||[]).filter(x=>x.vote_count>800&&x.vote_average>=6.8)).sort((a,b)=>b.vote_average-a.vote_average).slice(0,10);if(l.length)html+=`<h3>${esc(name)} <span>· in ${n} of your favourites</span></h3><div class="hrow">${l.map(x=>cardFor({...tItem(x),text:x.overview||'',because:[],line:'With '+name})).join('')}</div>`}catch(e){}}
  $('#aRows').innerHTML=html;
  const tens=movies.filter(m=>m.rating===10&&m.tmdb&&/^\d+$/.test(String(m.tmdb)));
  const pick=tens.sort(()=>Math.random()-.5).slice(0,4);let bh='';
- for(const m of pick){try{const c=await tmdb('/movie/'+m.tmdb+'/recommendations');const l=unseen(c.results||[]).filter(x=>x.vote_average>=6.5).slice(0,10);l.forEach(x=>tPool.set(x.id,x));if(l.length)bh+=`<h3 style="margin:18px 0 8px">${esc(m.title)} <span style="color:var(--mute);font-weight:400;font-size:15px">· you rated it 10</span></h3><div class="hrow">${l.map(tCard).join('')}</div>`}catch(e){}}
+ for(const m of pick){try{const c=await tmdb('/movie/'+m.tmdb+'/recommendations');const l=unseen(c.results||[]).filter(x=>x.vote_average>=6.5).slice(0,10);if(l.length)bh+=`<h3>${esc(m.title)} <span>· you rated it 10</span></h3><div class="hrow">${l.map(x=>cardFor(tItem(x,m.title))).join('')}</div>`}catch(e){}}
  $('#bRows').innerHTML=bh||'<p class="fymsg">Rate a few films 10/10 to see suggestions here.</p>';
 }
-$('#auto').addEventListener('click',async e=>{const b=e.target.closest('[data-tadd]');if(!b)return;const x=tPool.get(+b.dataset.tadd);if(!x)return;
- b.closest('.card').remove();
- const m={id:newId(),title:x.title,original:x.original_title||'',year:parseInt(x.release_date,10)||null,seenYear:thisYear,genre:'',director:'',poster:x.poster_path||'',tmdb:x.id,types:[],rating:0,notes:'',added:Date.now()};
- movies.push(m);save();render();openEdit(m);try{Object.assign(m,await details(x.id));save();render()}catch(e){}});
 function setView(v){document.body.classList.toggle('fy',v==='foryou');document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));if(v==='foryou'){drawRecs();buildAuto()}}
 $('#tabs').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;const v=b.dataset.v;history.replaceState(null,'',v==='foryou'?'#for-you':location.pathname+(curType!=='all'?'#'+curType:''));setView(v);window.scrollTo({top:0})});
 
