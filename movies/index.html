@@ -411,7 +411,7 @@ function merge(data){
   for(const x of data){if(!x||typeof x.title!=='string')continue;
    const key=m=>(m.kp?'kp'+m.kp:(m.tmdb||m.title.toLowerCase()+'|'+(m.year||'')))+'|'+(m.seenYear||'');
    if(movies.some(m=>key(m)===key(x)))continue;
-   movies.push({id:String(x.id||newId()),title:x.title.slice(0,200),original:String(x.original||''),year:+x.year||null,seenYear:+x.seenYear||null,genre:String(x.genre||''),director:String(x.director||''),poster:/^\/[\w.-]+$/.test(x.poster||'')?x.poster:'',tmdb:x.tmdb?String(x.tmdb):null,kp:+x.kp||null,types:Array.isArray(x.types)?x.types.filter(t=>typeof t==='string').slice(0,5):[],rating:Math.min(10,Math.max(0,+x.rating||0)),notes:String(x.notes||''),added:+x.added||Date.now()});added++}
+   movies.push({id:String(x.id||newId()),title:x.title.slice(0,200),original:String(x.original||''),year:+x.year||null,seenYear:+x.seenYear||null,genre:String(x.genre||''),director:String(x.director||''),poster:/^\/[\w.-]+$/.test(x.poster||'')?x.poster:'',tmdb:x.tmdb?String(x.tmdb):null,kp:+x.kp||null,rev:+x.rev||0,types:Array.isArray(x.types)?x.types.filter(t=>typeof t==='string').slice(0,5):[],rating:Math.min(10,Math.max(0,+x.rating||0)),notes:String(x.notes||''),added:+x.added||Date.now()});added++}
   return added;
 }
 
@@ -423,7 +423,7 @@ render();
 fetch('films.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(data=>{
  if(!Array.isArray(data))data=[];
  {const byKp=new Map(data.filter(x=>x&&x.kp).map(x=>[+x.kp,x]));let ch=0;
-  movies.forEach(m=>{const x=m.kp&&byKp.get(+m.kp);if(x&&Array.isArray(x.types)&&!(m.types&&m.types.length)){m.types=x.types.slice(0,5);ch++}});
+  movies.forEach(m=>{const x=m.kp&&byKp.get(+m.kp);if(x&&Array.isArray(x.types)&&!(m.types&&m.types.length)){m.types=x.types.slice(0,5);ch++}if(x&&(+x.rev||0)>(+m.rev||0)){m.seenYear=+x.seenYear||null;m.rev=+x.rev;ch++}});
   if(ch&&!visitor){save();render()}}
  if(visitor){
   if(!data.length){visitor=false;document.body.classList.remove('visitor');render();return}

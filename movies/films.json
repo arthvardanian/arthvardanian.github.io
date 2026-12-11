@@ -797,7 +797,7 @@
 "title": "MobLand",
 "original": "Гангстерленд",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -807,7 +807,8 @@
 "added": 1797019715726,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1044976",
@@ -815,7 +816,7 @@
 "title": "Abominable",
 "original": "Эверест",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -825,7 +826,8 @@
 "added": 1797019715725,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1328327",
@@ -833,7 +835,7 @@
 "title": "Unknown subscriber",
 "original": "Абонент неизвестен",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -841,7 +843,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715724,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp4697",
@@ -849,7 +852,7 @@
 "title": "Psycho II",
 "original": "Психо 2",
 "year": 1983,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -857,7 +860,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715723,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp717351",
@@ -865,7 +869,7 @@
 "title": "Billy Lynn's Long Halftime Walk",
 "original": "Долгий путь Билли Линна в перерыве футбольного матча",
 "year": 2016,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -873,7 +877,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715722,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1089711",
@@ -881,7 +886,7 @@
 "title": "Party Hard Die Young",
 "original": "Никаких больше вечеринок",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 5,
 "genre": "",
 "director": "",
@@ -889,7 +894,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715721,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1338103",
@@ -897,7 +903,7 @@
 "title": "Over the Moon",
 "original": "Путешествие на Луну",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -907,7 +913,8 @@
 "added": 1797019715720,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp694014",
@@ -915,7 +922,7 @@
 "title": "Vive la France",
 "original": "Да здравствует Франция!",
 "year": 2013,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -923,7 +930,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715719,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp960653",
@@ -931,7 +939,7 @@
 "title": "Slumber",
 "original": "Сламбер: Лабиринты сна",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 5,
 "genre": "",
 "director": "",
@@ -939,7 +947,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715718,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1088673",
@@ -947,7 +956,7 @@
 "title": "The Willoughbys",
 "original": "Семейка Уиллоби",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -957,7 +966,8 @@
 "added": 1797019715717,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1263408",
@@ -965,7 +975,7 @@
 "title": "The Forever Purge",
 "original": "Судная ночь навсегда",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -973,7 +983,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715716,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1021671",
@@ -981,7 +992,7 @@
 "title": "The First Purge",
 "original": "Судная ночь. Начало",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -989,7 +1000,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715715,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1403664",
@@ -997,7 +1009,7 @@
 "title": "Army of Thieves",
 "original": "Армия воров",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -1005,7 +1017,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715714,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp496740",
@@ -1013,7 +1026,7 @@
 "title": "Exit Through the Gift Shop",
 "original": "Выход через сувенирную лавку",
 "year": 2010,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1023,7 +1036,8 @@
 "added": 1797019715713,
 "types": [
 "documentary"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1000020",
@@ -1031,7 +1045,7 @@
 "title": "Kill Bill: The Whole Bloody Affair",
 "original": "Убить Билла: Кровавое дело целиком",
 "year": 2004,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -1039,7 +1053,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715712,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp81101",
@@ -1047,7 +1062,7 @@
 "title": "Chaos",
 "original": "Хаос",
 "year": 2005,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1055,7 +1070,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715711,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp4424478",
@@ -1063,7 +1079,7 @@
 "title": "The Crowded Room",
 "original": "Переполненная комната",
 "year": 2023,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -1073,7 +1089,8 @@
 "added": 1797019715710,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1209203",
@@ -1081,7 +1098,7 @@
 "title": "The Falcon and the Winter Soldier",
 "original": "Сокол и Зимний Солдат",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1091,7 +1108,8 @@
 "added": 1797019715709,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp806980",
@@ -1099,7 +1117,7 @@
 "title": "Equals",
 "original": "Равные",
 "year": 2015,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -1107,7 +1125,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715708,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp8225",
@@ -1115,7 +1134,7 @@
 "title": "Dumbo",
 "original": "Дамбо",
 "year": 1941,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -1125,7 +1144,8 @@
 "added": 1797019715707,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp843907",
@@ -1133,7 +1153,7 @@
 "title": "The Purge: Election Year",
 "original": "Судная ночь 3",
 "year": 2016,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -1141,7 +1161,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715706,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp894045",
@@ -1149,7 +1170,7 @@
 "title": "Storks",
 "original": "Аисты",
 "year": 2016,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1159,7 +1180,8 @@
 "added": 1797019715705,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp797697",
@@ -1167,7 +1189,7 @@
 "title": "Scoob!",
 "original": "Скуби-Ду!",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1177,7 +1199,8 @@
 "added": 1797019715704,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp9448",
@@ -1185,7 +1208,7 @@
 "title": "La haine",
 "original": "Ненависть",
 "year": 1995,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -1193,7 +1216,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715703,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1061480",
@@ -1201,7 +1225,7 @@
 "title": "La ch'tite famille",
 "original": "От семьи не убежишь",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1209,7 +1233,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715702,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1076152",
@@ -1217,7 +1242,7 @@
 "title": "Uncut Gems",
 "original": "Неогранённые алмазы",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1225,7 +1250,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715701,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp770805",
@@ -1233,7 +1259,7 @@
 "title": "The Purge: Anarchy",
 "original": "Судная ночь 2",
 "year": 2014,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -1241,7 +1267,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715700,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1345617",
@@ -1249,7 +1276,7 @@
 "title": "The Unbearable Weight of Massive Talent",
 "original": "Невыносимая тяжесть огромного таланта",
 "year": 2022,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1257,7 +1284,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715699,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp8057",
@@ -1265,7 +1293,7 @@
 "title": "Brother Bear",
 "original": "Братец медвежонок",
 "year": 2003,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -1275,7 +1303,8 @@
 "added": 1797019715698,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp591843",
@@ -1283,7 +1312,7 @@
 "title": "American Gods",
 "original": "Американские боги",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1293,7 +1322,8 @@
 "added": 1797019715697,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp5230828",
@@ -1301,7 +1331,7 @@
 "title": "Solo Leveling",
 "original": "Поднятие уровня в одиночку",
 "year": 2024,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -1312,7 +1342,8 @@
 "types": [
 "series",
 "anime"
-]
+],
+"rev": 1
 },
 {
 "id": "kp798277",
@@ -1320,7 +1351,7 @@
 "title": "Insidious: Chapter 3",
 "original": "Астрал 3",
 "year": 2015,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -1328,7 +1359,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715695,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp461353",
@@ -1336,7 +1368,7 @@
 "title": "Preacher",
 "original": "Проповедник",
 "year": 2016,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1346,7 +1378,8 @@
 "added": 1797019715694,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp712639",
@@ -1354,7 +1387,7 @@
 "title": "Taken 3",
 "original": "Заложница 3",
 "year": 2014,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -1362,7 +1395,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715693,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp405753",
@@ -1370,7 +1404,7 @@
 "title": "The Final Destination",
 "original": "Пункт назначения 4",
 "year": 2009,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -1378,7 +1412,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715692,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp841636",
@@ -1386,7 +1421,7 @@
 "title": "Dumbo",
 "original": "Дамбо",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1394,7 +1429,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715691,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp506349",
@@ -1402,7 +1438,7 @@
 "title": "Final Destination 5",
 "original": "Пункт назначения 5",
 "year": 2011,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -1410,7 +1446,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715690,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1121425",
@@ -1418,7 +1455,7 @@
 "title": "Happy Death Day 2 U",
 "original": "Счастливого нового дня смерти",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -1426,7 +1463,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715689,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp813476",
@@ -1434,7 +1472,7 @@
 "title": "Nymphomaniac: Vol. II",
 "original": "Нимфоманка: Часть 2",
 "year": 2013,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1442,7 +1480,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715688,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp195608",
@@ -1450,7 +1489,7 @@
 "title": "Max Payne",
 "original": "Макс Пэйн",
 "year": 2008,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1458,7 +1497,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715687,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp838853",
@@ -1466,7 +1506,7 @@
 "title": "No Game, No Life",
 "original": "Нет игры – нет жизни",
 "year": 2014,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -1477,7 +1517,8 @@
 "types": [
 "series",
 "anime"
-]
+],
+"rev": 1
 },
 {
 "id": "kp910085",
@@ -1485,7 +1526,7 @@
 "title": "The New Mutants",
 "original": "Новые мутанты",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1493,7 +1534,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715685,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp839356",
@@ -1501,7 +1543,7 @@
 "title": "Измены",
 "original": "Измены",
 "year": 2015,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -1511,7 +1553,8 @@
 "added": 1797019715684,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp164089",
@@ -1519,7 +1562,7 @@
 "title": "Little Miss Sunshine",
 "original": "Маленькая мисс Счастье",
 "year": 2006,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1527,7 +1570,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715683,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp821565",
@@ -1535,7 +1579,7 @@
 "title": "Narcos",
 "original": "Нарко",
 "year": 2015,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -1545,7 +1589,8 @@
 "added": 1797019715682,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp666804",
@@ -1553,7 +1598,7 @@
 "title": "Insidious: Chapter 2",
 "original": "Астрал: Глава 2",
 "year": 2013,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1561,7 +1606,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715681,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp737668",
@@ -1569,7 +1615,7 @@
 "title": "Hitman: Agent 47",
 "original": "Хитмэн: Агент 47",
 "year": 2015,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -1577,7 +1623,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715680,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp669",
@@ -1585,7 +1632,7 @@
 "title": "Final Destination 2",
 "original": "Пункт назначения 2",
 "year": 2003,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1593,7 +1640,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715679,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp859908",
@@ -1601,7 +1649,7 @@
 "title": "Mr. Robot",
 "original": "Мистер Робот",
 "year": 2015,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1611,7 +1659,8 @@
 "added": 1797019715678,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp86206",
@@ -1619,7 +1668,7 @@
 "title": "Saw II",
 "original": "Пила 2",
 "year": 2005,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1627,7 +1676,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715677,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp737859",
@@ -1635,7 +1685,7 @@
 "title": "Game Night",
 "original": "Ночные игры",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1643,7 +1693,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715676,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp465543",
@@ -1651,7 +1702,7 @@
 "title": "We Need to Talk About Kevin",
 "original": "Что-то не так с Кевином",
 "year": 2010,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1659,7 +1710,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715675,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp759874",
@@ -1667,7 +1719,7 @@
 "title": "Tag",
 "original": "Ты водишь!",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -1675,7 +1727,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715674,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp279095",
@@ -1683,7 +1736,7 @@
 "title": "Pet Sematary",
 "original": "Кладбище домашних животных",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -1691,7 +1744,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715673,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1274280",
@@ -1699,7 +1753,7 @@
 "title": "Vinland Saga",
 "original": "Сага о Винланде",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -1710,7 +1764,8 @@
 "types": [
 "series",
 "anime"
-]
+],
+"rev": 1
 },
 {
 "id": "kp669260",
@@ -1718,7 +1773,7 @@
 "title": "Nymphomaniac: Vol. I",
 "original": "Нимфоманка: Часть 1",
 "year": 2013,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1726,7 +1781,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715671,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp5458831",
@@ -1734,7 +1790,7 @@
 "title": "Dandadan",
 "original": "Дандадан",
 "year": 2024,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -1745,7 +1801,8 @@
 "types": [
 "series",
 "anime"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1173444",
@@ -1753,7 +1810,7 @@
 "title": "Togo",
 "original": "Того",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -1761,7 +1818,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715669,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp438272",
@@ -1769,7 +1827,7 @@
 "title": "Bronson",
 "original": "Бронсон",
 "year": 2008,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1777,7 +1835,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715668,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp679924",
@@ -1785,7 +1844,7 @@
 "title": "Predestination",
 "original": "Патруль времени",
 "year": 2013,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1793,7 +1852,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715667,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp344",
@@ -1801,7 +1861,7 @@
 "title": "Psycho",
 "original": "Психо",
 "year": 1960,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -1809,7 +1869,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715666,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1257264",
@@ -1817,7 +1878,7 @@
 "title": "The Menu",
 "original": "Меню",
 "year": 2022,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -1825,7 +1886,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715665,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1220920",
@@ -1833,7 +1895,7 @@
 "title": "Kimetsu no Yaiba",
 "original": "Истребитель демонов",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 10,
 "genre": "",
 "director": "",
@@ -1844,7 +1906,8 @@
 "types": [
 "series",
 "anime"
-]
+],
+"rev": 1
 },
 {
 "id": "kp918722",
@@ -1852,7 +1915,7 @@
 "title": "Mulan",
 "original": "Мулан",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1860,7 +1923,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715663,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp252626",
@@ -1868,7 +1932,7 @@
 "title": "Into the Wild",
 "original": "В диких условиях",
 "year": 2007,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -1876,7 +1940,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715662,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp623721",
@@ -1884,7 +1949,7 @@
 "title": "The Neon Demon",
 "original": "Неоновый демон",
 "year": 2016,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1892,7 +1957,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715661,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp910327",
@@ -1900,7 +1966,7 @@
 "title": "Don't Breathe",
 "original": "Не дыши",
 "year": 2015,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -1908,7 +1974,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715660,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp798",
@@ -1916,7 +1983,7 @@
 "title": "Red Dragon",
 "original": "Красный Дракон",
 "year": 2002,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1924,7 +1991,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715659,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp161151",
@@ -1932,7 +2000,7 @@
 "title": "O Clone",
 "original": "Клон",
 "year": 2001,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1942,7 +2010,8 @@
 "added": 1797019715658,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp470191",
@@ -1950,7 +2019,7 @@
 "title": "The Art of Racing in the Rain",
 "original": "Невероятный мир глазами Энцо",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -1958,7 +2027,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715657,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp197532",
@@ -1966,7 +2036,7 @@
 "title": "Ex Machina",
 "original": "Из машины",
 "year": 2014,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -1974,7 +2044,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715656,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp782",
@@ -1982,7 +2053,7 @@
 "title": "Pay It Forward",
 "original": "Заплати другому",
 "year": 2000,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -1990,7 +2061,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715655,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp758178",
@@ -1998,7 +2070,7 @@
 "title": "The Croods: A New Age",
 "original": "Семейка Крудс: Новоселье",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2008,7 +2080,8 @@
 "added": 1797019715654,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1298149",
@@ -2016,7 +2089,7 @@
 "title": "365 dni",
 "original": "365 дней",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -2024,7 +2097,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715653,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp962012",
@@ -2032,7 +2106,7 @@
 "title": "Riverdale",
 "original": "Ривердэйл",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2042,7 +2116,8 @@
 "added": 1797019715652,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp46792",
@@ -2050,7 +2125,7 @@
 "title": "Три плюс два",
 "original": "Три плюс два",
 "year": 1963,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2058,7 +2133,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715651,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp64187",
@@ -2066,7 +2142,7 @@
 "title": "Saw",
 "original": "Пила: Игра на выживание",
 "year": 2004,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2074,7 +2150,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715650,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp931677",
@@ -2082,7 +2159,7 @@
 "title": "Dunkirk",
 "original": "Дюнкерк",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2090,7 +2167,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715649,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1171976",
@@ -2098,7 +2176,7 @@
 "title": "1917",
 "original": "1917",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2106,7 +2184,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715648,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1046969",
@@ -2114,7 +2193,7 @@
 "title": "Wonder Woman 1984",
 "original": "Чудо-женщина: 1984",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2122,7 +2201,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715647,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1219909",
@@ -2130,7 +2210,7 @@
 "title": "Doctor Strange in the Multiverse of Madness",
 "original": "Доктор Стрэндж: В мультивселенной безумия",
 "year": 2022,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2138,7 +2218,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715646,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1328036",
@@ -2146,7 +2227,7 @@
 "title": "Happy End",
 "original": "Happy End",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2156,7 +2237,8 @@
 "added": 1797019715645,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1032606",
@@ -2164,7 +2246,7 @@
 "title": "Dark",
 "original": "Тьма",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -2174,7 +2256,8 @@
 "added": 1797019715644,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp8062",
@@ -2182,7 +2265,7 @@
 "title": "Mortal Kombat",
 "original": "Мортал Комбат",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -2190,7 +2273,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715643,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1147693",
@@ -2198,7 +2282,7 @@
 "title": "Sex Education",
 "original": "Сексуальное просвещение",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2208,7 +2292,8 @@
 "added": 1797019715642,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp462737",
@@ -2216,7 +2301,7 @@
 "title": "La piel que habito",
 "original": "Кожа, в которой я живу",
 "year": 2011,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2224,7 +2309,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715641,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp316",
@@ -2232,7 +2318,7 @@
 "title": "The Matrix Revolutions",
 "original": "Матрица: Революция",
 "year": 2003,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2240,7 +2326,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715640,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp952241",
@@ -2248,7 +2335,7 @@
 "title": "Bumblebee",
 "original": "Бамблби",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2256,7 +2343,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715639,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp86208",
@@ -2264,7 +2352,7 @@
 "title": "V for Vendetta",
 "original": "«V» значит Вендетта",
 "year": 2006,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -2272,7 +2360,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715638,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp760815",
@@ -2280,7 +2369,7 @@
 "title": "Nightcrawler",
 "original": "Стрингер",
 "year": 2013,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2288,7 +2377,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715637,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp398239",
@@ -2296,7 +2386,7 @@
 "title": "The Ugly Truth",
 "original": "Голая правда",
 "year": 2009,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2304,7 +2394,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715636,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp2040161",
@@ -2312,7 +2403,7 @@
 "title": "Chainsaw Man",
 "original": "Человек-бензопила",
 "year": 2022,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2323,7 +2414,8 @@
 "types": [
 "series",
 "anime"
-]
+],
+"rev": 1
 },
 {
 "id": "kp463354",
@@ -2331,7 +2423,7 @@
 "title": "Looper",
 "original": "Петля времени",
 "year": 2012,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2339,7 +2431,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715634,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp484628",
@@ -2347,7 +2440,7 @@
 "title": "What Happened to Monday",
 "original": "Тайна 7 сестер",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2355,7 +2448,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715633,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp299",
@@ -2363,7 +2457,7 @@
 "title": "The Matrix Reloaded",
 "original": "Матрица: Перезагрузка",
 "year": 2003,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2371,7 +2465,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715632,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp893621",
@@ -2379,7 +2474,7 @@
 "title": "Lucifer",
 "original": "Люцифер",
 "year": 2016,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2389,7 +2484,8 @@
 "added": 1797019715631,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp409",
@@ -2397,7 +2493,7 @@
 "title": "The Shining",
 "original": "Сияние",
 "year": 1980,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -2405,7 +2501,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715630,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp77454",
@@ -2413,7 +2510,7 @@
 "title": "Hitch",
 "original": "Правила съема: Метод Хитча",
 "year": 2005,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2421,7 +2518,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715629,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1253633",
@@ -2429,7 +2527,7 @@
 "title": "The Queen's Gambit",
 "original": "Ход королевы",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2439,7 +2537,8 @@
 "added": 1797019715628,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp93377",
@@ -2447,7 +2546,7 @@
 "title": "Hot Fuzz",
 "original": "Типа крутые легавые",
 "year": 2007,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2455,7 +2554,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715627,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp4871",
@@ -2463,7 +2563,7 @@
 "title": "Scent of a Woman",
 "original": "Запах женщины",
 "year": 1992,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2471,7 +2571,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715626,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp450213",
@@ -2479,7 +2580,7 @@
 "title": "The Blind Side",
 "original": "Невидимая сторона",
 "year": 2009,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2487,7 +2588,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715625,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1046206",
@@ -2495,7 +2597,7 @@
 "title": "La casa de papel",
 "original": "Бумажный дом",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2505,7 +2607,8 @@
 "added": 1797019715624,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1198736",
@@ -2513,7 +2616,7 @@
 "title": "Ready or Not",
 "original": "Я иду искать",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2521,7 +2624,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715623,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp959365",
@@ -2529,7 +2633,7 @@
 "title": "Contratiempo",
 "original": "Невидимый гость",
 "year": 2016,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2537,7 +2641,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715622,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp5446941",
@@ -2545,7 +2650,7 @@
 "title": "Materialists",
 "original": "Материалистка",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -2553,7 +2658,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715621,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp507",
@@ -2561,7 +2667,7 @@
 "title": "The Terminator",
 "original": "Терминатор",
 "year": 1984,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2569,7 +2675,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715620,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp7103",
@@ -2577,7 +2684,7 @@
 "title": "Back to the Future Part III",
 "original": "Назад в будущее 3",
 "year": 1990,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2585,7 +2692,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715619,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1167154",
@@ -2593,7 +2701,7 @@
 "title": "Wayne",
 "original": "Уэйн",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2603,7 +2711,8 @@
 "added": 1797019715618,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1098154",
@@ -2611,7 +2720,7 @@
 "title": "After",
 "original": "После",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2619,7 +2728,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715617,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1008477",
@@ -2627,7 +2737,7 @@
 "title": "The Suicide Squad",
 "original": "Отряд самоубийц: Миссия навылет",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2635,7 +2745,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715616,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp3561",
@@ -2643,7 +2754,7 @@
 "title": "The Notebook",
 "original": "Дневник памяти",
 "year": 2004,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2651,7 +2762,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715615,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1164520",
@@ -2659,7 +2771,7 @@
 "title": "Greenland",
 "original": "Гренландия",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2667,7 +2779,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715614,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1009536",
@@ -2675,7 +2788,7 @@
 "title": "John Wick: Chapter 3 - Parabellum",
 "original": "Джон Уик 3",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2683,7 +2796,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715613,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp355",
@@ -2691,7 +2805,7 @@
 "title": "The Pianist",
 "original": "Пианист",
 "year": 2002,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -2699,7 +2813,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715612,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1178445",
@@ -2707,7 +2822,7 @@
 "title": "Euphoria",
 "original": "Эйфория",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2717,7 +2832,8 @@
 "added": 1797019715611,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1219149",
@@ -2725,7 +2841,7 @@
 "title": "Shang-Chi and the Legend of the Ten Rings",
 "original": "Шан-Чи и легенда десяти колец",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2733,7 +2849,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715610,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp6877",
@@ -2741,7 +2858,7 @@
 "title": "The Terminal",
 "original": "Терминал",
 "year": 2004,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2749,7 +2866,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715609,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1309570",
@@ -2757,7 +2875,7 @@
 "title": "Spider-Man: No Way Home",
 "original": "Человек-паук: Нет пути домой",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2765,7 +2883,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715608,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp522941",
@@ -2773,7 +2892,7 @@
 "title": "The Revenant",
 "original": "Выживший",
 "year": 2015,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2781,7 +2900,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715607,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1301710",
@@ -2789,7 +2909,7 @@
 "title": "Ojingeo geim",
 "original": "Игра в кальмара",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -2799,7 +2919,8 @@
 "added": 1797019715606,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp530",
@@ -2807,7 +2928,7 @@
 "title": "A Beautiful Mind",
 "original": "Игры разума",
 "year": 2001,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2815,7 +2936,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715605,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp5167",
@@ -2823,7 +2945,7 @@
 "title": "The Butterfly Effect",
 "original": "Эффект бабочки",
 "year": 2003,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2831,7 +2953,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715604,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1236063",
@@ -2839,7 +2962,7 @@
 "title": "Tenet",
 "original": "Довод",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2847,7 +2970,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715603,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp716587",
@@ -2855,7 +2979,7 @@
 "title": "Peaky Blinders",
 "original": "Острые козырьки",
 "year": 2013,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2865,7 +2989,8 @@
 "added": 1797019715602,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp848894",
@@ -2873,7 +2998,7 @@
 "title": "En man som heter Ove",
 "original": "Вторая жизнь Уве",
 "year": 2015,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -2881,7 +3006,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715601,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp77039",
@@ -2889,7 +3015,7 @@
 "title": "Бригада",
 "original": "Бригада",
 "year": 2002,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2899,7 +3025,8 @@
 "added": 1797019715600,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp81041",
@@ -2907,7 +3034,7 @@
 "title": "Алеша Попович и Тугарин Змей",
 "original": "Алеша Попович и Тугарин Змей",
 "year": 2004,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2917,7 +3044,8 @@
 "added": 1797019715599,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp804662",
@@ -2925,7 +3053,7 @@
 "title": "Cruella",
 "original": "Круэлла",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -2933,7 +3061,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715598,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp104992",
@@ -2941,7 +3070,7 @@
 "title": "The Devil Wears Prada",
 "original": "Дьявол носит Prada",
 "year": 2006,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -2949,7 +3078,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715597,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp370",
@@ -2957,7 +3087,7 @@
 "title": "Sen to Chihiro no kamikakushi",
 "original": "Унесённые призраками",
 "year": 2001,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -2967,7 +3097,8 @@
 "added": 1797019715596,
 "types": [
 "anime"
-]
+],
+"rev": 1
 },
 {
 "id": "kp301",
@@ -2975,7 +3106,7 @@
 "title": "The Matrix",
 "original": "Матрица",
 "year": 1999,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -2983,7 +3114,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715595,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1043758",
@@ -2991,7 +3123,7 @@
 "title": "Gisaengchung",
 "original": "Паразиты",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -2999,7 +3131,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715594,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1143242",
@@ -3007,7 +3140,7 @@
 "title": "The Gentlemen",
 "original": "Джентльмены",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -3015,7 +3148,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715593,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1015471",
@@ -3023,7 +3157,7 @@
 "title": "Raya and the Last Dragon",
 "original": "Райя и последний дракон",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -3033,7 +3167,8 @@
 "added": 1797019715592,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1395801",
@@ -3041,7 +3176,7 @@
 "title": "Luca",
 "original": "Лука",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3051,7 +3186,8 @@
 "added": 1797019715591,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp512883",
@@ -3059,7 +3195,7 @@
 "title": "How to Train Your Dragon 2",
 "original": "Как приручить дракона 2",
 "year": 2014,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3069,7 +3205,8 @@
 "added": 1797019715590,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1228254",
@@ -3077,7 +3214,7 @@
 "title": "Love, Death & Robots",
 "original": "Любовь. Смерть. Роботы",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3088,7 +3225,8 @@
 "types": [
 "series",
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp903831",
@@ -3096,7 +3234,7 @@
 "title": "Frozen II",
 "original": "Холодное сердце 2",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3106,7 +3244,8 @@
 "added": 1797019715588,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1113099",
@@ -3114,7 +3253,7 @@
 "title": "Final Space",
 "original": "Крайний космос",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3125,7 +3264,8 @@
 "types": [
 "series",
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp840821",
@@ -3133,7 +3273,7 @@
 "title": "Puss in Boots: The Last Wish",
 "original": "Кот в сапогах 2: Последнее желание",
 "year": 2022,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3143,7 +3283,8 @@
 "added": 1797019715586,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp846824",
@@ -3151,7 +3292,7 @@
 "title": "Toy Story 4",
 "original": "История игрушек 4",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3161,7 +3302,8 @@
 "added": 1797019715585,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp740",
@@ -3169,7 +3311,7 @@
 "title": "Lilo & Stitch",
 "original": "Лило и Стич",
 "year": 2002,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3179,7 +3321,8 @@
 "added": 1797019715584,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1008408",
@@ -3187,7 +3330,7 @@
 "title": "Spies in Disguise",
 "original": "Камуфляж и шпионаж",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3197,7 +3340,8 @@
 "added": 1797019715583,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp775278",
@@ -3205,7 +3349,7 @@
 "title": "Encanto",
 "original": "Энканто",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3215,7 +3359,8 @@
 "added": 1797019715582,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp692865",
@@ -3223,7 +3368,7 @@
 "title": "Kung Fu Panda 3",
 "original": "Кунг-фу Панда 3",
 "year": 2016,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -3233,7 +3378,8 @@
 "added": 1797019715581,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp49166",
@@ -3241,7 +3387,7 @@
 "title": "Coraline",
 "original": "Коралина в Стране Кошмаров",
 "year": 2008,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3251,7 +3397,8 @@
 "added": 1797019715580,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp468904",
@@ -3259,7 +3406,7 @@
 "title": "Monsters University",
 "original": "Университет монстров",
 "year": 2013,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -3269,7 +3416,8 @@
 "added": 1797019715579,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp5102255",
@@ -3277,7 +3425,7 @@
 "title": "Inside Out 2",
 "original": "Головоломка 2",
 "year": 2024,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3287,7 +3435,8 @@
 "added": 1797019715578,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp198116",
@@ -3295,7 +3444,7 @@
 "title": "The Croods",
 "original": "Семейка Крудс",
 "year": 2013,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3305,7 +3454,8 @@
 "added": 1797019715577,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp957887",
@@ -3313,7 +3463,7 @@
 "title": "Klaus",
 "original": "Клаус",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3323,7 +3473,8 @@
 "added": 1797019715576,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1080513",
@@ -3331,7 +3482,7 @@
 "title": "Onward",
 "original": "Вперёд",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3341,7 +3492,8 @@
 "added": 1797019715575,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp392930",
@@ -3349,7 +3501,7 @@
 "title": "Ice Age: Dawn of the Dinosaurs",
 "original": "Ледниковый период 3: Эра динозавров",
 "year": 2009,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3359,7 +3511,8 @@
 "added": 1797019715574,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp995974",
@@ -3367,7 +3520,7 @@
 "title": "The Secret Life of Pets 2",
 "original": "Тайная жизнь домашних животных 2",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -3377,7 +3530,8 @@
 "added": 1797019715573,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1045449",
@@ -3385,7 +3539,7 @@
 "title": "The Boss Baby: Family Business",
 "original": "Босс-молокосос 2",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3395,7 +3549,8 @@
 "added": 1797019715572,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp706655",
@@ -3403,7 +3558,7 @@
 "title": "How to Train Your Dragon: The Hidden World",
 "original": "Как приручить дракона 3",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3413,7 +3568,8 @@
 "added": 1797019715571,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp988782",
@@ -3421,7 +3577,7 @@
 "title": "Ralph Breaks the Internet",
 "original": "Ральф против интернета",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -3431,7 +3587,8 @@
 "added": 1797019715570,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1009142",
@@ -3439,7 +3596,7 @@
 "title": "Sing 2",
 "original": "Зверопой 2",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3449,7 +3606,8 @@
 "added": 1797019715569,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp738499",
@@ -3457,7 +3615,7 @@
 "title": "The Grinch",
 "original": "Гринч",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3467,7 +3625,8 @@
 "added": 1797019715568,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp550910",
@@ -3475,7 +3634,7 @@
 "title": "Despicable Me 2",
 "original": "Гадкий я 2",
 "year": 2013,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3485,7 +3644,8 @@
 "added": 1797019715567,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp958442",
@@ -3593,7 +3753,7 @@
 "title": "Over Your Dead Body",
 "original": "Опасные отношения",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3601,7 +3761,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715560,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp993579",
@@ -3609,7 +3770,7 @@
 "title": "Goodbye Christopher Robin",
 "original": "Прощай, Кристофер Робин",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3617,7 +3778,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715559,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1035311",
@@ -3625,7 +3787,7 @@
 "title": "Smallfoot",
 "original": "Смолфут",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3635,7 +3797,8 @@
 "added": 1797019715558,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp432650",
@@ -3643,7 +3806,7 @@
 "title": "Три богатыря и Шамаханская царица",
 "original": "Три богатыря и Шамаханская царица",
 "year": 2010,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3653,7 +3816,8 @@
 "added": 1797019715557,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp591790",
@@ -3661,7 +3825,7 @@
 "title": "Crooked House",
 "original": "Скрюченный домишко",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3669,7 +3833,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715556,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp592210",
@@ -3677,7 +3842,7 @@
 "title": "Три богатыря на дальних берегах",
 "original": "Три богатыря на дальних берегах",
 "year": 2012,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -3687,7 +3852,8 @@
 "added": 1797019715555,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp6175",
@@ -3695,7 +3861,7 @@
 "title": "The Basketball Diaries",
 "original": "Дневник баскетболиста",
 "year": 1995,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3703,7 +3869,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715554,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp2986",
@@ -3711,7 +3878,7 @@
 "title": "Psycho",
 "original": "Психо",
 "year": 1998,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 5,
 "genre": "",
 "director": "",
@@ -3719,7 +3886,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715553,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1047996",
@@ -3727,7 +3895,7 @@
 "title": "The Queen's Corgi",
 "original": "Королевский корги",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3737,7 +3905,8 @@
 "added": 1797019715552,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp809087",
@@ -3745,7 +3914,7 @@
 "title": "Три богатыря: Ход конем",
 "original": "Три богатыря: Ход конем",
 "year": 2014,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3755,7 +3924,8 @@
 "added": 1797019715551,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp674249",
@@ -3763,7 +3933,7 @@
 "title": "Ballerina",
 "original": "Балерина",
 "year": 2016,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3773,7 +3943,8 @@
 "added": 1797019715550,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp998805",
@@ -3781,7 +3952,7 @@
 "title": "На районе",
 "original": "На районе",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -3789,7 +3960,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715549,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp726794",
@@ -3797,7 +3969,7 @@
 "title": "Hell or High Water",
 "original": "Любой ценой",
 "year": 2016,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3805,7 +3977,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715548,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp716891",
@@ -3813,7 +3986,7 @@
 "title": "Hotel Transylvania 2",
 "original": "Монстры на каникулах 2",
 "year": 2015,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3823,7 +3996,8 @@
 "added": 1797019715547,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1007938",
@@ -3831,7 +4005,7 @@
 "title": "The Son of Bigfoot",
 "original": "Стань легендой! Бигфут Младший",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3841,7 +4015,8 @@
 "added": 1797019715546,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp989611",
@@ -3849,7 +4024,7 @@
 "title": "Gnome Alone",
 "original": "Гномы в доме",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3859,7 +4034,8 @@
 "added": 1797019715545,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp912012",
@@ -3867,7 +4043,7 @@
 "title": "Charming",
 "original": "Распрекрасный принц",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3877,7 +4053,8 @@
 "added": 1797019715544,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp950968",
@@ -3885,7 +4062,7 @@
 "title": "Hotel Transylvania 3: Summer Vacation",
 "original": "Монстры на каникулах 3: Море зовёт",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3895,7 +4072,8 @@
 "added": 1797019715543,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp497301",
@@ -3903,7 +4081,7 @@
 "title": "Die Konferenz der Tiere",
 "original": "Союз зверей",
 "year": 2010,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3913,7 +4091,8 @@
 "added": 1797019715542,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1038773",
@@ -3921,7 +4100,7 @@
 "title": "Happy Family",
 "original": "Мы – монстры",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -3931,7 +4110,8 @@
 "added": 1797019715541,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp50225",
@@ -3939,7 +4119,7 @@
 "title": "Goal!",
 "original": "Гол!",
 "year": 2005,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3947,7 +4127,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715540,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1007425",
@@ -3955,7 +4136,7 @@
 "title": "Днюха!",
 "original": "Днюха!",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 5,
 "genre": "",
 "director": "",
@@ -3963,7 +4144,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715539,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp979438",
@@ -3971,7 +4153,7 @@
 "title": "Roofman",
 "original": "Грабитель с крыши",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -3979,7 +4161,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715538,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp762738",
@@ -4019,7 +4202,7 @@
 "title": "Carry-On",
 "original": "Ручная кладь",
 "year": 2024,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4027,7 +4210,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715535,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp5457899",
@@ -4035,7 +4219,7 @@
 "title": "The Wild Robot",
 "original": "Дикий робот",
 "year": 2024,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4045,7 +4229,8 @@
 "added": 1797019715534,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp7436042",
@@ -4053,7 +4238,7 @@
 "title": "Kimetsu no Yaiba Movie: Mugen Jou-hen",
 "original": "Истребитель демонов: Бесконечная крепость",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -4063,7 +4248,8 @@
 "added": 1797019715533,
 "types": [
 "anime"
-]
+],
+"rev": 1
 },
 {
 "id": "kp5430477",
@@ -4071,7 +4257,7 @@
 "title": "Chainsaw Man Movie: Reze-hen",
 "original": "Человек-бензопила. Фильм: История Резе",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4081,7 +4267,8 @@
 "added": 1797019715532,
 "types": [
 "anime"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1009784",
@@ -4089,7 +4276,7 @@
 "title": "Upgrade",
 "original": "Апгрейд",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4097,7 +4284,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715531,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp20590",
@@ -4105,7 +4293,7 @@
 "title": "Cube",
 "original": "Куб",
 "year": 1997,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4113,7 +4301,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715530,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1219177",
@@ -4121,7 +4310,7 @@
 "title": "Spider-Man: Across the Spider-Verse",
 "original": "Человек-паук: Паутина вселенных",
 "year": 2023,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4131,7 +4320,8 @@
 "added": 1797019715529,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp11331838",
@@ -4139,7 +4329,7 @@
 "title": "Chainsaw Man Soushuuhen",
 "original": "Человек-бензопила. Фильм",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4149,7 +4339,8 @@
 "added": 1797019715528,
 "types": [
 "anime"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1007049",
@@ -4157,7 +4348,7 @@
 "title": "Aladdin",
 "original": "Аладдин",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4165,7 +4356,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715527,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp668",
@@ -4173,7 +4365,7 @@
 "title": "Final Destination",
 "original": "Пункт назначения",
 "year": 2000,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4181,7 +4373,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715526,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp391",
@@ -4189,7 +4382,7 @@
 "title": "A Clockwork Orange",
 "original": "Заводной апельсин",
 "year": 1971,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4197,7 +4390,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715525,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp775273",
@@ -4205,7 +4399,7 @@
 "title": "Soul",
 "original": "Душа",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -4215,7 +4409,8 @@
 "added": 1797019715524,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp351",
@@ -4223,7 +4418,7 @@
 "title": "American Beauty",
 "original": "Красота по-американски",
 "year": 1999,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4231,7 +4426,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715523,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp309",
@@ -4239,7 +4435,7 @@
 "title": "Equilibrium",
 "original": "Эквилибриум",
 "year": 2002,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4247,7 +4443,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715522,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp933307",
@@ -4255,7 +4452,7 @@
 "title": "Miss Sloane",
 "original": "Опасная игра Слоун",
 "year": 2016,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4263,7 +4460,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715521,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp803422",
@@ -4271,7 +4469,7 @@
 "title": "Pelé: Birth of a Legend",
 "original": "Пеле: Рождение легенды",
 "year": 2015,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4279,7 +4477,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715520,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp358",
@@ -4287,7 +4486,7 @@
 "title": "Taxi Driver",
 "original": "Таксист",
 "year": 1976,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -4295,7 +4494,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715519,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp939411",
@@ -4303,7 +4503,7 @@
 "title": "Papillon",
 "original": "Мотылёк",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4311,7 +4511,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715518,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1134778",
@@ -4319,7 +4520,7 @@
 "title": "El hoyo",
 "original": "Платформа",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4327,7 +4528,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715517,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp8221",
@@ -4335,7 +4537,7 @@
 "title": "Tonari no Totoro",
 "original": "Мой сосед Тоторо",
 "year": 1988,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -4345,7 +4547,8 @@
 "added": 1797019715516,
 "types": [
 "anime"
-]
+],
+"rev": 1
 },
 {
 "id": "kp942396",
@@ -4353,7 +4556,7 @@
 "title": "The House That Jack Built",
 "original": "Дом, который построил Джек",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4361,7 +4564,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715515,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp523362",
@@ -4369,7 +4573,7 @@
 "title": "3 metros sobre el cielo",
 "original": "Три метра над уровнем неба",
 "year": 2010,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -4377,7 +4581,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715514,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1115099",
@@ -4385,7 +4590,7 @@
 "title": "Red Notice",
 "original": "Красное уведомление",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4393,7 +4598,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715513,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp15641",
@@ -4401,7 +4607,7 @@
 "title": "Thursday",
 "original": "Кровавый четверг",
 "year": 1998,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4409,7 +4615,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715512,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp402",
@@ -4417,7 +4624,7 @@
 "title": "Fargo",
 "original": "Фарго",
 "year": 1995,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -4425,7 +4632,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715511,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp5437609",
@@ -4433,7 +4641,7 @@
 "title": "In the Grey",
 "original": "Грязные деньги",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4441,7 +4649,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715510,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp666951",
@@ -4449,7 +4658,7 @@
 "title": "Calvary",
 "original": "Голгофа",
 "year": 2013,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4457,7 +4666,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715509,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp276295",
@@ -4465,7 +4675,7 @@
 "title": "In Bruges",
 "original": "Залечь на дно в Брюгге",
 "year": 2007,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -4473,7 +4683,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715508,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1209193",
@@ -4481,7 +4692,7 @@
 "title": "El Camino",
 "original": "El Camino: Во все тяжкие",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4489,7 +4700,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715507,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp7519616",
@@ -4497,7 +4709,7 @@
 "title": "8ban Deguchi",
 "original": "Выход 8",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4505,7 +4717,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715506,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp6530127",
@@ -4521,7 +4734,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715505,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp4421816",
@@ -4529,7 +4743,7 @@
 "title": "Wake Up Dead Man",
 "original": "Достать ножи: Воскрешение покойника",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4537,7 +4751,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715504,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp7859199",
@@ -4545,7 +4760,7 @@
 "title": "Code 3",
 "original": "Код 3",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4553,7 +4768,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715503,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp975904",
@@ -4569,7 +4785,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715502,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp8613385",
@@ -4587,7 +4804,8 @@
 "added": 1797019715501,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1382256",
@@ -4603,7 +4821,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715500,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1322324",
@@ -4611,7 +4830,7 @@
 "title": "Everything Everywhere All at Once",
 "original": "Всё везде и сразу",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4619,7 +4838,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715499,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp5265603",
@@ -4627,7 +4847,7 @@
 "title": "Zootopia 2",
 "original": "Зверополис 2",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4637,7 +4857,8 @@
 "added": 1797019715498,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp3793",
@@ -4645,7 +4866,7 @@
 "title": "Constantine",
 "original": "Константин: Повелитель тьмы",
 "year": 2005,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4653,7 +4874,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715497,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp494",
@@ -4661,7 +4883,7 @@
 "title": "The Others",
 "original": "Другие",
 "year": 2001,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4669,7 +4891,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715496,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp79544",
@@ -4677,7 +4900,7 @@
 "title": "Funny Games",
 "original": "Забавные игры",
 "year": 1997,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4685,7 +4908,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715495,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp927898",
@@ -4693,7 +4917,7 @@
 "title": "The Covenant",
 "original": "Переводчик",
 "year": 2022,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4701,7 +4925,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715494,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp8472578",
@@ -4709,7 +4934,7 @@
 "title": "I Swear",
 "original": "Я ругаюсь",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4717,7 +4942,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715493,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1345158",
@@ -4725,7 +4951,7 @@
 "title": "Retfærdighedens ryttere",
 "original": "Рыцари справедливости",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4733,7 +4959,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715492,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp340",
@@ -4741,7 +4968,7 @@
 "title": "The Usual Suspects",
 "original": "Подозрительные лица",
 "year": 1995,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4749,7 +4976,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715491,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1343908",
@@ -4757,7 +4985,7 @@
 "title": "Glass Onion",
 "original": "Достать ножи: Стеклянная луковица",
 "year": 2022,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4765,7 +4993,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715490,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp842913",
@@ -4773,7 +5002,7 @@
 "title": "Colonia",
 "original": "Колония Дигнидад",
 "year": 2015,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4781,7 +5010,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715489,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp51319",
@@ -4789,7 +5019,7 @@
 "title": "The Lovely Bones",
 "original": "Милые кости",
 "year": 2009,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -4797,7 +5027,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715488,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp4414587",
@@ -4805,7 +5036,7 @@
 "title": "The Ministry of Ungentlemanly Warfare",
 "original": "Министерство неджентльменских дел",
 "year": 2024,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -4813,7 +5044,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715487,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp6747282",
@@ -4821,7 +5053,7 @@
 "title": "Ready or Not 2: Here I Come",
 "original": "Я иду искать 2",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4829,7 +5061,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715486,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp5591410",
@@ -4847,7 +5080,8 @@
 "added": 1797019715485,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1405508",
@@ -4855,7 +5089,7 @@
 "title": "Operation Fortune: Ruse de Guerre",
 "original": "Операция Фортуна: Искусство побеждать",
 "year": 2022,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4863,7 +5097,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715484,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp6553387",
@@ -4879,7 +5114,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715483,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp4917",
@@ -4887,7 +5123,7 @@
 "title": "The Boondock Saints",
 "original": "Святые из Бундока",
 "year": 1999,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -4895,7 +5131,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715482,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp6437",
@@ -4903,7 +5140,7 @@
 "title": "Dogma",
 "original": "Догма",
 "year": 1999,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -4911,7 +5148,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715481,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp984357",
@@ -4919,7 +5157,7 @@
 "title": "Mutafukaz",
 "original": "Мазафакер",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 10,
 "genre": "",
 "director": "",
@@ -4929,7 +5167,8 @@
 "added": 1797019715480,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp273064",
@@ -4937,7 +5176,7 @@
 "title": "Death Proof",
 "original": "Доказательство смерти",
 "year": 2007,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -4945,7 +5184,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715479,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp555",
@@ -4953,7 +5193,7 @@
 "title": "The Big Lebowski",
 "original": "Большой Лебовски",
 "year": 1998,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -4961,7 +5201,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715478,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp572035",
@@ -5106,7 +5347,7 @@
 "title": "The War with Grandpa",
 "original": "Дедушка нелегкого поведения",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -5114,7 +5355,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715469,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp671860",
@@ -5122,7 +5364,7 @@
 "title": "Sherlock Gnomes",
 "original": "Шерлок Гномс",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 5,
 "genre": "",
 "director": "",
@@ -5132,7 +5374,8 @@
 "added": 1797019715468,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp839",
@@ -5140,7 +5383,7 @@
 "title": "Spirit: Stallion of the Cimarron",
 "original": "Спирит: Душа прерий",
 "year": 2002,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -5150,7 +5393,8 @@
 "added": 1797019715467,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp835086",
@@ -5158,7 +5402,7 @@
 "title": "Ford v Ferrari",
 "original": "Ford против Ferrari",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -5166,7 +5410,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715466,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1236567",
@@ -5174,7 +5419,7 @@
 "title": "Promising Young Woman",
 "original": "Девушка, подающая надежды",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5182,7 +5427,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715465,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1188529",
@@ -5190,7 +5436,7 @@
 "title": "Knives Out",
 "original": "Достать ножи",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 9,
 "genre": "",
 "director": "",
@@ -5198,7 +5444,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715464,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1008444",
@@ -5206,7 +5453,7 @@
 "title": "Deadpool & Wolverine",
 "original": "Дэдпул и Росомаха",
 "year": 2024,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5214,7 +5461,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715463,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1044450",
@@ -5222,7 +5470,7 @@
 "title": "Fast & Furious Presents: Hobbs & Shaw",
 "original": "Форсаж: Хоббс и Шоу",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5230,7 +5478,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715462,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp959062",
@@ -5238,7 +5487,7 @@
 "title": "Fast X",
 "original": "Форсаж 10",
 "year": 2023,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5246,7 +5495,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715461,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp866",
@@ -5254,7 +5504,7 @@
 "title": "Unbreakable",
 "original": "Неуязвимый",
 "year": 2000,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -5262,7 +5512,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715460,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp195563",
@@ -5270,7 +5521,7 @@
 "title": "1408",
 "original": "1408",
 "year": 2007,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5278,7 +5529,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715459,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1044601",
@@ -5286,7 +5538,7 @@
 "title": "Glass",
 "original": "Стекло",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5294,7 +5546,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715458,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1008445",
@@ -5302,7 +5555,7 @@
 "title": "Spider-Man: Far from Home",
 "original": "Человек-паук: Вдали от дома",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -5310,7 +5563,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715457,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1287544",
@@ -5318,7 +5572,7 @@
 "title": "The Marvels",
 "original": "Капитан Марвел 2",
 "year": 2023,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5326,7 +5580,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715456,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp4507204",
@@ -5334,7 +5589,7 @@
 "title": "Argylle",
 "original": "Аргайл: Супершпион",
 "year": 2024,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -5342,7 +5597,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715455,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp939785",
@@ -5350,7 +5606,7 @@
 "title": "Isle of Dogs",
 "original": "Остров собак",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5360,7 +5616,8 @@
 "added": 1797019715454,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp726838",
@@ -5368,7 +5625,7 @@
 "title": "Jojo Rabbit",
 "original": "Кролик Джоджо",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -5376,7 +5633,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715453,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp823956",
@@ -5384,7 +5642,7 @@
 "title": "Black Widow",
 "original": "Чёрная Вдова",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -5392,7 +5650,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715452,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp5460719",
@@ -5400,7 +5659,7 @@
 "title": "The Phoenician Scheme",
 "original": "Финикийская схема",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5408,7 +5667,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715451,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp686",
@@ -5416,7 +5676,7 @@
 "title": "Hannibal",
 "original": "Ганнибал",
 "year": 2001,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -5424,7 +5684,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715450,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp427878",
@@ -5432,7 +5693,7 @@
 "title": "Kung Fu Panda 2",
 "original": "Кунг-фу Панда 2",
 "year": 2011,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5442,7 +5703,8 @@
 "added": 1797019715449,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp4664634",
@@ -5450,7 +5712,7 @@
 "title": "Oppenheimer",
 "original": "Оппенгеймер",
 "year": 2023,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -5458,7 +5720,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715448,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp577673",
@@ -5466,7 +5729,7 @@
 "title": "The Place Beyond the Pines",
 "original": "Место под соснами",
 "year": 2012,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5474,7 +5737,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715447,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1044280",
@@ -5482,7 +5746,7 @@
 "title": "Guardians of the Galaxy Vol. 3",
 "original": "Стражи Галактики. Часть 3",
 "year": 2023,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -5490,7 +5754,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715446,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1282688",
@@ -5498,7 +5763,7 @@
 "title": "Thor: Love and Thunder",
 "original": "Тор: Любовь и гром",
 "year": 2022,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -5506,7 +5771,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715445,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp466581",
@@ -5514,7 +5780,7 @@
 "title": "Rise of the Guardians",
 "original": "Хранители снов",
 "year": 2012,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5524,7 +5790,8 @@
 "added": 1797019715444,
 "types": [
 "cartoon"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1199100",
@@ -5532,7 +5799,7 @@
 "title": "Free Guy",
 "original": "Главный герой",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -5540,7 +5807,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715443,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1227967",
@@ -5548,7 +5816,7 @@
 "title": "Venom: Let There Be Carnage",
 "original": "Веном 2",
 "year": 2021,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -5556,7 +5824,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715442,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp915178",
@@ -5564,7 +5833,7 @@
 "title": "Now You See Me: Now You Don't",
 "original": "Иллюзия обмана 3",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5572,7 +5841,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715441,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1125418",
@@ -5580,7 +5850,7 @@
 "title": "Hitman's Wife's Bodyguard",
 "original": "Телохранитель жены киллера",
 "year": 2020,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5588,7 +5858,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715440,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp690593",
@@ -5596,7 +5867,7 @@
 "title": "Spider-Man: Homecoming",
 "original": "Человек-паук: Возвращение домой",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -5604,7 +5875,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715439,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp6035",
@@ -5612,7 +5884,7 @@
 "title": "A Series of Unfortunate Events",
 "original": "Лемони Сникет: 33 несчастья",
 "year": 2004,
-"seenYear": 2026,
+"seenYear": 2022,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5620,7 +5892,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715438,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp663715",
@@ -5628,7 +5901,7 @@
 "title": "The Hunger Games: Mockingjay - Part 2",
 "original": "Голодные игры: Сойка-пересмешница. Часть II",
 "year": 2015,
-"seenYear": 2026,
+"seenYear": 2023,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5636,7 +5909,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715437,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1012431",
@@ -5644,7 +5918,7 @@
 "title": "X-Men: Dark Phoenix",
 "original": "Люди Икс: Тёмный Феникс",
 "year": 2019,
-"seenYear": 2026,
+"seenYear": 2021,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5652,7 +5926,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715436,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp261636",
@@ -5660,7 +5935,7 @@
 "title": "World War Z",
 "original": "Война миров Z",
 "year": 2013,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5668,7 +5943,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715435,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1320476",
@@ -5676,7 +5952,7 @@
 "title": "Mickey 17",
 "original": "Микки 17",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5684,7 +5960,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715434,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp723988",
@@ -5692,7 +5969,7 @@
 "title": "Alice Through the Looking Glass",
 "original": "Алиса в Зазеркалье",
 "year": 2016,
-"seenYear": 2026,
+"seenYear": 2024,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5700,7 +5977,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715433,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp817969",
@@ -5708,7 +5986,7 @@
 "title": "Murder on the Orient Express",
 "original": "Убийство в Восточном экспрессе",
 "year": 2017,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 8,
 "genre": "",
 "director": "",
@@ -5716,7 +5994,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715432,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp843479",
@@ -5724,7 +6003,7 @@
 "title": "Fantastic Beasts: The Crimes of Grindelwald",
 "original": "Фантастические твари: Преступления Грин-де-Вальда",
 "year": 2018,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 6,
 "genre": "",
 "director": "",
@@ -5732,7 +6011,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715431,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp1378893",
@@ -5740,7 +6020,7 @@
 "title": "Bugonia",
 "original": "Бугония",
 "year": 2025,
-"seenYear": 2026,
+"seenYear": 2025,
 "rating": 7,
 "genre": "",
 "director": "",
@@ -5748,7 +6028,8 @@
 "tmdb": null,
 "notes": "",
 "added": 1797019715430,
-"types": []
+"types": [],
+"rev": 1
 },
 {
 "id": "kp404900",
@@ -5756,7 +6037,7 @@
 "title": "Breaking Bad",
 "original": "Во все тяжкие",
 "year": 2008,
-"seenYear": 2026,
+"seenYear": 2020,
 "rating": 10,
 "genre": "",
 "director": "",
@@ -5766,7 +6047,8 @@
 "added": 1797019715429,
 "types": [
 "series"
-]
+],
+"rev": 1
 },
 {
 "id": "kp1044002",
