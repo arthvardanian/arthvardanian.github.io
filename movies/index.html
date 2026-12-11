@@ -90,7 +90,8 @@ h1{font-size:clamp(44px,8vw,84px)}
 <div class="bar"><div class="wrap chips" id="chips"></div><div class="wrap">
  <input id="q" type="search" placeholder="Search your films…" aria-label="Search">
  <select id="fGenre" aria-label="Genre"><option value="">All genres</option></select>
- <select id="fSeen" aria-label="Year seen"><option value="">Any year</option></select>
+ <select id="fSeen" aria-label="Year you watched it"><option value="">Watched: any year</option></select>
+ <select id="fRel" aria-label="Release year"><option value="">Released: any year</option></select>
  <select id="sort" aria-label="Sort">
   <option value="seen">Recently seen</option>
   <option value="rating">Highest rated</option>
@@ -251,12 +252,13 @@ function posterHTML(m){
  const h=hue(m.title);
  return `<div class="poster gen" style="background:hsl(${h} 45% 30%);--band:hsl(${(h+40)%360} 75% 55% / .55)"><span class="disp">${esc(m.title)}</span><small>${esc(m.year||'')}</small>${m.rating?`<span class="badge">★ ${m.rating}</span>`:''}</div>`;
 }
-function opts(sel,label,vals){const cur=$(sel).value;$(sel).innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option${String(v)===cur?' selected':''}>${esc(v)}</option>`).join('')}
+function opts(sel,label,vals,pre=''){const cur=$(sel).value;$(sel).innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option value="${esc(v)}"${String(v)===cur?' selected':''}>${esc(pre+v)}</option>`).join('')}
 function render(){
- const q=$('#q').value.trim().toLowerCase(),g=$('#fGenre').value,fy=$('#fSeen').value,s=$('#sort').value;
+ const q=$('#q').value.trim().toLowerCase(),g=$('#fGenre').value,fy=$('#fSeen').value,fr=$('#fRel').value,s=$('#sort').value;
  opts('#fGenre','All genres',[...new Set(movies.map(m=>m.genre).filter(Boolean))].sort());
- opts('#fSeen','Any year',[...new Set(movies.map(m=>m.seenYear).filter(Boolean))].sort((a,b)=>b-a));
- let list=movies.filter(m=>isType(m,curType)&&(!g||m.genre===g)&&(!fy||String(m.seenYear)===fy)&&(!q||[m.title,m.original,m.director,m.genre,m.notes,m.year].join(' ').toLowerCase().includes(q)));
+ opts('#fSeen','Watched: any year',[...new Set(movies.map(m=>m.seenYear).filter(Boolean))].sort((a,b)=>b-a),'Watched in ');
+ opts('#fRel','Released: any year',[...new Set(movies.map(m=>m.year).filter(Boolean))].sort((a,b)=>b-a),'Released in ');
+ let list=movies.filter(m=>isType(m,curType)&&(!g||m.genre===g)&&(!fy||String(m.seenYear)===fy)&&(!fr||String(m.year)===fr)&&(!q||[m.title,m.original,m.director,m.genre,m.notes,m.year].join(' ').toLowerCase().includes(q)));
  const by={seen:(a,b)=>(b.seenYear||0)-(a.seenYear||0)||(b.added||0)-(a.added||0),rating:(a,b)=>(b.rating||0)-(a.rating||0)||a.title.localeCompare(b.title),title:(a,b)=>a.title.localeCompare(b.title),year:(a,b)=>(b.year||0)-(a.year||0)};
  list.sort(by[s]);
  $('#chips').innerHTML=TYPES.map(([k,l])=>{const n=movies.filter(m=>isType(m,k)).length;return (n||k==='all'||k===curType)?`<button class="chip${k===curType?' on':''}" data-t="${k}">${l}<span>${n}</span></button>`:''}).join('');
@@ -358,7 +360,7 @@ $('#grid').addEventListener('click',e=>{
  const c=e.target.closest('.card');if(c&&!visitor)openEdit(movies.find(m=>m.id===c.dataset.id));
 });
 $('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;curType=b.dataset.t;history.replaceState(null,'',curType==='all'?location.pathname:'#'+curType);render()});
-['#q','#fGenre','#fSeen','#sort'].forEach(s=>$(s).addEventListener('input',render));
+['#q','#fGenre','#fSeen','#fRel','#sort'].forEach(s=>$(s).addEventListener('input',render));
 
 /* ---------- settings & backup ---------- */
 function openSettings(){$('#kInput').value=cfg.key;$('#lang').value=cfg.lang;$('#kMsg').textContent='';$('#sVeil').classList.add('on')}
