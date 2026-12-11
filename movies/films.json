@@ -21466,5 +21466,325 @@
 "added": 1797022703157,
 "types": [],
 "rev": 2
+},
+{
+"id": "kp942544",
+"kp": 942544,
+"title": "One Punch Man",
+"original": "Ванпанчмен",
+"year": 2015,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111037,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp749374",
+"kp": 749374,
+"title": "Attack on Titan",
+"original": "Атака титанов",
+"year": 2013,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111038,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp647602",
+"kp": 647602,
+"title": "Hunter x Hunter",
+"original": "Охотник х Охотник",
+"year": 2011,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111039,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp1381125",
+"kp": 1381125,
+"title": "Jujutsu Kaisen",
+"original": "Магическая битва",
+"year": 2020,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111040,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp1002686",
+"kp": 1002686,
+"title": "Mob Psycho 100",
+"original": "Моб Психо 100",
+"year": 2016,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111041,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp957840",
+"kp": 957840,
+"title": "Erased",
+"original": "Город, в котором меня нет",
+"year": 2016,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111042,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp841026",
+"kp": 841026,
+"title": "Akame ga Kill!",
+"original": "Убийца Акамэ!",
+"year": 2014,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111043,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp1249511",
+"kp": 1249511,
+"title": "Dr. Stone",
+"original": "Доктор Стоун",
+"year": 2019,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111044,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp4786341",
+"kp": 4786341,
+"title": "Hell's Paradise",
+"original": "Адский рай",
+"year": 2023,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111045,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp408596",
+"kp": 408596,
+"title": "Great Teacher Onizuka",
+"original": "Крутой учитель Онидзука",
+"year": 1999,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111046,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp283290",
+"kp": 283290,
+"title": "Naruto",
+"original": "Наруто",
+"year": 2002,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111047,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp335732",
+"kp": 335732,
+"title": "Golden Boy",
+"original": "Золотой парень",
+"year": 1995,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111048,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp4870795",
+"kp": 4870795,
+"title": "Sakamoto Days",
+"original": "Дни Сакамото",
+"year": 2025,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111049,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp5332447",
+"kp": 5332447,
+"title": "Mashle: Magic and Muscles",
+"original": "Магия и мускулы",
+"year": 2023,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111050,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp5377158",
+"kp": 5377158,
+"title": "Ninja Kamui",
+"original": "Ниндзя Камуи",
+"year": 2024,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111051,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
+},
+{
+"id": "kp7524629",
+"kp": 7524629,
+"title": "Gachiakuta",
+"original": "Гачиакута",
+"year": 2025,
+"seenYear": null,
+"rating": 0,
+"genre": "Animation",
+"director": "",
+"poster": "",
+"tmdb": null,
+"notes": "",
+"added": 1797026111052,
+"types": [
+"series",
+"anime"
+],
+"rev": 3
 }
 ]
