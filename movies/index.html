@@ -114,9 +114,14 @@ main{padding:24px 0 60px}
 .empty p{color:var(--mute);margin:0 0 16px}
 .empty ol{text-align:left;display:inline-block;margin:0 0 20px;color:var(--ink)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:999px;padding:0 20px;border:1px solid var(--line);background:none;font-weight:700;color:var(--ink);font-size:15px;text-decoration:none;cursor:pointer}
+body.visitor .quickbox,body.visitor #setBtn{display:none}
+body.visitor .card{cursor:default}
+.note{font-size:14px;color:var(--mute);font-style:italic;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .btn.pri{background:var(--acc);border-color:var(--acc);color:#1a0d0a}
 </style>
-<main><div class="wrap"><div class="grid" id="grid"></div></div></main>
+<main><div class="wrap"><div class="grid" id="grid"></div>
+ <p id="own" style="display:none;text-align:center;margin-top:40px;color:var(--mute);font-size:14px">Is this your list? <button class="btn" id="ownBtn" type="button">Edit it on this device</button></p>
+</div></main>
 
 <style>
 .veil{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;padding:16px;z-index:20}
@@ -178,6 +183,14 @@ ol.how{margin:0;padding-left:20px;font-size:15px}
   </label>
   <div class="acts"><button class="btn pri" id="kSave" type="button">Save settings</button><span id="kMsg" style="align-self:center;font-size:14px"></span></div>
   <hr style="border:0;border-top:1px solid var(--line);width:100%">
+  <p><b style="color:var(--ink)">Share your list with others</b></p>
+  <ol class="how">
+   <li>Click <b>Download list to publish</b> below. It saves a file called <code>films.json</code>.</li>
+   <li>Open <a href="https://github.com/arthvardanian/arthvardanian.github.io/upload/main/movies" target="_blank" rel="noopener">this upload page on GitHub</a>, drag the file in and click <b>Commit changes</b>.</li>
+   <li>In about a minute everyone who opens this page sees your list (they can look, not edit). Repeat whenever you've added new films.</li>
+  </ol>
+  <div class="acts"><button class="btn pri" id="pub" type="button">Download list to publish</button></div>
+  <hr style="border:0;border-top:1px solid var(--line);width:100%">
   <p>Your list is saved in this browser. Download a backup now and then, and use it to move your list to another device.</p>
   <div class="acts">
    <button class="btn" id="exp" type="button">Download backup</button>
@@ -235,12 +248,12 @@ function render(){
  list.sort(by[s]);
  $('#count').textContent=list.length===movies.length?'':`${list.length} of ${movies.length}`;
  const grid=$('#grid');
- if(!movies.length){grid.style.display='block';grid.innerHTML=cfg.key?`<div class="empty"><h2>Your wall is empty</h2><p>Type the first film you remember in the box above and pick it from the list.</p></div>`:`<div class="empty"><h2>One-time setup</h2><p>To get posters automatically, connect a free TMDB key (takes about 5 minutes).</p><button class="btn pri" id="setup2">Set it up</button></div>`;}
+ if(!movies.length){grid.style.display='block';grid.innerHTML=visitor?'<div class="empty"><p>Loading…</p></div>':cfg.key?`<div class="empty"><h2>Your wall is empty</h2><p>Type the first film you remember in the box above and pick it from the list.</p></div>`:`<div class="empty"><h2>One-time setup</h2><p>To get posters automatically, connect a free TMDB key (takes about 5 minutes).</p><button class="btn pri" id="setup2">Set it up</button></div>`;}
  else if(!list.length){grid.style.display='block';grid.innerHTML='<div class="empty"><p>No films match.</p></div>';}
  else{grid.style.display='';grid.innerHTML=list.map(m=>`<button class="card" data-id="${esc(m.id)}" aria-label="Edit ${esc(m.title)}">${posterHTML(m)}
   <div class="ttl">${esc(m.title)} ${m.year?`<span>(${esc(m.year)})</span>`:''}</div>
   <div class="meta"><span>${esc(m.director||'')}</span></div>
-  <div class="meta"><span>${m.seenYear?'Seen '+esc(m.seenYear):''}</span><span>${esc(m.genre||'')}</span></div></button>`).join('');}
+  <div class="meta"><span>${m.seenYear?'Seen '+esc(m.seenYear):''}</span><span>${esc(m.genre||'')}</span></div>${visitor&&m.notes?`<div class="note">${esc(m.notes)}</div>`:''}</button>`).join('');}
  $('#sTotal').textContent=movies.length;
  $('#sYear').textContent=movies.filter(m=>m.seenYear===thisYear).length;
  $('#sYearL').textContent='seen in '+thisYear;
@@ -328,7 +341,7 @@ $('#undo').addEventListener('click',()=>{if(lastDeleted){movies.push(lastDeleted
 function toast(msg){$('#undo').style.display=lastDeleted?'':'none';$('#tMsg').textContent=msg;$('#toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('#toast').classList.remove('on'),5000)}
 $('#grid').addEventListener('click',e=>{
  if(e.target.closest('#setup2'))return openSettings();
- const c=e.target.closest('.card');if(c)openEdit(movies.find(m=>m.id===c.dataset.id));
+ const c=e.target.closest('.card');if(c&&!visitor)openEdit(movies.find(m=>m.id===c.dataset.id));
 });
 ['#q','#fGenre','#fSeen','#sort'].forEach(s=>$(s).addEventListener('input',render));
 
@@ -344,25 +357,44 @@ $('#kSave').addEventListener('click',async()=>{
   for(const m of movies.filter(m=>!m.tmdb)){try{const r=await search(m.title);const hit=r.find(x=>m.year&&parseInt(x.release_date,10)===m.year)||r[0];if(hit){const d=await details(hit.id);Object.assign(m,{...d,title:m.title||d.title,year:m.year||d.year,genre:m.genre||d.genre,director:m.director||d.director});save();render()}}catch(e){}}
  }catch(e){$('#kMsg').textContent=e.message==='badkey'?'That key doesn’t work — check you copied all of it.':'Couldn’t reach TMDB right now.'}
 });
+function dl(n){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(movies,null,1)],{type:'application/json'}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+$('#pub').addEventListener('click',()=>dl('films.json'));
 $('#exp').addEventListener('click',()=>{
  const d=new Date(),n=`films-backup-${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}.json`;
- const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(movies,null,1)],{type:'application/json'}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+ dl(n);
 });
 $('#imp').addEventListener('change',async e=>{
  const f=e.target.files[0];e.target.value='';if(!f)return;
  try{
   const data=JSON.parse(await f.text());if(!Array.isArray(data))throw 0;
+  const added=merge(data);
+  save();render();closeAll();toast(`Restored ${added} film${added===1?'':'s'}`);
+ }catch(err){toast('That file isn’t a films backup')}
+});
+function merge(data){
   let added=0;
   for(const x of data){if(!x||typeof x.title!=='string')continue;
    const key=m=>(m.tmdb||m.title.toLowerCase())+'|'+(m.seenYear||'');
    if(movies.some(m=>key(m)===key(x)))continue;
-   movies.push({id:x.id||newId(),title:x.title.slice(0,200),original:String(x.original||''),year:+x.year||null,seenYear:+x.seenYear||null,genre:String(x.genre||''),director:String(x.director||''),poster:/^\/[\w.-]+$/.test(x.poster||'')?x.poster:'',tmdb:+x.tmdb||null,rating:Math.min(10,Math.max(0,+x.rating||0)),notes:String(x.notes||''),added:+x.added||Date.now()});added++}
-  save();render();closeAll();toast(`Restored ${added} film${added===1?'':'s'}`);
- }catch(err){toast('That file isn’t a films backup')}
-});
+   movies.push({id:String(x.id||newId()),title:x.title.slice(0,200),original:String(x.original||''),year:+x.year||null,seenYear:+x.seenYear||null,genre:String(x.genre||''),director:String(x.director||''),poster:/^\/[\w.-]+$/.test(x.poster||'')?x.poster:'',tmdb:+x.tmdb||null,rating:Math.min(10,Math.max(0,+x.rating||0)),notes:String(x.notes||''),added:+x.added||Date.now()});added++}
+  return added;
+}
 
 $('#qYear').value=store.get('films.qy','')||thisYear;
+let visitor=!movies.length&&!store.get('films.owner',false)&&!cfg.key;
+if(movies.length)store.set('films.owner',true);
+document.body.classList.toggle('visitor',visitor);
 render();
+fetch('films.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(data=>{
+ if(!Array.isArray(data))data=[];
+ if(visitor){
+  if(!data.length){visitor=false;document.body.classList.remove('visitor');render();return}
+  movies=[];merge(data);render();
+  document.querySelector('.sub').textContent=`${movies.length} films, with ratings and notes.`;
+  $('#own').style.display='';
+ }
+});
+$('#ownBtn').addEventListener('click',()=>{visitor=false;document.body.classList.remove('visitor');store.set('films.owner',true);save();$('#own').style.display='none';document.querySelector('.sub').textContent='Type a title and the year you saw it. Poster and details fill in by themselves.';render();openSettings()});
 }
 </script>
 </body>
