@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Films I've seen</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ff4f3a'/><text x='50' y='70' font-size='60' text-anchor='middle' fill='%231a0d0a' font-family='Arial' font-weight='900'>F</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#15101f;--panel:#221a33;--line:#3a2f52;--ink:#f4eee6;--mute:#b8aecb;--acc:#ff4f3a;--star:#ffc94a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.disp{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;line-height:1.05;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--star)}
+:focus-visible{outline:3px solid var(--star);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--acc);color:#1a0d0a;padding:28px 0 26px;position:relative}
+.top{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between}
+h1{font-size:clamp(44px,8vw,84px)}
+.sub{margin:6px 0 0;font-weight:500}
+.gear{background:#1a0d0a22;border:0;border-radius:999px;min-height:44px;padding:0 18px;font-weight:700;color:#1a0d0a}
+.quickbox{position:relative;max-width:760px;margin-top:20px}
+.quick{display:flex;gap:6px;background:#1a0d0a;border-radius:999px;padding:6px}
+.quick input{flex:1;background:none;border:0;color:#fff;font-size:18px;padding:0 18px;min-height:52px;outline:0}
+.quick input::placeholder{color:#fff9}
+.quick .qy{flex:0 0 92px;padding:0 10px;text-align:center;border-left:1px solid #fff3;border-radius:0}
+.quick:focus-within{box-shadow:0 0 0 3px var(--star)}
+.add{background:var(--acc);color:#1a0d0a;border:0;border-radius:999px;padding:0 24px;min-height:52px;font-weight:700;font-size:17px}
+.sugg{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 40px #000a;z-index:15;overflow:hidden;display:none}
+.sugg.on{display:block}
+.sugg button{display:grid;grid-template-columns:46px minmax(0,1fr);gap:12px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:8px 12px}
+.sugg button:last-child{border-bottom:0}
+.sugg button.sel,.sugg button:hover{background:#ffffff12}
+.sugg img,.sugg .ph{width:46px;aspect-ratio:2/3;object-fit:cover;border-radius:4px;background:var(--line)}
+.sugg b{display:block;line-height:1.25}
+.sugg small{color:var(--mute)}
+.sugg .msg{padding:14px 16px;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:22px;border-radius:14px;overflow:hidden}
+.stat{background:#ff6a57;padding:12px 16px}
+.stat b{display:block;font:900 clamp(30px,5vw,46px)/1 "Big Shoulders Display",sans-serif;overflow-wrap:anywhere}
+.stat span{font-size:14px;font-weight:500}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.quick{flex-wrap:wrap;border-radius:20px}.quick input{flex-basis:100%}.quick .qy{border-left:0;flex:1}}
+</style>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <div><h1>Films I've seen</h1><p class="sub">Type a title and the year you saw it. Poster and details fill in by themselves.</p></div>
+   <button class="gear" id="setBtn">Settings &amp; backup</button>
+  </div>
+  <div class="quickbox">
+   <form class="quick" id="quick" autocomplete="off">
+    <input id="qTitle" placeholder="Type a film you've seen…" aria-label="Film title" maxlength="200" role="combobox" aria-expanded="false" aria-controls="sugg">
+    <input id="qYear" class="qy" type="number" min="1900" max="2100" inputmode="numeric" aria-label="Year you saw it" title="Year you saw it">
+    <button class="add" type="submit">Add</button>
+   </form>
+   <div class="sugg" id="sugg" role="listbox"></div>
+  </div>
+  <div class="stats">
+   <div class="stat"><b id="sTotal">0</b><span>films seen</span></div>
+   <div class="stat"><b id="sYear">0</b><span id="sYearL">this year</span></div>
+   <div class="stat"><b id="sAvg">–</b><span>average rating</span></div>
+   <div class="stat"><b id="sGenre">–</b><span>top genre</span></div>
+  </div>
+ </div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.bar input,.bar select{background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 12px;font-size:16px}
+#q{flex:1 1 220px}
+#count{color:var(--mute);font-size:14px;margin-left:auto}
+@media(max-width:900px){.bar{position:static}}
+</style>
+<div class="bar"><div class="wrap">
+ <input id="q" type="search" placeholder="Search your films…" aria-label="Search">
+ <select id="fGenre" aria-label="Genre"><option value="">All genres</option></select>
+ <select id="fSeen" aria-label="Year seen"><option value="">Any year</option></select>
+ <select id="sort" aria-label="Sort">
+  <option value="seen">Recently seen</option>
+  <option value="rating">Highest rated</option>
+  <option value="title">Title A–Z</option>
+  <option value="year">Release year</option>
+ </select>
+ <span id="count"></span>
+</div></div>
+
+<style>
+main{padding:24px 0 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:22px 18px}
+.card{background:none;border:0;padding:0;text-align:left;display:flex;flex-direction:column;gap:6px;color:var(--ink)}
+.poster{aspect-ratio:2/3;border-radius:10px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;box-shadow:0 10px 24px #0007;transition:transform .15s}
+.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card:hover .poster{transform:translateY(-4px)}
+.poster.gen::before{content:"";position:absolute;left:-20%;right:-20%;top:46%;height:30%;background:var(--band);transform:rotate(-12deg)}
+.poster .disp{position:relative;font-size:26px;overflow-wrap:anywhere;color:#fff;text-shadow:0 2px 10px #0006}
+.poster small{position:relative;font-weight:700;color:#fffc;font-size:14px}
+.badge{position:absolute;top:8px;right:8px;background:#15101fe6;color:var(--star);border-radius:999px;padding:2px 9px;font-weight:700;font-size:14px}
+.ttl{font-weight:700;line-height:1.25}
+.ttl span,.meta{font-size:14px;color:var(--mute);font-weight:400}
+.meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.empty{text-align:center;padding:50px 20px;border:2px dashed var(--line);border-radius:18px;max-width:720px;margin:0 auto}
+.empty h2{font-size:40px;margin-bottom:8px}
+.empty p{color:var(--mute);margin:0 0 16px}
+.empty ol{text-align:left;display:inline-block;margin:0 0 20px;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:999px;padding:0 20px;border:1px solid var(--line);background:none;font-weight:700;color:var(--ink);font-size:15px;text-decoration:none;cursor:pointer}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#1a0d0a}
+</style>
+<main><div class="wrap"><div class="grid" id="grid"></div></div></main>
+
+<style>
+.veil{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;padding:16px;z-index:20}
+.veil.on{display:flex}
+.dlg{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;width:min(580px,100%);max-height:calc(100vh - 32px);overflow:auto;display:grid;gap:14px}
+.dlg h2{font-size:34px}
+.dlg p{margin:0;color:var(--mute);font-size:15px}
+.dlg label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.dlg input,.dlg textarea,.dlg select{background:var(--bg);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 12px;font-size:16px;color:var(--ink)}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ehead{display:grid;grid-template-columns:90px minmax(0,1fr);gap:14px;align-items:center}
+.ehead .poster{padding:0;box-shadow:none}
+.rate{display:flex;flex-wrap:wrap;gap:4px}
+.rate button{width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--bg);font-weight:700}
+.rate button.on{background:var(--star);border-color:var(--star);color:#1a0d0a}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.acts .del{margin-left:auto;color:var(--acc)}
+.acts .del.arm{background:var(--acc);color:#1a0d0a}
+ol.how{margin:0;padding-left:20px;font-size:15px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:999px;padding:8px 8px 8px 20px;display:none;gap:12px;align-items:center;z-index:30;font-weight:500;max-width:calc(100% - 24px)}
+.toast.on{display:flex}
+.toast button{background:var(--acc);border:0;border-radius:999px;min-height:40px;padding:0 16px;font-weight:700;color:#1a0d0a}
+</style>
+
+<div class="veil" id="eVeil">
+ <form class="dlg" id="eForm" autocomplete="off">
+  <div class="ehead"><div class="poster" id="ePoster"></div><h2 id="eH">Edit film</h2></div>
+  <label>Title<input id="iTitle" required maxlength="200"></label>
+  <div class="row">
+   <label>Release year<input id="iYear" type="number" min="1880" max="2100" inputmode="numeric"></label>
+   <label>Year you saw it<input id="iSeen" type="number" min="1900" max="2100" inputmode="numeric"></label>
+  </div>
+  <div class="row">
+   <label>Genre<input id="iGenre" maxlength="40"></label>
+   <label>Director<input id="iDir" maxlength="120"></label>
+  </div>
+  <div><label>Your rating (tap again to clear)</label><div class="rate" id="rate"></div></div>
+  <label>Notes<textarea id="iNotes" rows="3" maxlength="2000" placeholder="Where, with whom, what stuck with you…"></textarea></label>
+  <div class="acts">
+   <button type="submit" class="btn pri">Save</button>
+   <button type="button" class="btn" data-close>Cancel</button>
+   <button type="button" class="btn del" id="del">Delete</button>
+  </div>
+ </form>
+</div>
+
+<div class="veil" id="sVeil">
+ <div class="dlg">
+  <h2>Settings &amp; backup</h2>
+  <p>Posters and details come from TMDB, a free movie database. It needs a free key, which stays only in this browser.</p>
+  <ol class="how">
+   <li>Create a free account at <a href="https://www.themoviedb.org/signup" target="_blank" rel="noopener">themoviedb.org</a>.</li>
+   <li>Open <a href="https://www.themoviedb.org/settings/api" target="_blank" rel="noopener">Settings → API</a> and request a key (choose “Developer”, personal use).</li>
+   <li>Copy the <b>API Read Access Token</b> (the long one) or the <b>API Key</b> and paste it below.</li>
+  </ol>
+  <label>TMDB key or token<input id="kInput" type="password" placeholder="Paste here" spellcheck="false"></label>
+  <label>Show film titles in
+   <select id="lang"><option value="en-US">English</option><option value="ru-RU">Русский</option></select>
+  </label>
+  <div class="acts"><button class="btn pri" id="kSave" type="button">Save settings</button><span id="kMsg" style="align-self:center;font-size:14px"></span></div>
+  <hr style="border:0;border-top:1px solid var(--line);width:100%">
+  <p>Your list is saved in this browser. Download a backup now and then, and use it to move your list to another device.</p>
+  <div class="acts">
+   <button class="btn" id="exp" type="button">Download backup</button>
+   <label class="btn" style="display:inline-flex;color:var(--ink)">Restore from backup<input id="imp" type="file" accept=".json,application/json" hidden></label>
+  </div>
+  <div class="acts"><button class="btn" data-close type="button">Close</button></div>
+ </div>
+</div>
+<div class="toast" id="toast"><span id="tMsg"></span><button id="undo">Undo</button></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const newId=()=>(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const IMG='https://image.tmdb.org/t/p/';
+let movies=store.get('films.v1',[]),cfg=store.get('films.cfg',{key:'',lang:'en-US'}),editing=null,rating=0,lastDeleted=null,toastT;
+const thisYear=new Date().getFullYear();
+const save=()=>store.set('films.v1',movies);
+const hue=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))%360;return h};
+
+/* ---------- TMDB ---------- */
+async function tmdb(path,params={}){
+ const k=cfg.key.trim();if(!k)throw new Error('nokey');
+ const u=new URL('https://api.themoviedb.org/3'+path);
+ Object.entries({language:cfg.lang,...params}).forEach(([a,b])=>u.searchParams.set(a,b));
+ const h={accept:'application/json'};
+ if(k.length>40)h.Authorization='Bearer '+k;else u.searchParams.set('api_key',k);
+ const r=await fetch(u,{headers:h});
+ if(r.status===401)throw new Error('badkey');
+ if(!r.ok)throw new Error('http'+r.status);
+ return r.json();
+}
+const search=q=>tmdb('/search/movie',{query:q,include_adult:'false'}).then(d=>(d.results||[]).slice(0,6));
+async function details(id){
+ const d=await tmdb('/movie/'+id,{append_to_response:'credits'});
+ const dir=(d.credits?.crew||[]).filter(c=>c.job==='Director').map(c=>c.name).slice(0,2).join(', ');
+ return{tmdb:d.id,title:d.title||'',original:d.original_title||'',year:parseInt(d.release_date,10)||null,genre:d.genres?.[0]?.name||'',director:dir,poster:d.poster_path||'',runtime:d.runtime||0};
+}
+
+/* ---------- render ---------- */
+function posterHTML(m){
+ if(m.poster)return `<div class="poster"><img src="${IMG}w342${esc(m.poster)}" alt="" loading="lazy">${m.rating?`<span class="badge">★ ${m.rating}</span>`:''}</div>`;
+ const h=hue(m.title);
+ return `<div class="poster gen" style="background:hsl(${h} 45% 30%);--band:hsl(${(h+40)%360} 75% 55% / .55)"><span class="disp">${esc(m.title)}</span><small>${esc(m.year||'')}</small>${m.rating?`<span class="badge">★ ${m.rating}</span>`:''}</div>`;
+}
+function opts(sel,label,vals){const cur=$(sel).value;$(sel).innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option${String(v)===cur?' selected':''}>${esc(v)}</option>`).join('')}
+function render(){
+ const q=$('#q').value.trim().toLowerCase(),g=$('#fGenre').value,fy=$('#fSeen').value,s=$('#sort').value;
+ opts('#fGenre','All genres',[...new Set(movies.map(m=>m.genre).filter(Boolean))].sort());
+ opts('#fSeen','Any year',[...new Set(movies.map(m=>m.seenYear).filter(Boolean))].sort((a,b)=>b-a));
+ let list=movies.filter(m=>(!g||m.genre===g)&&(!fy||String(m.seenYear)===fy)&&(!q||[m.title,m.original,m.director,m.genre,m.notes,m.year].join(' ').toLowerCase().includes(q)));
+ const by={seen:(a,b)=>(b.seenYear||0)-(a.seenYear||0)||(b.added||0)-(a.added||0),rating:(a,b)=>(b.rating||0)-(a.rating||0)||a.title.localeCompare(b.title),title:(a,b)=>a.title.localeCompare(b.title),year:(a,b)=>(b.year||0)-(a.year||0)};
+ list.sort(by[s]);
+ $('#count').textContent=list.length===movies.length?'':`${list.length} of ${movies.length}`;
+ const grid=$('#grid');
+ if(!movies.length){grid.style.display='block';grid.innerHTML=cfg.key?`<div class="empty"><h2>Your wall is empty</h2><p>Type the first film you remember in the box above and pick it from the list.</p></div>`:`<div class="empty"><h2>One-time setup</h2><p>To get posters automatically, connect a free TMDB key (takes about 5 minutes).</p><button class="btn pri" id="setup2">Set it up</button></div>`;}
+ else if(!list.length){grid.style.display='block';grid.innerHTML='<div class="empty"><p>No films match.</p></div>';}
+ else{grid.style.display='';grid.innerHTML=list.map(m=>`<button class="card" data-id="${esc(m.id)}" aria-label="Edit ${esc(m.title)}">${posterHTML(m)}
+  <div class="ttl">${esc(m.title)} ${m.year?`<span>(${esc(m.year)})</span>`:''}</div>
+  <div class="meta"><span>${esc(m.director||'')}</span></div>
+  <div class="meta"><span>${m.seenYear?'Seen '+esc(m.seenYear):''}</span><span>${esc(m.genre||'')}</span></div></button>`).join('');}
+ $('#sTotal').textContent=movies.length;
+ $('#sYear').textContent=movies.filter(m=>m.seenYear===thisYear).length;
+ $('#sYearL').textContent='seen in '+thisYear;
+ const rated=movies.filter(m=>m.rating);
+ $('#sAvg').textContent=rated.length?(rated.reduce((a,m)=>a+m.rating,0)/rated.length).toFixed(1)+'/10':'–';
+ const gc={};movies.forEach(m=>{if(m.genre)gc[m.genre]=(gc[m.genre]||0)+1});
+ const top=Object.entries(gc).sort((a,b)=>b[1]-a[1])[0];
+ $('#sGenre').textContent=top?top[0]:'–';
+}
+
+/* ---------- quick add with suggestions ---------- */
+let results=[],sel=0,timer=null,seq=0;
+const sugg=$('#sugg');
+function showSugg(html){sugg.innerHTML=html;sugg.classList.toggle('on',!!html);$('#qTitle').setAttribute('aria-expanded',!!html)}
+function drawSugg(){
+ if(!results.length)return showSugg('<div class="msg">Nothing found. Press Add to save just the title.</div>');
+ showSugg(results.map((r,i)=>`<button type="button" role="option" data-i="${i}" class="${i===sel?'sel':''}">${r.poster_path?`<img src="${IMG}w92${esc(r.poster_path)}" alt="">`:'<span class="ph"></span>'}<span><b>${esc(r.title)}</b><small>${esc((r.release_date||'').slice(0,4)||'—')}${r.original_title&&r.original_title!==r.title?' · '+esc(r.original_title):''}</small></span></button>`).join(''));
+}
+$('#qTitle').addEventListener('input',()=>{
+ clearTimeout(timer);const q=$('#qTitle').value.trim();
+ if(q.length<2){results=[];showSugg('');return}
+ if(!cfg.key){showSugg('<div class="msg">Add your TMDB key in Settings to see posters. Press Add to save just the title.</div>');return}
+ timer=setTimeout(async()=>{
+  const my=++seq;
+  try{const r=await search(q);if(my!==seq)return;results=r;sel=0;drawSugg()}
+  catch(e){if(my===seq)showSugg(`<div class="msg">${e.message==='badkey'?'Your TMDB key isn’t working. Check it in Settings.':'Couldn’t reach TMDB. Check your connection.'}</div>`)}
+ },300);
+});
+$('#qTitle').addEventListener('keydown',e=>{
+ if(!results.length||!sugg.classList.contains('on'))return;
+ if(e.key==='ArrowDown'){e.preventDefault();sel=(sel+1)%results.length;drawSugg()}
+ else if(e.key==='ArrowUp'){e.preventDefault();sel=(sel-1+results.length)%results.length;drawSugg()}
+ else if(e.key==='Escape'){showSugg('')}
+});
+sugg.addEventListener('mousedown',e=>e.preventDefault());
+sugg.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)addFrom(results[+b.dataset.i])});
+document.addEventListener('click',e=>{if(!e.target.closest('.quickbox'))showSugg('')});
+$('#quick').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const typed=$('#qTitle').value.trim();if(!typed)return;
+ if(results.length&&sugg.classList.contains('on'))return addFrom(results[sel]);
+ if(cfg.key){try{const r=await search(typed);if(r.length)return addFrom(r[0])}catch(err){}}
+ addFilm({title:typed});
+});
+async function addFrom(r){
+ let info={tmdb:r.id,title:r.title,original:r.original_title,year:parseInt(r.release_date,10)||null,poster:r.poster_path||'',genre:'',director:''};
+ addFilm(info,true);
+ try{const d=await details(r.id);const m=movies.find(x=>x.tmdb===r.id&&x.id===lastAdded);if(m){Object.assign(m,d);save();render()}}catch(e){}
+}
+let lastAdded=null;
+function addFilm(info,fromTmdb){
+ const sy=parseInt($('#qYear').value,10);store.set('films.qy',$('#qYear').value);
+ if(info.tmdb&&movies.some(m=>m.tmdb===info.tmdb&&m.seenYear===(sy||null))){toast(`“${info.title}” is already on your wall`);reset();return}
+ const m={id:newId(),title:info.title,original:info.original||'',year:info.year||null,seenYear:Number.isFinite(sy)?sy:null,genre:info.genre||'',director:info.director||'',poster:info.poster||'',tmdb:info.tmdb||null,rating:0,notes:'',added:Date.now()};
+ movies.push(m);lastAdded=m.id;save();render();reset();
+ lastDeleted=null;toast(`Added “${m.title}” — tap it to rate`);
+}
+function reset(){$('#qTitle').value='';results=[];showSugg('');$('#qTitle').focus()}
+
+/* ---------- edit ---------- */
+function drawRate(){$('#rate').innerHTML=[1,2,3,4,5,6,7,8,9,10].map(n=>`<button type="button" data-r="${n}" class="${n===rating?'on':''}" aria-label="${n} out of 10">${n}</button>`).join('')}
+function openEdit(m){
+ editing=m;rating=m.rating||0;
+ $('#ePoster').outerHTML=posterHTML({...m,rating:0}).replace('class="poster','id="ePoster" class="poster');
+ $('#iTitle').value=m.title;$('#iYear').value=m.year||'';$('#iSeen').value=m.seenYear||'';$('#iGenre').value=m.genre||'';$('#iDir').value=m.director||'';$('#iNotes').value=m.notes||'';
+ $('#del').classList.remove('arm');$('#del').textContent='Delete';
+ drawRate();$('#eVeil').classList.add('on');
+}
+const closeAll=()=>{document.querySelectorAll('.veil').forEach(v=>v.classList.remove('on'));editing=null};
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',closeAll));
+document.querySelectorAll('.veil').forEach(v=>v.addEventListener('click',e=>{if(e.target===v)closeAll()}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
+$('#rate').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;const n=+b.dataset.r;rating=rating===n?0:n;drawRate()});
+$('#eForm').addEventListener('submit',e=>{
+ e.preventDefault();if(!editing)return;
+ const num=v=>{const n=parseInt(v,10);return Number.isFinite(n)?n:null};
+ Object.assign(editing,{title:$('#iTitle').value.trim()||editing.title,year:num($('#iYear').value),seenYear:num($('#iSeen').value),genre:$('#iGenre').value.trim(),director:$('#iDir').value.trim(),notes:$('#iNotes').value.trim(),rating});
+ save();closeAll();render();
+});
+$('#del').addEventListener('click',()=>{
+ const b=$('#del');if(!b.classList.contains('arm')){b.classList.add('arm');b.textContent='Tap again to delete';return}
+ lastDeleted=editing;movies=movies.filter(m=>m!==editing);save();closeAll();render();toast(`Deleted “${lastDeleted.title}”`);
+});
+$('#undo').addEventListener('click',()=>{if(lastDeleted){movies.push(lastDeleted);lastDeleted=null;save();render()}$('#toast').classList.remove('on')});
+function toast(msg){$('#undo').style.display=lastDeleted?'':'none';$('#tMsg').textContent=msg;$('#toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('#toast').classList.remove('on'),5000)}
+$('#grid').addEventListener('click',e=>{
+ if(e.target.closest('#setup2'))return openSettings();
+ const c=e.target.closest('.card');if(c)openEdit(movies.find(m=>m.id===c.dataset.id));
+});
+['#q','#fGenre','#fSeen','#sort'].forEach(s=>$(s).addEventListener('input',render));
+
+/* ---------- settings & backup ---------- */
+function openSettings(){$('#kInput').value=cfg.key;$('#lang').value=cfg.lang;$('#kMsg').textContent='';$('#sVeil').classList.add('on')}
+$('#setBtn').addEventListener('click',openSettings);
+$('#kSave').addEventListener('click',async()=>{
+ cfg={key:$('#kInput').value.trim(),lang:$('#lang').value};store.set('films.cfg',cfg);
+ if(!cfg.key){$('#kMsg').textContent='Saved without a key.';render();return}
+ $('#kMsg').textContent='Checking…';
+ try{await tmdb('/configuration');$('#kMsg').textContent='✓ Connected to TMDB';render();
+  // fill in posters for films saved without one
+  for(const m of movies.filter(m=>!m.tmdb)){try{const r=await search(m.title);const hit=r.find(x=>m.year&&parseInt(x.release_date,10)===m.year)||r[0];if(hit){const d=await details(hit.id);Object.assign(m,{...d,title:m.title||d.title,year:m.year||d.year,genre:m.genre||d.genre,director:m.director||d.director});save();render()}}catch(e){}}
+ }catch(e){$('#kMsg').textContent=e.message==='badkey'?'That key doesn’t work — check you copied all of it.':'Couldn’t reach TMDB right now.'}
+});
+$('#exp').addEventListener('click',()=>{
+ const d=new Date(),n=`films-backup-${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}.json`;
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(movies,null,1)],{type:'application/json'}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+});
+$('#imp').addEventListener('change',async e=>{
+ const f=e.target.files[0];e.target.value='';if(!f)return;
+ try{
+  const data=JSON.parse(await f.text());if(!Array.isArray(data))throw 0;
+  let added=0;
+  for(const x of data){if(!x||typeof x.title!=='string')continue;
+   const key=m=>(m.tmdb||m.title.toLowerCase())+'|'+(m.seenYear||'');
+   if(movies.some(m=>key(m)===key(x)))continue;
+   movies.push({id:x.id||newId(),title:x.title.slice(0,200),original:String(x.original||''),year:+x.year||null,seenYear:+x.seenYear||null,genre:String(x.genre||''),director:String(x.director||''),poster:/^\/[\w.-]+$/.test(x.poster||'')?x.poster:'',tmdb:+x.tmdb||null,rating:Math.min(10,Math.max(0,+x.rating||0)),notes:String(x.notes||''),added:+x.added||Date.now()});added++}
+  save();render();closeAll();toast(`Restored ${added} film${added===1?'':'s'}`);
+ }catch(err){toast('That file isn’t a films backup')}
+});
+
+$('#qYear').value=store.get('films.qy','')||thisYear;
+render();
+}
+</script>
+</body>
+</html>
