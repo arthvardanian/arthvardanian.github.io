@@ -654,5 +654,2333 @@
 "Game of Thrones",
 "The Winter Soldier"
 ]
+},
+{
+"kp": 712,
+"title": "Insomnia",
+"original": "",
+"year": 2002,
+"type": "movie",
+"reason": "Nolan’s Alaska cop thriller with Pacino and a great Robin Williams.",
+"why": [
+"Memento",
+"Prisoners"
+],
+"because": [
+"Memento",
+"Prisoners"
+]
+},
+{
+"kp": 363,
+"title": "L.A. Confidential",
+"original": "",
+"year": 1997,
+"type": "movie",
+"reason": "Corrupt 1950s cops and a mystery that keeps getting bigger.",
+"why": [
+"The Departed",
+"Gangster Squad"
+],
+"because": [
+"The Departed",
+"Gangster Squad"
+]
+},
+{
+"kp": 365,
+"title": "Chinatown",
+"original": "",
+"year": 1974,
+"type": "movie",
+"reason": "The classic detective noir everything else borrows from.",
+"why": [
+"Zodiac",
+"The Departed"
+],
+"because": [
+"Zodiac",
+"The Departed"
+]
+},
+{
+"kp": 22797,
+"title": "Infernal Affairs",
+"original": "",
+"year": 2002,
+"type": "movie",
+"reason": "The Hong Kong original that The Departed remade.",
+"why": [
+"The Departed",
+"Cell 211"
+],
+"because": [
+"The Departed",
+"Cell 211"
+]
+},
+{
+"kp": 566283,
+"title": "Snowpiercer",
+"original": "",
+"year": 2013,
+"type": "movie",
+"reason": "Bong Joon-ho’s train-to-the-end-of-the-world thriller.",
+"why": [
+"Parasite",
+"V for Vendetta"
+],
+"because": [
+"Parasite",
+"V for Vendetta"
+]
+},
+{
+"kp": 250278,
+"title": "The Host",
+"original": "",
+"year": 2006,
+"type": "movie",
+"reason": "Bong Joon-ho’s monster movie that’s really a family drama.",
+"why": [
+"Parasite",
+"Memories of Murder"
+],
+"because": [
+"Parasite",
+"Memories of Murder"
+]
+},
+{
+"kp": 944958,
+"title": "The Wailing",
+"original": "",
+"year": 2016,
+"type": "movie",
+"reason": "Korean village horror-mystery; creepy, smart, unpredictable.",
+"why": [
+"Memories of Murder",
+"The Shining"
+],
+"because": [
+"Memories of Murder",
+"The Shining"
+]
+},
+{
+"kp": 977288,
+"title": "Train to Busan",
+"original": "",
+"year": 2016,
+"type": "movie",
+"reason": "The best zombie thriller in years — and it makes you cry.",
+"why": [
+"World War Z"
+],
+"because": [
+"World War Z"
+]
+},
+{
+"kp": 484866,
+"title": "The Man from Nowhere",
+"original": "",
+"year": 2010,
+"type": "movie",
+"reason": "Korean Léon: a quiet loner saves a girl, brutally.",
+"why": [
+"Léon",
+"Oldboy"
+],
+"because": [
+"Léon",
+"Oldboy"
+]
+},
+{
+"kp": 103416,
+"title": "A Bittersweet Life",
+"original": "",
+"year": 2005,
+"type": "movie",
+"reason": "Stylish Korean gangster revenge from the I Saw the Devil director.",
+"why": [
+"Oldboy",
+"Drive"
+],
+"because": [
+"Oldboy",
+"Drive"
+]
+},
+{
+"kp": 737569,
+"title": "New World",
+"original": "",
+"year": 2013,
+"type": "movie",
+"reason": "Undercover cop deep in a Korean crime syndicate.",
+"why": [
+"The Departed",
+"Cell 211"
+],
+"because": [
+"The Departed",
+"Cell 211"
+]
+},
+{
+"kp": 47386,
+"title": "Joint Security Area",
+"original": "",
+"year": 2000,
+"type": "movie",
+"reason": "Park Chan-wook’s border-guard mystery with a big heart.",
+"why": [
+"Oldboy",
+"Incendies"
+],
+"because": [
+"Oldboy",
+"Incendies"
+]
+},
+{
+"kp": 61325,
+"title": "Collateral",
+"original": "",
+"year": 2004,
+"type": "movie",
+"reason": "Tom Cruise as a hitman, one night in LA, Michael Mann at his best.",
+"why": [
+"Drive",
+"Nightcrawler"
+],
+"because": [
+"Drive",
+"Nightcrawler"
+]
+},
+{
+"kp": 103785,
+"title": "Inside Man",
+"original": "",
+"year": 2006,
+"type": "movie",
+"reason": "A bank heist where nothing is what it seems.",
+"why": [
+"Now You See Me",
+"The Usual Suspects"
+],
+"because": [
+"Now You See Me",
+"The Usual Suspects"
+]
+},
+{
+"kp": 484474,
+"title": "The Guard",
+"original": "",
+"year": 2011,
+"type": "movie",
+"reason": "Brendan Gleeson as a rude Irish cop; from In Bruges’ family.",
+"why": [
+"In Bruges",
+"Calvary"
+],
+"because": [
+"In Bruges",
+"Calvary"
+]
+},
+{
+"kp": 63971,
+"title": "Primer",
+"original": "",
+"year": 2004,
+"type": "movie",
+"reason": "The most realistic time-travel film ever; watch it twice.",
+"why": [
+"Predestination",
+"Memento"
+],
+"because": [
+"Predestination",
+"Memento"
+]
+},
+{
+"kp": 397494,
+"title": "District 9",
+"original": "",
+"year": 2009,
+"type": "movie",
+"reason": "Aliens stuck in Johannesburg; raw and original.",
+"why": [
+"Gattaca"
+],
+"because": [
+"Gattaca"
+]
+},
+{
+"kp": 496,
+"title": "Minority Report",
+"original": "",
+"year": 2002,
+"type": "movie",
+"reason": "Spielberg’s future-crime thriller with Tom Cruise.",
+"why": [
+"Gattaca",
+"Inception"
+],
+"because": [
+"Gattaca",
+"Inception"
+]
+},
+{
+"kp": 4739,
+"title": "Dark City",
+"original": "",
+"year": 1998,
+"type": "movie",
+"reason": "A noir city where reality shifts at midnight. Before The Matrix.",
+"why": [
+"The Matrix",
+"Shutter Island"
+],
+"because": [
+"The Matrix",
+"Shutter Island"
+]
+},
+{
+"kp": 462,
+"title": "Being John Malkovich",
+"original": "",
+"year": 1999,
+"type": "movie",
+"reason": "A portal into an actor’s head. Wonderfully weird.",
+"why": [
+"Eternal Sunshine of the Spotless Mind",
+"Mr. Nobody"
+],
+"because": [
+"Eternal Sunshine of the Spotless Mind",
+"Mr. Nobody"
+]
+},
+{
+"kp": 105813,
+"title": "The Fall",
+"original": "",
+"year": 2006,
+"type": "movie",
+"reason": "A visual fairy tale shot in 20 countries.",
+"why": [
+"The Secret Life of Walter Mitty"
+],
+"because": [
+"The Secret Life of Walter Mitty"
+]
+},
+{
+"kp": 464484,
+"title": "Cloud Atlas",
+"original": "",
+"year": 2012,
+"type": "movie",
+"reason": "Six stories across 500 years, from the Matrix creators.",
+"why": [
+"Mr. Nobody",
+"The Matrix"
+],
+"because": [
+"Mr. Nobody",
+"The Matrix"
+]
+},
+{
+"kp": 126196,
+"title": "The Lives of Others",
+"original": "",
+"year": 2006,
+"type": "movie",
+"reason": "A Stasi agent listens to a writer’s life. Oscar winner.",
+"why": [
+"The Pianist",
+"Schindler's List"
+],
+"because": [
+"The Pianist",
+"Schindler's List"
+]
+},
+{
+"kp": 48246,
+"title": "Downfall",
+"original": "",
+"year": 2004,
+"type": "movie",
+"reason": "Hitler’s last days in the bunker; unforgettable performance.",
+"why": [
+"The Pianist",
+"Inglourious Basterds"
+],
+"because": [
+"The Pianist",
+"Inglourious Basterds"
+]
+},
+{
+"kp": 413,
+"title": "Run Lola Run",
+"original": "",
+"year": 1998,
+"type": "movie",
+"reason": "Twenty minutes, three tries, one bag of money. Electric.",
+"why": [
+"Mr. Nobody",
+"Baby Driver"
+],
+"because": [
+"Mr. Nobody",
+"Baby Driver"
+]
+},
+{
+"kp": 1549,
+"title": "Good Bye Lenin!",
+"original": "",
+"year": 2003,
+"type": "movie",
+"reason": "A son hides the fall of the Wall from his mother. Funny and sweet.",
+"why": [
+"Intouchables",
+"Life Is Beautiful"
+],
+"because": [
+"Intouchables",
+"Life Is Beautiful"
+]
+},
+{
+"kp": 767,
+"title": "Nine Queens",
+"original": "",
+"year": 2000,
+"type": "movie",
+"reason": "Two Buenos Aires con men, one day, many twists.",
+"why": [
+"Lucky Number Slevin",
+"Focus"
+],
+"because": [
+"Lucky Number Slevin",
+"Focus"
+]
+},
+{
+"kp": 488,
+"title": "Amores perros",
+"original": "",
+"year": 2000,
+"type": "movie",
+"reason": "Three Mexico City stories joined by one car crash.",
+"why": [
+"Pulp Fiction",
+"Birdman"
+],
+"because": [
+"Pulp Fiction",
+"Birdman"
+]
+},
+{
+"kp": 805064,
+"title": "Marshland",
+"original": "",
+"year": 2014,
+"type": "movie",
+"reason": "Two cops, a murdered-girls case, 1980s Spain. True Detective vibes.",
+"why": [
+"Prisoners",
+"Zodiac"
+],
+"because": [
+"Prisoners",
+"Zodiac"
+]
+},
+{
+"kp": 119975,
+"title": "The Orphanage",
+"original": "",
+"year": 2007,
+"type": "movie",
+"reason": "Spanish ghost story that ends in tears, not screams.",
+"why": [
+"The Others"
+],
+"because": [
+"The Others"
+]
+},
+{
+"kp": 313125,
+"title": "Timecrimes",
+"original": "",
+"year": 2007,
+"type": "movie",
+"reason": "Tiny Spanish time-loop thriller, very clever.",
+"why": [
+"Predestination"
+],
+"because": [
+"Predestination"
+]
+},
+{
+"kp": 252641,
+"title": "Watchmen",
+"original": "",
+"year": 2009,
+"type": "movie",
+"reason": "Dark, grown-up superhero story from Zack Snyder.",
+"why": [
+"V for Vendetta",
+"The Dark Knight"
+],
+"because": [
+"V for Vendetta",
+"The Dark Knight"
+]
+},
+{
+"kp": 591792,
+"title": "The Raid",
+"original": "",
+"year": 2011,
+"type": "movie",
+"reason": "One building, wall-to-wall martial arts. Breathtaking.",
+"why": [
+"John Wick",
+"Oldboy"
+],
+"because": [
+"John Wick",
+"Oldboy"
+]
+},
+{
+"kp": 957883,
+"title": "Sound of Metal",
+"original": "",
+"year": 2019,
+"type": "movie",
+"reason": "A drummer losing his hearing. Powerful, quiet, true.",
+"why": [
+"Whiplash",
+"The Fighter"
+],
+"because": [
+"Whiplash",
+"The Fighter"
+]
+},
+{
+"kp": 596125,
+"title": "Rush",
+"original": "",
+"year": 2013,
+"type": "movie",
+"reason": "Hunt vs Lauda, the greatest Formula 1 rivalry.",
+"why": [
+"Ford v Ferrari",
+"Gran Turismo"
+],
+"because": [
+"Ford v Ferrari",
+"Gran Turismo"
+]
+},
+{
+"kp": 402514,
+"title": "The Wrestler",
+"original": "",
+"year": 2008,
+"type": "movie",
+"reason": "Mickey Rourke’s comeback as a broken-down wrestler.",
+"why": [
+"The Fighter",
+"Warrior"
+],
+"because": [
+"The Fighter",
+"Warrior"
+]
+},
+{
+"kp": 350,
+"title": "Goodfellas",
+"original": "",
+"year": 1990,
+"type": "movie",
+"reason": "Scorsese’s mob masterpiece. Fast, funny, terrifying.",
+"why": [
+"The Departed",
+"The Wolf of Wall Street"
+],
+"because": [
+"The Departed",
+"The Wolf of Wall Street"
+]
+},
+{
+"kp": 2494,
+"title": "Casino",
+"original": "",
+"year": 1995,
+"type": "movie",
+"reason": "Scorsese, De Niro and Pesci run Las Vegas.",
+"why": [
+"The Wolf of Wall Street",
+"The Departed"
+],
+"because": [
+"The Wolf of Wall Street",
+"The Departed"
+]
+},
+{
+"kp": 325,
+"title": "The Godfather",
+"original": "",
+"year": 1972,
+"type": "movie",
+"reason": "Probably the greatest crime film ever made.",
+"why": [
+"The Departed",
+"Gran Torino"
+],
+"because": [
+"The Departed",
+"Gran Torino"
+]
+},
+{
+"kp": 4695,
+"title": "Scarface",
+"original": "",
+"year": 1983,
+"type": "movie",
+"reason": "Pacino’s Tony Montana; the crime classic of the 80s.",
+"why": [
+"Narcos",
+"The Wolf of Wall Street"
+],
+"because": [
+"Narcos",
+"The Wolf of Wall Street"
+]
+},
+{
+"kp": 3984,
+"title": "Donnie Brasco",
+"original": "",
+"year": 1997,
+"type": "movie",
+"reason": "Johnny Depp undercover with Pacino’s mob.",
+"why": [
+"The Departed",
+"Cell 211"
+],
+"because": [
+"The Departed",
+"Cell 211"
+]
+},
+{
+"kp": 462305,
+"title": "The Irishman",
+"original": "",
+"year": 2019,
+"type": "movie",
+"reason": "Scorsese’s last great gangster film; De Niro, Pacino, Pesci.",
+"why": [
+"The Departed"
+],
+"because": [
+"The Departed"
+]
+},
+{
+"kp": 6412,
+"title": "The King of Comedy",
+"original": "",
+"year": 1982,
+"type": "movie",
+"reason": "De Niro as an obsessed comedian — Joker’s spiritual father.",
+"why": [
+"Joker",
+"Taxi Driver"
+],
+"because": [
+"Joker",
+"Taxi Driver"
+]
+},
+{
+"kp": 346,
+"title": "12 Angry Men",
+"original": "",
+"year": 1957,
+"type": "movie",
+"reason": "One room, twelve men, one verdict. Gripping.",
+"why": [
+"Carnage",
+"The Judge"
+],
+"because": [
+"Carnage",
+"The Judge"
+]
+},
+{
+"kp": 337,
+"title": "Rear Window",
+"original": "",
+"year": 1954,
+"type": "movie",
+"reason": "Hitchcock’s perfect suspense: a man, a window, a murder?",
+"why": [
+"Psycho",
+"Secret Window"
+],
+"because": [
+"Psycho",
+"Secret Window"
+]
+},
+{
+"kp": 418,
+"title": "Full Metal Jacket",
+"original": "",
+"year": 1987,
+"type": "movie",
+"reason": "Kubrick’s Vietnam film with the most famous drill sergeant.",
+"why": [
+"Fury",
+"The Shining"
+],
+"because": [
+"Fury",
+"The Shining"
+]
+},
+{
+"kp": 8366,
+"title": "The Thing",
+"original": "",
+"year": 1982,
+"type": "movie",
+"reason": "Antarctic paranoia horror; nobody is who they seem.",
+"why": [
+"The Shining"
+],
+"because": [
+"The Shining"
+]
+},
+{
+"kp": 386,
+"title": "Alien",
+"original": "",
+"year": 1979,
+"type": "movie",
+"reason": "The original space horror. Still terrifying.",
+"why": [
+"The Shining",
+"Interstellar"
+],
+"because": [
+"The Shining",
+"Interstellar"
+]
+},
+{
+"kp": 403,
+"title": "Blade Runner",
+"original": "",
+"year": 1982,
+"type": "movie",
+"reason": "The noir sci-fi classic behind Blade Runner 2049.",
+"why": [
+"Dune: Part Two",
+"The Matrix"
+],
+"because": [
+"Dune: Part Two",
+"The Matrix"
+]
+},
+{
+"kp": 501333,
+"title": "The Big Short",
+"original": "",
+"year": 2015,
+"type": "movie",
+"reason": "The 2008 crash explained, and very funny.",
+"why": [
+"The Wolf of Wall Street",
+"Moneyball"
+],
+"because": [
+"The Wolf of Wall Street",
+"Moneyball"
+]
+},
+{
+"kp": 834394,
+"title": "Spotlight",
+"original": "",
+"year": 2015,
+"type": "movie",
+"reason": "Journalists uncover a huge scandal. Oscar for Best Picture.",
+"why": [
+"The Social Network",
+"Argo"
+],
+"because": [
+"The Social Network",
+"Argo"
+]
+},
+{
+"kp": 1950,
+"title": "Contact",
+"original": "",
+"year": 1997,
+"type": "movie",
+"reason": "Jodie Foster listens for aliens; Interstellar’s ancestor.",
+"why": [
+"Interstellar",
+"Arrival"
+],
+"because": [
+"Interstellar",
+"Arrival"
+]
+},
+{
+"kp": 102245,
+"title": "Sunshine",
+"original": "",
+"year": 2007,
+"type": "movie",
+"reason": "A mission to restart the Sun; tense and beautiful.",
+"why": [
+"Interstellar"
+],
+"because": [
+"Interstellar"
+]
+},
+{
+"kp": 577,
+"title": "28 Days Later",
+"original": "",
+"year": 2002,
+"type": "movie",
+"reason": "The film that made zombies fast. Raw and scary.",
+"why": [
+"World War Z",
+"I Am Legend"
+],
+"because": [
+"World War Z",
+"I Am Legend"
+]
+},
+{
+"kp": 437678,
+"title": "Dredd",
+"original": "",
+"year": 2012,
+"type": "movie",
+"reason": "One tower, one judge, pure action. Cult favourite.",
+"why": [
+"Mad Max: Fury Road"
+],
+"because": [
+"Mad Max: Fury Road"
+]
+},
+{
+"kp": 252900,
+"title": "The Man from Earth",
+"original": "",
+"year": 2007,
+"type": "movie",
+"reason": "A dinner conversation that becomes mind-blowing.",
+"why": [
+"I Origins"
+],
+"because": [
+"I Origins"
+]
+},
+{
+"kp": 681630,
+"title": "The Invitation",
+"original": "",
+"year": 2015,
+"type": "movie",
+"reason": "A dinner party where something is very wrong.",
+"why": [
+"Gone Girl"
+],
+"because": [
+"Gone Girl"
+]
+},
+{
+"kp": 1318972,
+"title": "Wrath of Man",
+"original": "",
+"year": 2021,
+"type": "movie",
+"reason": "Guy Ritchie and Jason Statham, cold revenge heist.",
+"why": [
+"The Gentlemen",
+"Snatch"
+],
+"because": [
+"The Gentlemen",
+"Snatch"
+]
+},
+{
+"kp": 882290,
+"title": "Kubo and the Two Strings",
+"original": "",
+"year": 2016,
+"type": "cartoon",
+"reason": "A stunning stop-motion samurai fairy tale.",
+"why": [
+"Coraline"
+],
+"because": [
+"Coraline"
+]
+},
+{
+"kp": 958541,
+"title": "Wolfwalkers",
+"original": "",
+"year": 2020,
+"type": "cartoon",
+"reason": "A hand-drawn Irish legend, gorgeous.",
+"why": [
+"Spirited Away",
+"Spirit: Stallion of the Cimarron"
+],
+"because": [
+"Spirited Away",
+"Spirit: Stallion of the Cimarron"
+]
+},
+{
+"kp": 714248,
+"title": "Song of the Sea",
+"original": "",
+"year": 2014,
+"type": "cartoon",
+"reason": "A magical Irish fairy tale; pure beauty.",
+"why": [
+"My Neighbor Totoro",
+"Coco"
+],
+"because": [
+"My Neighbor Totoro",
+"Coco"
+]
+},
+{
+"kp": 378246,
+"title": "Mary and Max",
+"original": "",
+"year": 2009,
+"type": "cartoon",
+"reason": "Clay-animated pen pals; sad, funny, wise.",
+"why": [
+"Up",
+"Forrest Gump"
+],
+"because": [
+"Up",
+"Forrest Gump"
+]
+},
+{
+"kp": 538,
+"title": "The Iron Giant",
+"original": "",
+"year": 1999,
+"type": "cartoon",
+"reason": "A boy and a giant robot; the warmest Cold War story.",
+"why": [
+"WALL·E",
+"Up"
+],
+"because": [
+"WALL·E",
+"Up"
+]
+},
+{
+"kp": 1846,
+"title": "Castle in the Sky",
+"original": "",
+"year": 1986,
+"type": "anime",
+"reason": "Ghibli’s first adventure: flying cities and pirates.",
+"why": [
+"Howl's Moving Castle",
+"Spirited Away"
+],
+"because": [
+"Howl's Moving Castle",
+"Spirited Away"
+]
+},
+{
+"kp": 2428,
+"title": "Kiki's Delivery Service",
+"original": "",
+"year": 1989,
+"type": "anime",
+"reason": "Cosy Ghibli about a young witch.",
+"why": [
+"My Neighbor Totoro",
+"Howl's Moving Castle"
+],
+"because": [
+"My Neighbor Totoro",
+"Howl's Moving Castle"
+]
+},
+{
+"kp": 8229,
+"title": "Porco Rosso",
+"original": "",
+"year": 1992,
+"type": "anime",
+"reason": "Ghibli’s flying pig pilot; romantic and funny.",
+"why": [
+"Howl's Moving Castle",
+"Spirited Away"
+],
+"because": [
+"Howl's Moving Castle",
+"Spirited Away"
+]
+},
+{
+"kp": 8240,
+"title": "Nausicaä of the Valley of the Wind",
+"original": "",
+"year": 1984,
+"type": "anime",
+"reason": "Miyazaki’s eco-epic, the seed of Mononoke.",
+"why": [
+"Spirited Away"
+],
+"because": [
+"Spirited Away"
+]
+},
+{
+"kp": 1071383,
+"title": "The Boy and the Heron",
+"original": "",
+"year": 2023,
+"type": "anime",
+"reason": "Miyazaki’s latest, Oscar-winning fantasy.",
+"why": [
+"Spirited Away",
+"Howl's Moving Castle"
+],
+"because": [
+"Spirited Away",
+"Howl's Moving Castle"
+]
+},
+{
+"kp": 963343,
+"title": "A Silent Voice",
+"original": "",
+"year": 2016,
+"type": "anime",
+"reason": "A bully tries to make amends. Deeply moving.",
+"why": [
+"Soul"
+],
+"because": [
+"Soul"
+]
+},
+{
+"kp": 655515,
+"title": "Wolf Children",
+"original": "",
+"year": 2012,
+"type": "anime",
+"reason": "A mother raising half-wolf kids. Warm and sad.",
+"why": [
+"My Neighbor Totoro",
+"Coco"
+],
+"because": [
+"My Neighbor Totoro",
+"Coco"
+]
+},
+{
+"kp": 1219417,
+"title": "Weathering with You",
+"original": "",
+"year": 2019,
+"type": "anime",
+"reason": "From the Your Name director: a girl who can stop rain.",
+"why": [
+"Spirited Away"
+],
+"because": [
+"Spirited Away"
+]
+},
+{
+"kp": 4769135,
+"title": "Suzume",
+"original": "",
+"year": 2022,
+"type": "anime",
+"reason": "Doors to disaster across Japan; gorgeous road trip.",
+"why": [
+"Howl's Moving Castle"
+],
+"because": [
+"Howl's Moving Castle"
+]
+},
+{
+"kp": 259892,
+"title": "Paprika",
+"original": "",
+"year": 2006,
+"type": "anime",
+"reason": "A dream-detective trip; Inception borrowed from it.",
+"why": [
+"Inception",
+"Mr. Nobody"
+],
+"because": [
+"Inception",
+"Mr. Nobody"
+]
+},
+{
+"kp": 8228,
+"title": "Ghost in the Shell",
+"original": "",
+"year": 1995,
+"type": "anime",
+"reason": "The cyberpunk anime that inspired The Matrix.",
+"why": [
+"The Matrix",
+"Altered Carbon"
+],
+"because": [
+"The Matrix",
+"Altered Carbon"
+]
+},
+{
+"kp": 63767,
+"title": "Tokyo Godfathers",
+"original": "",
+"year": 2003,
+"type": "anime",
+"reason": "Three homeless people find a baby on Christmas. Funny and big-hearted.",
+"why": [
+"Mutafukaz",
+"Intouchables"
+],
+"because": [
+"Mutafukaz",
+"Intouchables"
+]
+},
+{
+"kp": 586251,
+"title": "Steins;Gate",
+"original": "",
+"year": 2011,
+"type": "anime",
+"reason": "Time travel through a microwave; slow start, incredible payoff.",
+"why": [
+"Death Note",
+"Predestination"
+],
+"because": [
+"Death Note",
+"Predestination"
+]
+},
+{
+"kp": 408674,
+"title": "Code Geass",
+"original": "",
+"year": 2006,
+"type": "anime",
+"reason": "A student gets the power to command anyone. Death Note with mechs.",
+"why": [
+"Death Note",
+"Demon Slayer"
+],
+"because": [
+"Death Note",
+"Demon Slayer"
+]
+},
+{
+"kp": 229653,
+"title": "Cowboy Bebop",
+"original": "",
+"year": 1998,
+"type": "anime",
+"reason": "Jazz, bounty hunters, space. The coolest anime ever.",
+"why": [
+"Mutafukaz"
+],
+"because": [
+"Mutafukaz"
+]
+},
+{
+"kp": 95323,
+"title": "Neon Genesis Evangelion",
+"original": "",
+"year": 1995,
+"type": "anime",
+"reason": "Giant robots and deep psychology; a true classic.",
+"why": [
+"Death Note"
+],
+"because": [
+"Death Note"
+]
+},
+{
+"kp": 707090,
+"title": "Psycho-Pass",
+"original": "",
+"year": 2012,
+"type": "anime",
+"reason": "Cyberpunk police where your mind decides your guilt.",
+"why": [
+"Death Note"
+],
+"because": [
+"Death Note"
+]
+},
+{
+"kp": 843221,
+"title": "Parasyte -the maxim-",
+"original": "",
+"year": 2014,
+"type": "anime",
+"reason": "An alien eats a teen’s hand… and stays. Gory and smart.",
+"why": [
+"Chainsaw Man"
+],
+"because": [
+"Chainsaw Man"
+]
+},
+{
+"kp": 1047593,
+"title": "Made in Abyss",
+"original": "",
+"year": 2017,
+"type": "anime",
+"reason": "Cute look, dark adventure into a giant pit.",
+"why": [
+"Vinland Saga",
+"Howl's Moving Castle"
+],
+"because": [
+"Vinland Saga",
+"Howl's Moving Castle"
+]
+},
+{
+"kp": 1097392,
+"title": "Violet Evergarden",
+"original": "",
+"year": 2018,
+"type": "anime",
+"reason": "A former soldier writes letters for others. Beautiful.",
+"why": [
+"Your Name"
+],
+"because": [
+"Your Name"
+]
+},
+{
+"kp": 4686248,
+"title": "Spy x Family",
+"original": "",
+"year": 2022,
+"type": "anime",
+"reason": "A spy, an assassin and a telepath kid fake a family. Funny.",
+"why": [
+"Sakamoto Days",
+"Mob Psycho 100"
+],
+"because": [
+"Sakamoto Days",
+"Mob Psycho 100"
+]
+},
+{
+"kp": 840073,
+"title": "Haikyu!!",
+"original": "",
+"year": 2014,
+"type": "anime",
+"reason": "The sports anime that makes you love volleyball.",
+"why": [
+"Demon Slayer",
+"One Punch Man"
+],
+"because": [
+"Demon Slayer",
+"One Punch Man"
+]
+},
+{
+"kp": 4624770,
+"title": "Blue Lock",
+"original": "",
+"year": 2022,
+"type": "anime",
+"reason": "Football as a battle royale for the best striker.",
+"why": [
+"Solo Leveling"
+],
+"because": [
+"Solo Leveling"
+]
+},
+{
+"kp": 1312253,
+"title": "Mushoku Tensei",
+"original": "",
+"year": 2021,
+"type": "anime",
+"reason": "Reborn in a fantasy world; the best isekai.",
+"why": [
+"Solo Leveling"
+],
+"because": [
+"Solo Leveling"
+]
+},
+{
+"kp": 971114,
+"title": "Re:Zero",
+"original": "",
+"year": 2016,
+"type": "anime",
+"reason": "Every death resets time. Dark isekai.",
+"why": [],
+"because": []
+},
+{
+"kp": 1179789,
+"title": "The Promised Neverland",
+"original": "",
+"year": 2019,
+"type": "anime",
+"reason": "Orphans discover the dark truth about their home.",
+"why": [
+"Death Note",
+"Erased"
+],
+"because": [
+"Death Note",
+"Erased"
+]
+},
+{
+"kp": 5233576,
+"title": "Kaiju No. 8",
+"original": "",
+"year": 2024,
+"type": "anime",
+"reason": "A man turns into a monster and joins the monster-hunters.",
+"why": [
+"Solo Leveling",
+"Jujutsu Kaisen"
+],
+"because": [
+"Solo Leveling",
+"Jujutsu Kaisen"
+]
+},
+{
+"kp": 879160,
+"title": "Death Parade",
+"original": "",
+"year": 2015,
+"type": "anime",
+"reason": "Souls judged through games at a bar. Short and haunting.",
+"why": [
+"Death Note"
+],
+"because": [
+"Death Note"
+]
+},
+{
+"kp": 5351506,
+"title": "Pluto",
+"original": "",
+"year": 2023,
+"type": "anime",
+"reason": "Robot murder mystery from the Monster author.",
+"why": [
+"Death Note"
+],
+"because": [
+"Death Note"
+]
+},
+{
+"kp": 1042560,
+"title": "Devilman Crybaby",
+"original": "",
+"year": 2018,
+"type": "anime",
+"reason": "Wild, violent and emotional; 10 episodes.",
+"why": [
+"Chainsaw Man"
+],
+"because": [
+"Chainsaw Man"
+]
+},
+{
+"kp": 1311143,
+"title": "Dorohedoro",
+"original": "",
+"year": 2020,
+"type": "anime",
+"reason": "Chaotic, bloody and very funny dark fantasy.",
+"why": [
+"Chainsaw Man",
+"Dandadan"
+],
+"because": [
+"Chainsaw Man",
+"Dandadan"
+]
+},
+{
+"kp": 4396993,
+"title": "Odd Taxi",
+"original": "",
+"year": 2021,
+"type": "anime",
+"reason": "A walrus taxi driver and a missing girl; brilliant mystery.",
+"why": [
+"Erased",
+"Fargo"
+],
+"because": [
+"Erased",
+"Fargo"
+]
+},
+{
+"kp": 408577,
+"title": "Hajime no Ippo",
+"original": "",
+"year": 2000,
+"type": "anime",
+"reason": "The boxing anime; a shy boy becomes a fighter.",
+"why": [
+"The Fighter",
+"Warrior"
+],
+"because": [
+"The Fighter",
+"Warrior"
+]
+},
+{
+"kp": 1125417,
+"title": "Baki",
+"original": "",
+"year": 2018,
+"type": "anime",
+"reason": "Absurd, brutal martial-arts fights.",
+"why": [
+"One Punch Man"
+],
+"because": [
+"One Punch Man"
+]
+},
+{
+"kp": 1235053,
+"title": "Kengan Ashura",
+"original": "",
+"year": 2019,
+"type": "anime",
+"reason": "Underground fights decide corporate deals.",
+"why": [
+"One Punch Man"
+],
+"because": [
+"One Punch Man"
+]
+},
+{
+"kp": 1112532,
+"title": "Megalobox",
+"original": "",
+"year": 2018,
+"type": "anime",
+"reason": "Gritty future boxing with robotic arms.",
+"why": [],
+"because": []
+},
+{
+"kp": 257376,
+"title": "Berserk",
+"original": "",
+"year": 1997,
+"type": "anime",
+"reason": "The dark fantasy that inspired a generation.",
+"why": [
+"Vinland Saga",
+"Hell's Paradise"
+],
+"because": [
+"Vinland Saga",
+"Hell's Paradise"
+]
+},
+{
+"kp": 707636,
+"title": "JoJo's Bizarre Adventure",
+"original": "",
+"year": 2012,
+"type": "anime",
+"reason": "Wild, stylish and totally unique battles.",
+"why": [
+"Dandadan",
+"One Punch Man"
+],
+"because": [
+"Dandadan",
+"One Punch Man"
+]
+},
+{
+"kp": 408690,
+"title": "Black Lagoon",
+"original": "",
+"year": 2006,
+"type": "anime",
+"reason": "Mercenary pirates in Southeast Asia; Tarantino in anime.",
+"why": [
+"Pulp Fiction"
+],
+"because": [
+"Pulp Fiction"
+]
+},
+{
+"kp": 1338466,
+"title": "Great Pretender",
+"original": "",
+"year": 2020,
+"type": "anime",
+"reason": "A crew of con artists pulling global scams.",
+"why": [
+"Focus",
+"Now You See Me"
+],
+"because": [
+"Focus",
+"Now You See Me"
+]
+},
+{
+"kp": 5258557,
+"title": "The Apothecary Diaries",
+"original": "",
+"year": 2023,
+"type": "anime",
+"reason": "A palace maid solves mysteries with poison knowledge.",
+"why": [
+"Sherlock"
+],
+"because": [
+"Sherlock"
+]
+},
+{
+"kp": 5351514,
+"title": "Delicious in Dungeon",
+"original": "",
+"year": 2024,
+"type": "anime",
+"reason": "Cooking the monsters you fight; fun and clever.",
+"why": [
+"Hell's Paradise"
+],
+"because": [
+"Hell's Paradise"
+]
+},
+{
+"kp": 5308105,
+"title": "Oshi no Ko",
+"original": "",
+"year": 2023,
+"type": "anime",
+"reason": "A dark look at Japan’s idol industry; huge first episode.",
+"why": [
+"Erased",
+"Death Note"
+],
+"because": [
+"Erased",
+"Death Note"
+]
+},
+{
+"kp": 1316601,
+"title": "House of the Dragon",
+"original": "",
+"year": 2022,
+"type": "series",
+"reason": "The Targaryen civil war, 200 years before Thrones.",
+"why": [
+"Game of Thrones"
+],
+"because": [
+"Game of Thrones"
+]
+},
+{
+"kp": 195523,
+"title": "Westworld",
+"original": "",
+"year": 2016,
+"type": "series",
+"reason": "A robot theme park wakes up. Season 1 is brilliant.",
+"why": [
+"Dark",
+"Altered Carbon"
+],
+"because": [
+"Dark",
+"Altered Carbon"
+]
+},
+{
+"kp": 94249,
+"title": "Band of Brothers",
+"original": "",
+"year": 2001,
+"type": "series",
+"reason": "The best war series ever made.",
+"why": [
+"Fury",
+"Saving Private Ryan"
+],
+"because": [
+"Fury",
+"Saving Private Ryan"
+]
+},
+{
+"kp": 737644,
+"title": "Sharp Objects",
+"original": "",
+"year": 2018,
+"type": "series",
+"reason": "Amy Adams returns to her hometown to cover murders.",
+"why": [
+"Gone Girl",
+"Big Little Lies"
+],
+"because": [
+"Gone Girl",
+"Big Little Lies"
+]
+},
+{
+"kp": 277537,
+"title": "Dexter",
+"original": "",
+"year": 2006,
+"type": "series",
+"reason": "A forensic expert who is secretly a serial killer.",
+"why": [
+"Breaking Bad",
+"Death Note"
+],
+"because": [
+"Breaking Bad",
+"Death Note"
+]
+},
+{
+"kp": 79848,
+"title": "The Sopranos",
+"original": "",
+"year": 1999,
+"type": "series",
+"reason": "The mob boss in therapy that started prestige TV.",
+"why": [
+"Breaking Bad",
+"The Departed"
+],
+"because": [
+"Breaking Bad",
+"The Departed"
+]
+},
+{
+"kp": 474779,
+"title": "Boardwalk Empire",
+"original": "",
+"year": 2010,
+"type": "series",
+"reason": "Prohibition-era Atlantic City gangsters.",
+"why": [
+"Peaky Blinders",
+"Gangster Squad"
+],
+"because": [
+"Peaky Blinders",
+"Gangster Squad"
+]
+},
+{
+"kp": 820540,
+"title": "Gomorrah",
+"original": "",
+"year": 2014,
+"type": "series",
+"reason": "The Naples mafia, raw and brutal.",
+"why": [
+"Narcos",
+"Peaky Blinders"
+],
+"because": [
+"Narcos",
+"Peaky Blinders"
+]
+},
+{
+"kp": 417846,
+"title": "Sons of Anarchy",
+"original": "",
+"year": 2008,
+"type": "series",
+"reason": "A biker club, family and crime. Shakespeare on Harleys.",
+"why": [
+"Peaky Blinders",
+"Breaking Bad"
+],
+"because": [
+"Peaky Blinders",
+"Breaking Bad"
+]
+},
+{
+"kp": 500600,
+"title": "Justified",
+"original": "",
+"year": 2010,
+"type": "series",
+"reason": "A cowboy marshal in Kentucky; sharp dialogue.",
+"why": [
+"Hell or High Water"
+],
+"because": [
+"Hell or High Water"
+]
+},
+{
+"kp": 460586,
+"title": "The Boys",
+"original": "",
+"year": 2019,
+"type": "series",
+"reason": "Superheroes are celebrities — and monsters.",
+"why": [
+"Deadpool"
+],
+"because": [
+"Deadpool"
+]
+},
+{
+"kp": 1171895,
+"title": "Invincible",
+"original": "",
+"year": 2021,
+"type": "series",
+"reason": "Animated superhero drama that gets very bloody.",
+"why": [
+"Arcane"
+],
+"because": [
+"Arcane"
+]
+},
+{
+"kp": 1118138,
+"title": "The Mandalorian",
+"original": "",
+"year": 2019,
+"type": "series",
+"reason": "A bounty hunter and Baby Yoda; Star Wars western.",
+"why": [
+"Game of Thrones"
+],
+"because": [
+"Game of Thrones"
+]
+},
+{
+"kp": 4308621,
+"title": "1899",
+"original": "",
+"year": 2022,
+"type": "series",
+"reason": "A ghost-ship mystery from the creators of Dark.",
+"why": [
+"Dark"
+],
+"because": [
+"Dark"
+]
+},
+{
+"kp": 1216661,
+"title": "Russian Doll",
+"original": "",
+"year": 2019,
+"type": "series",
+"reason": "A woman keeps dying at her birthday party. Funny and deep.",
+"why": [
+"Dark",
+"Mr. Nobody"
+],
+"because": [
+"Dark",
+"Mr. Nobody"
+]
+},
+{
+"kp": 991739,
+"title": "Fleabag",
+"original": "",
+"year": 2016,
+"type": "series",
+"reason": "Short, sharp and very funny British comedy.",
+"why": [
+"Sex Education",
+"The End of the F***ing World"
+],
+"because": [
+"Sex Education",
+"The End of the F***ing World"
+]
+},
+{
+"kp": 253245,
+"title": "The Office",
+"original": "",
+"year": 2005,
+"type": "series",
+"reason": "The workplace comedy everyone quotes.",
+"why": [
+"How I Met Your Mother"
+],
+"because": [
+"How I Met Your Mother"
+]
+},
+{
+"kp": 714102,
+"title": "Brooklyn Nine-Nine",
+"original": "",
+"year": 2013,
+"type": "series",
+"reason": "A goofy cop comedy you can binge forever.",
+"why": [
+"How I Met Your Mother"
+],
+"because": [
+"How I Met Your Mother"
+]
+},
+{
+"kp": 723959,
+"title": "Silicon Valley",
+"original": "",
+"year": 2014,
+"type": "series",
+"reason": "Startup life, brutally funny.",
+"why": [
+"The Social Network",
+"Mr. Robot"
+],
+"because": [
+"The Social Network",
+"Mr. Robot"
+]
+},
+{
+"kp": 1113116,
+"title": "What We Do in the Shadows",
+"original": "",
+"year": 2019,
+"type": "series",
+"reason": "Vampire roommates, mockumentary. Hilarious.",
+"why": [
+"Rick and Morty",
+"Gravity Falls"
+],
+"because": [
+"Rick and Morty",
+"Gravity Falls"
+]
+},
+{
+"kp": 1309707,
+"title": "Ted Lasso",
+"original": "",
+"year": 2020,
+"type": "series",
+"reason": "A kind American coaches English football. Feel-good.",
+"why": [
+"The Intern",
+"Intouchables"
+],
+"because": [
+"The Intern",
+"Intouchables"
+]
+},
+{
+"kp": 4295380,
+"title": "Only Murders in the Building",
+"original": "",
+"year": 2021,
+"type": "series",
+"reason": "Three neighbours make a true-crime podcast. Cosy mystery.",
+"why": [
+"Knives Out",
+"Glass Onion"
+],
+"because": [
+"Knives Out",
+"Glass Onion"
+]
+},
+{
+"kp": 1009526,
+"title": "Castlevania",
+"original": "",
+"year": 2017,
+"type": "series",
+"reason": "Dark-fantasy animation with brilliant fights.",
+"why": [
+"Vinland Saga"
+],
+"because": [
+"Vinland Saga"
+]
+},
+{
+"kp": 4992678,
+"title": "Blue Eye Samurai",
+"original": "",
+"year": 2023,
+"type": "series",
+"reason": "Gorgeous animated revenge in Edo Japan.",
+"why": [
+"Arcane",
+"Shōgun"
+],
+"because": [
+"Arcane",
+"Shōgun"
+]
+},
+{
+"kp": 818185,
+"title": "BoJack Horseman",
+"original": "",
+"year": 2014,
+"type": "series",
+"reason": "A washed-up horse actor; funny and brutally honest.",
+"why": [
+"Rick and Morty"
+],
+"because": [
+"Rick and Morty"
+]
+},
+{
+"kp": 477405,
+"title": "Luther",
+"original": "",
+"year": 2010,
+"type": "series",
+"reason": "Idris Elba as a brilliant, broken London detective.",
+"why": [
+"Sherlock",
+"True Detective"
+],
+"because": [
+"Sherlock",
+"True Detective"
+]
+},
+{
+"kp": 688829,
+"title": "Line of Duty",
+"original": "",
+"year": 2012,
+"type": "series",
+"reason": "Anti-corruption cops; best interrogation scenes on TV.",
+"why": [
+"The Departed"
+],
+"because": [
+"The Departed"
+]
+},
+{
+"kp": 736182,
+"title": "Broadchurch",
+"original": "",
+"year": 2013,
+"type": "series",
+"reason": "A small town, a boy’s murder, David Tennant and Olivia Colman.",
+"why": [
+"Sherlock"
+],
+"because": [
+"Sherlock"
+]
+},
+{
+"kp": 1046229,
+"title": "Killing Eve",
+"original": "",
+"year": 2018,
+"type": "series",
+"reason": "A spy and an assassin obsessed with each other.",
+"why": [
+"Sherlock"
+],
+"because": [
+"Sherlock"
+]
+},
+{
+"kp": 462649,
+"title": "The Night Manager",
+"original": "",
+"year": 2016,
+"type": "series",
+"reason": "Tom Hiddleston undercover with an arms dealer.",
+"why": [
+"Lord of War"
+],
+"because": [
+"Lord of War"
+]
+},
+{
+"kp": 1254133,
+"title": "Mare of Easttown",
+"original": "",
+"year": 2021,
+"type": "series",
+"reason": "Kate Winslet as a tired small-town detective.",
+"why": [
+"True Detective",
+"Prisoners"
+],
+"because": [
+"True Detective",
+"Prisoners"
+]
+},
+{
+"kp": 1311083,
+"title": "Ripley",
+"original": "",
+"year": 2024,
+"type": "series",
+"reason": "A con man in 1960s Italy, black-and-white beauty.",
+"why": [
+"Catch Me If You Can"
+],
+"because": [
+"Catch Me If You Can"
+]
+},
+{
+"kp": 5165951,
+"title": "Baby Reindeer",
+"original": "",
+"year": 2024,
+"type": "series",
+"reason": "A true stalking story; uncomfortable and unforgettable.",
+"why": [
+"Black Mirror"
+],
+"because": [
+"Black Mirror"
+]
+},
+{
+"kp": 4477341,
+"title": "Beef",
+"original": "",
+"year": 2023,
+"type": "series",
+"reason": "A road-rage fight spirals out of control. Dark comedy.",
+"why": [
+"Barry",
+"Fargo (series)"
+],
+"because": [
+"Barry",
+"Fargo (series)"
+]
+},
+{
+"kp": 1293403,
+"title": "Alice in Borderland",
+"original": "",
+"year": 2020,
+"type": "series",
+"reason": "Deadly games in an empty Tokyo; Squid Game fans love it.",
+"why": [
+"Squid Game",
+"Cube"
+],
+"because": [
+"Squid Game",
+"Cube"
+]
+},
+{
+"kp": 1039674,
+"title": "Kingdom",
+"original": "",
+"year": 2019,
+"type": "series",
+"reason": "Zombies in Joseon-era Korea. Great political drama too.",
+"why": [
+"Squid Game"
+],
+"because": [
+"Squid Game"
+]
+},
+{
+"kp": 4504681,
+"title": "Moving",
+"original": "",
+"year": 2023,
+"type": "series",
+"reason": "Korean superhero families; huge, emotional.",
+"why": [
+"Squid Game"
+],
+"because": [
+"Squid Game"
+]
+},
+{
+"kp": 1173983,
+"title": "Narcos: Mexico",
+"original": "",
+"year": 2018,
+"type": "series",
+"reason": "The next chapter after Narcos, just as good.",
+"why": [
+"Narcos",
+"Breaking Bad"
+],
+"because": [
+"Narcos",
+"Breaking Bad"
+]
+},
+{
+"kp": 1137249,
+"title": "Devs",
+"original": "",
+"year": 2020,
+"type": "series",
+"reason": "A tech company hides a quantum secret. From Ex Machina’s director.",
+"why": [
+"Ex Machina",
+"Mr. Robot"
+],
+"because": [
+"Ex Machina",
+"Mr. Robot"
+]
+},
+{
+"kp": 4541515,
+"title": "Silo",
+"original": "",
+"year": 2023,
+"type": "series",
+"reason": "The last humans live in an underground silo. Big mystery.",
+"why": [
+"Dark"
+],
+"because": [
+"Dark"
+]
+},
+{
+"kp": 1394131,
+"title": "Fallout",
+"original": "",
+"year": 2024,
+"type": "series",
+"reason": "Post-apocalyptic, funny and violent; great fun.",
+"why": [],
+"because": []
+},
+{
+"kp": 1188415,
+"title": "For All Mankind",
+"original": "",
+"year": 2019,
+"type": "series",
+"reason": "What if the USSR reached the Moon first?",
+"why": [
+"Interstellar",
+"The Martian"
+],
+"because": [
+"Interstellar",
+"The Martian"
+]
+},
+{
+"kp": 805092,
+"title": "The Expanse",
+"original": "",
+"year": 2015,
+"type": "series",
+"reason": "The most realistic space series; politics and mystery.",
+"why": [
+"Interstellar",
+"Altered Carbon"
+],
+"because": [
+"Interstellar",
+"Altered Carbon"
+]
+},
+{
+"kp": 682255,
+"title": "Vikings",
+"original": "",
+"year": 2013,
+"type": "series",
+"reason": "Ragnar Lothbrok’s rise. Raw historical action.",
+"why": [
+"Vinland Saga",
+"Game of Thrones"
+],
+"because": [
+"Vinland Saga",
+"Game of Thrones"
+]
+},
+{
+"kp": 863829,
+"title": "The Last Kingdom",
+"original": "",
+"year": 2015,
+"type": "series",
+"reason": "Saxons vs Danes; an English Vinland Saga.",
+"why": [
+"Vinland Saga"
+],
+"because": [
+"Vinland Saga"
+]
+},
+{
+"kp": 257386,
+"title": "Rome",
+"original": "",
+"year": 2005,
+"type": "series",
+"reason": "Caesar’s Rome through two soldiers’ eyes.",
+"why": [
+"Gladiator",
+"Game of Thrones"
+],
+"because": [
+"Gladiator",
+"Game of Thrones"
+]
+},
+{
+"kp": 469619,
+"title": "Spartacus",
+"original": "",
+"year": 2010,
+"type": "series",
+"reason": "Bloody, wild gladiator drama.",
+"why": [
+"Gladiator",
+"300"
+],
+"because": [
+"Gladiator",
+"300"
+]
 }
 ]
