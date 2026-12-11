@@ -199,6 +199,7 @@ ol.how{margin:0;padding-left:20px;font-size:15px}
   <p>Your list is saved in this browser. Download a backup now and then, and use it to move your list to another device.</p>
   <div class="acts">
    <button class="btn" id="exp" type="button">Download backup</button>
+   <button class="btn" id="reload" type="button">Reload list from the site</button>
    <label class="btn" style="display:inline-flex;color:var(--ink)">Restore from backup<input id="imp" type="file" accept=".json,application/json" hidden></label>
   </div>
   <div class="acts"><button class="btn" data-close type="button">Close</button></div>
@@ -376,6 +377,11 @@ $('#pub').addEventListener('click',()=>dl('films.json'));
 $('#exp').addEventListener('click',()=>{
  const d=new Date(),n=`films-backup-${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}.json`;
  dl(n);
+});
+$('#reload').addEventListener('click',async()=>{
+ const b=$('#reload');if(!b.dataset.arm){b.dataset.arm=1;b.textContent='Tap again: replaces this browser’s list';return}
+ delete b.dataset.arm;b.textContent='Reload list from the site';
+ try{const data=await fetch('films.json?'+Date.now()).then(r=>r.json());if(!Array.isArray(data)||!data.length)throw 0;movies=[];merge(data);save();render();closeAll();toast(`Reloaded ${movies.length} films`);fillMissing()}catch(e){toast('Couldn’t load the list from the site')}
 });
 $('#imp').addEventListener('change',async e=>{
  const f=e.target.files[0];e.target.value='';if(!f)return;
