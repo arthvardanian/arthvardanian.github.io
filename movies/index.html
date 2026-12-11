@@ -79,10 +79,15 @@ h1{font-size:clamp(44px,8vw,84px)}
 .bar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .bar input,.bar select{background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 12px;font-size:16px}
 #q{flex:1 1 220px}
+.bar .chips{margin-bottom:10px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.chip{flex:none;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;font-weight:700;font-size:15px;white-space:nowrap}
+.chip span{color:var(--mute);font-weight:400;margin-left:4px}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.on span{color:var(--bg);opacity:.7}
 #count{color:var(--mute);font-size:14px;margin-left:auto}
 @media(max-width:900px){.bar{position:static}}
 </style>
-<div class="bar"><div class="wrap">
+<div class="bar"><div class="wrap chips" id="chips"></div><div class="wrap">
  <input id="q" type="search" placeholder="Search your films…" aria-label="Search">
  <select id="fGenre" aria-label="Genre"><option value="">All genres</option></select>
  <select id="fSeen" aria-label="Year seen"><option value="">Any year</option></select>
@@ -211,6 +216,11 @@ const IMG='https://image.tmdb.org/t/p/';
 let movies=store.get('films.v1',[]),cfg=store.get('films.cfg',{key:'',lang:'en-US'}),editing=null,rating=0,lastDeleted=null,toastT;
 const thisYear=new Date().getFullYear();
 movies.forEach(m=>{if(!m.kp&&/^kp\d+$/.test(m.id||''))m.kp=+m.id.slice(2)});
+const TYPES=[['all','All'],['movie','Movies'],['series','Series'],['anime','Anime'],['cartoon','Cartoons'],['documentary','Documentaries'],['short','Shorts']];
+const tl=m=>m.types||[];
+const isType=(m,t)=>t==='all'||(t==='movie'?!['series','anime','cartoon','documentary','short'].some(x=>tl(m).includes(x)):tl(m).includes(t));
+let curType=location.hash.slice(1)||'all';if(!TYPES.some(x=>x[0]===curType))curType='all';
+const typesFrom=(genres,lang,tv)=>{const g=(genres||[]).map(x=>x.name||x);const t=[];if(tv)t.push('series');const an=g.includes('Animation')||g.includes('мультфильм');if(an)t.push(lang==='ja'?'anime':'cartoon');if(g.includes('Documentary')||g.includes('документальный'))t.push('documentary');return t};
 const save=()=>store.set('films.v1',movies);
 const hue=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))%360;return h};
 
@@ -230,7 +240,7 @@ const search=q=>tmdb('/search/movie',{query:q,include_adult:'false'}).then(d=>(d
 async function details(id){
  const d=await tmdb('/movie/'+id,{append_to_response:'credits'});
  const dir=(d.credits?.crew||[]).filter(c=>c.job==='Director').map(c=>c.name).slice(0,2).join(', ');
- return{tmdb:d.id,title:d.title||'',original:d.original_title||'',year:parseInt(d.release_date,10)||null,genre:d.genres?.[0]?.name||'',director:dir,poster:d.poster_path||'',runtime:d.runtime||0};
+ return{types:typesFrom(d.genres,d.original_language,false),tmdb:d.id,title:d.title||'',original:d.original_title||'',year:parseInt(d.release_date,10)||null,genre:d.genres?.[0]?.name||'',director:dir,poster:d.poster_path||'',runtime:d.runtime||0};
 }
 
 /* ---------- render ---------- */
@@ -245,9 +255,10 @@ function render(){
  const q=$('#q').value.trim().toLowerCase(),g=$('#fGenre').value,fy=$('#fSeen').value,s=$('#sort').value;
  opts('#fGenre','All genres',[...new Set(movies.map(m=>m.genre).filter(Boolean))].sort());
  opts('#fSeen','Any year',[...new Set(movies.map(m=>m.seenYear).filter(Boolean))].sort((a,b)=>b-a));
- let list=movies.filter(m=>(!g||m.genre===g)&&(!fy||String(m.seenYear)===fy)&&(!q||[m.title,m.original,m.director,m.genre,m.notes,m.year].join(' ').toLowerCase().includes(q)));
+ let list=movies.filter(m=>isType(m,curType)&&(!g||m.genre===g)&&(!fy||String(m.seenYear)===fy)&&(!q||[m.title,m.original,m.director,m.genre,m.notes,m.year].join(' ').toLowerCase().includes(q)));
  const by={seen:(a,b)=>(b.seenYear||0)-(a.seenYear||0)||(b.added||0)-(a.added||0),rating:(a,b)=>(b.rating||0)-(a.rating||0)||a.title.localeCompare(b.title),title:(a,b)=>a.title.localeCompare(b.title),year:(a,b)=>(b.year||0)-(a.year||0)};
  list.sort(by[s]);
+ $('#chips').innerHTML=TYPES.map(([k,l])=>{const n=movies.filter(m=>isType(m,k)).length;return (n||k==='all'||k===curType)?`<button class="chip${k===curType?' on':''}" data-t="${k}">${l}<span>${n}</span></button>`:''}).join('');
  $('#count').textContent=list.length===movies.length?'':`${list.length} of ${movies.length}`;
  const grid=$('#grid');
  if(!movies.length){grid.style.display='block';grid.innerHTML=visitor?'<div class="empty"><p>Loading…</p></div>':cfg.key?`<div class="empty"><h2>Your wall is empty</h2><p>Type the first film you remember in the box above and pick it from the list.</p></div>`:`<div class="empty"><h2>One-time setup</h2><p>To get posters automatically, connect a free TMDB key (takes about 5 minutes).</p><button class="btn pri" id="setup2">Set it up</button></div>`;}
@@ -345,6 +356,7 @@ $('#grid').addEventListener('click',e=>{
  if(e.target.closest('#setup2'))return openSettings();
  const c=e.target.closest('.card');if(c&&!visitor)openEdit(movies.find(m=>m.id===c.dataset.id));
 });
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;curType=b.dataset.t;history.replaceState(null,'',curType==='all'?location.pathname:'#'+curType);render()});
 ['#q','#fGenre','#fSeen','#sort'].forEach(s=>$(s).addEventListener('input',render));
 
 /* ---------- settings & backup ---------- */
@@ -386,9 +398,9 @@ async function fillMissing(){
    else{
     const tv=(await tmdb('/search/tv',{query:m.title})).results||[];
     hit=m.year?tv.find(x=>Math.abs(yr(x)-m.year)<=1):tv[0];
-    if(hit){const t=await tmdb('/tv/'+hit.id);d={tmdb:'tv'+t.id,title:t.name||'',original:t.original_name||'',year:yr(t)||null,genre:t.genres?.[0]?.name||'',director:(t.created_by||[]).map(c=>c.name).slice(0,2).join(', '),poster:t.poster_path||''}}
+    if(hit){const t=await tmdb('/tv/'+hit.id);d={types:typesFrom(t.genres,t.original_language,true),tmdb:'tv'+t.id,title:t.name||'',original:t.original_name||'',year:yr(t)||null,genre:t.genres?.[0]?.name||'',director:(t.created_by||[]).map(c=>c.name).slice(0,2).join(', '),poster:t.poster_path||''}}
    }
-   if(d)Object.assign(m,{...d,poster:d.poster||m.poster,title:d.title||m.title,year:m.year||d.year,genre:m.genre||d.genre,director:m.director||d.director});
+   if(d)Object.assign(m,{...d,types:m.types?.length?m.types:d.types,poster:d.poster||m.poster,title:d.title||m.title,year:m.year||d.year,genre:m.genre||d.genre,director:m.director||d.director});
   }catch(e){if(e.message==='badkey')break}
   if(n%10===0||n===todo.length){save();render();toast(`Fetching posters… ${n} of ${todo.length}`)}
  }
@@ -399,7 +411,7 @@ function merge(data){
   for(const x of data){if(!x||typeof x.title!=='string')continue;
    const key=m=>(m.kp?'kp'+m.kp:(m.tmdb||m.title.toLowerCase()+'|'+(m.year||'')))+'|'+(m.seenYear||'');
    if(movies.some(m=>key(m)===key(x)))continue;
-   movies.push({id:String(x.id||newId()),title:x.title.slice(0,200),original:String(x.original||''),year:+x.year||null,seenYear:+x.seenYear||null,genre:String(x.genre||''),director:String(x.director||''),poster:/^\/[\w.-]+$/.test(x.poster||'')?x.poster:'',tmdb:x.tmdb?String(x.tmdb):null,kp:+x.kp||null,rating:Math.min(10,Math.max(0,+x.rating||0)),notes:String(x.notes||''),added:+x.added||Date.now()});added++}
+   movies.push({id:String(x.id||newId()),title:x.title.slice(0,200),original:String(x.original||''),year:+x.year||null,seenYear:+x.seenYear||null,genre:String(x.genre||''),director:String(x.director||''),poster:/^\/[\w.-]+$/.test(x.poster||'')?x.poster:'',tmdb:x.tmdb?String(x.tmdb):null,kp:+x.kp||null,types:Array.isArray(x.types)?x.types.filter(t=>typeof t==='string').slice(0,5):[],rating:Math.min(10,Math.max(0,+x.rating||0)),notes:String(x.notes||''),added:+x.added||Date.now()});added++}
   return added;
 }
 
@@ -410,6 +422,9 @@ document.body.classList.toggle('visitor',visitor);
 render();
 fetch('films.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(data=>{
  if(!Array.isArray(data))data=[];
+ {const byKp=new Map(data.filter(x=>x&&x.kp).map(x=>[+x.kp,x]));let ch=0;
+  movies.forEach(m=>{const x=m.kp&&byKp.get(+m.kp);if(x&&Array.isArray(x.types)&&!(m.types&&m.types.length)){m.types=x.types.slice(0,5);ch++}});
+  if(ch&&!visitor){save();render()}}
  if(visitor){
   if(!data.length){visitor=false;document.body.classList.remove('visitor');render();return}
   movies=[];merge(data);render();
