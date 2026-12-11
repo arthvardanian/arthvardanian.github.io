@@ -432,6 +432,7 @@ fetch('films.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]).t
  if(!Array.isArray(data))data=[];
  {const byKp=new Map(data.filter(x=>x&&x.kp).map(x=>[+x.kp,x]));let ch=0;
   movies.forEach(m=>{const x=m.kp&&byKp.get(+m.kp);if(x&&Array.isArray(x.types)&&!(m.types&&m.types.length)){m.types=x.types.slice(0,5);ch++}if(x&&(+x.rev||0)>(+m.rev||0)){m.seenYear=+x.seenYear||null;m.rev=+x.rev;ch++}});
+  if(!visitor&&movies.length){const have=new Set(movies.map(m=>+m.kp).filter(Boolean));const add=data.filter(x=>x&&x.kp&&(+x.rev||0)>0&&!have.has(+x.kp));if(add.length){merge(add);ch++}}
   if(ch&&!visitor){save();render()}}
  if(visitor){
   if(!data.length){visitor=false;document.body.classList.remove('visitor');render();return}
