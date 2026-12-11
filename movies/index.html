@@ -210,6 +210,7 @@ const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.
 const IMG='https://image.tmdb.org/t/p/';
 let movies=store.get('films.v1',[]),cfg=store.get('films.cfg',{key:'',lang:'en-US'}),editing=null,rating=0,lastDeleted=null,toastT;
 const thisYear=new Date().getFullYear();
+movies.forEach(m=>{if(!m.kp&&/^kp\d+$/.test(m.id||''))m.kp=+m.id.slice(2)});
 const save=()=>store.set('films.v1',movies);
 const hue=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))%360;return h};
 
