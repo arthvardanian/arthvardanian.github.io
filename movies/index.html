@@ -413,7 +413,9 @@ fetch('films.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]).t
   movies=[];merge(data);render();
   document.querySelector('.sub').textContent=`${movies.length} films, with ratings and notes.`;
   $('#own').style.display='';
- }
+ }else if(!movies.length&&data.length){
+  merge(data);save();render();toast(`Loaded ${movies.length} films`);fillMissing();
+ }else fillMissing();
 });
 $('#ownBtn').addEventListener('click',()=>{visitor=false;document.body.classList.remove('visitor');store.set('films.owner',true);save();$('#own').style.display='none';document.querySelector('.sub').textContent='Type a title and the year you saw it. Poster and details fill in by themselves.';render();openSettings()});
 }
