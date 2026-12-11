@@ -301,12 +301,12 @@ $('#quick').addEventListener('submit',async e=>{
 async function addFrom(r){
  let info={tmdb:r.id,title:r.title,original:r.original_title,year:parseInt(r.release_date,10)||null,poster:r.poster_path||'',genre:'',director:''};
  addFilm(info,true);
- try{const d=await details(r.id);const m=movies.find(x=>x.tmdb===r.id&&x.id===lastAdded);if(m){Object.assign(m,d);save();render()}}catch(e){}
+ try{const d=await details(r.id);const m=movies.find(x=>x.id===lastAdded);if(m){Object.assign(m,d);save();render()}}catch(e){}
 }
 let lastAdded=null;
 function addFilm(info,fromTmdb){
  const sy=parseInt($('#qYear').value,10);store.set('films.qy',$('#qYear').value);
- if(info.tmdb&&movies.some(m=>m.tmdb===info.tmdb&&m.seenYear===(sy||null))){toast(`“${info.title}” is already on your wall`);reset();return}
+ if(info.tmdb&&movies.some(m=>String(m.tmdb)===String(info.tmdb)&&m.seenYear===(sy||null))){toast(`“${info.title}” is already on your wall`);reset();return}
  const m={id:newId(),title:info.title,original:info.original||'',year:info.year||null,seenYear:Number.isFinite(sy)?sy:null,genre:info.genre||'',director:info.director||'',poster:info.poster||'',tmdb:info.tmdb||null,rating:0,notes:'',added:Date.now()};
  movies.push(m);lastAdded=m.id;save();render();reset();
  lastDeleted=null;toast(`Added “${m.title}” — tap it to rate`);
@@ -373,14 +373,31 @@ $('#imp').addEventListener('change',async e=>{
 });
 async function fillMissing(){
  if(!cfg.key)return;
- for(const m of movies.filter(m=>!m.tmdb&&!m.tried)){m.tried=1;try{const r=await search(m.title);const hit=r.find(x=>m.year&&parseInt(x.release_date,10)===m.year)||r[0];if(hit){const d=await details(hit.id);Object.assign(m,{...d,title:d.title||m.title,year:m.year||d.year,genre:m.genre||d.genre,director:m.director||d.director})}}catch(e){}save();render()}
+ const todo=movies.filter(m=>!m.tmdb&&!m.tried);let n=0;
+ for(const m of todo){m.tried=1;n++;
+  try{
+   const yr=x=>parseInt(x.release_date||x.first_air_date,10);
+   let d=null;
+   const mv=await search(m.title);
+   let hit=m.year?mv.find(x=>Math.abs(yr(x)-m.year)<=1):mv[0];
+   if(hit)d=await details(hit.id);
+   else{
+    const tv=(await tmdb('/search/tv',{query:m.title})).results||[];
+    hit=m.year?tv.find(x=>Math.abs(yr(x)-m.year)<=1):tv[0];
+    if(hit){const t=await tmdb('/tv/'+hit.id);d={tmdb:'tv'+t.id,title:t.name||'',original:t.original_name||'',year:yr(t)||null,genre:t.genres?.[0]?.name||'',director:(t.created_by||[]).map(c=>c.name).slice(0,2).join(', '),poster:t.poster_path||''}}
+   }
+   if(d)Object.assign(m,{...d,title:d.title||m.title,year:m.year||d.year,genre:m.genre||d.genre,director:m.director||d.director});
+  }catch(e){if(e.message==='badkey')break}
+  if(n%10===0||n===todo.length){save();render();toast(`Fetching posters… ${n} of ${todo.length}`)}
+ }
+ save();render();
 }
 function merge(data){
   let added=0;
   for(const x of data){if(!x||typeof x.title!=='string')continue;
    const key=m=>(m.tmdb||m.title.toLowerCase())+'|'+(m.seenYear||'');
    if(movies.some(m=>key(m)===key(x)))continue;
-   movies.push({id:String(x.id||newId()),title:x.title.slice(0,200),original:String(x.original||''),year:+x.year||null,seenYear:+x.seenYear||null,genre:String(x.genre||''),director:String(x.director||''),poster:/^\/[\w.-]+$/.test(x.poster||'')?x.poster:'',tmdb:+x.tmdb||null,rating:Math.min(10,Math.max(0,+x.rating||0)),notes:String(x.notes||''),added:+x.added||Date.now()});added++}
+   movies.push({id:String(x.id||newId()),title:x.title.slice(0,200),original:String(x.original||''),year:+x.year||null,seenYear:+x.seenYear||null,genre:String(x.genre||''),director:String(x.director||''),poster:/^\/[\w.-]+$/.test(x.poster||'')?x.poster:'',tmdb:x.tmdb?String(x.tmdb):null,rating:Math.min(10,Math.max(0,+x.rating||0)),notes:String(x.notes||''),added:+x.added||Date.now()});added++}
   return added;
 }
 
