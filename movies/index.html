@@ -234,7 +234,8 @@ async function details(id){
 
 /* ---------- render ---------- */
 function posterHTML(m){
- if(m.poster)return `<div class="poster"><img src="${IMG}w342${esc(m.poster)}" alt="" loading="lazy">${m.rating?`<span class="badge">★ ${m.rating}</span>`:''}</div>`;
+ const src=m.poster?IMG+'w342'+m.poster:m.kp?'https://st.kp.yandex.net/images/film_iphone/iphone360_'+(+m.kp)+'.jpg':'';
+ if(src)return `<div class="poster" style="background:hsl(${hue(m.title)} 45% 30%)"><img src="${esc(src)}" alt="" loading="lazy" onerror="this.remove()">${m.rating?`<span class="badge">★ ${m.rating}</span>`:''}</div>`;
  const h=hue(m.title);
  return `<div class="poster gen" style="background:hsl(${h} 45% 30%);--band:hsl(${(h+40)%360} 75% 55% / .55)"><span class="disp">${esc(m.title)}</span><small>${esc(m.year||'')}</small>${m.rating?`<span class="badge">★ ${m.rating}</span>`:''}</div>`;
 }
@@ -386,7 +387,7 @@ async function fillMissing(){
     hit=m.year?tv.find(x=>Math.abs(yr(x)-m.year)<=1):tv[0];
     if(hit){const t=await tmdb('/tv/'+hit.id);d={tmdb:'tv'+t.id,title:t.name||'',original:t.original_name||'',year:yr(t)||null,genre:t.genres?.[0]?.name||'',director:(t.created_by||[]).map(c=>c.name).slice(0,2).join(', '),poster:t.poster_path||''}}
    }
-   if(d)Object.assign(m,{...d,title:d.title||m.title,year:m.year||d.year,genre:m.genre||d.genre,director:m.director||d.director});
+   if(d)Object.assign(m,{...d,poster:d.poster||m.poster,title:d.title||m.title,year:m.year||d.year,genre:m.genre||d.genre,director:m.director||d.director});
   }catch(e){if(e.message==='badkey')break}
   if(n%10===0||n===todo.length){save();render();toast(`Fetching posters… ${n} of ${todo.length}`)}
  }
@@ -395,9 +396,9 @@ async function fillMissing(){
 function merge(data){
   let added=0;
   for(const x of data){if(!x||typeof x.title!=='string')continue;
-   const key=m=>(m.tmdb||m.title.toLowerCase())+'|'+(m.seenYear||'');
+   const key=m=>(m.kp?'kp'+m.kp:(m.tmdb||m.title.toLowerCase()+'|'+(m.year||'')))+'|'+(m.seenYear||'');
    if(movies.some(m=>key(m)===key(x)))continue;
-   movies.push({id:String(x.id||newId()),title:x.title.slice(0,200),original:String(x.original||''),year:+x.year||null,seenYear:+x.seenYear||null,genre:String(x.genre||''),director:String(x.director||''),poster:/^\/[\w.-]+$/.test(x.poster||'')?x.poster:'',tmdb:x.tmdb?String(x.tmdb):null,rating:Math.min(10,Math.max(0,+x.rating||0)),notes:String(x.notes||''),added:+x.added||Date.now()});added++}
+   movies.push({id:String(x.id||newId()),title:x.title.slice(0,200),original:String(x.original||''),year:+x.year||null,seenYear:+x.seenYear||null,genre:String(x.genre||''),director:String(x.director||''),poster:/^\/[\w.-]+$/.test(x.poster||'')?x.poster:'',tmdb:x.tmdb?String(x.tmdb):null,kp:+x.kp||null,rating:Math.min(10,Math.max(0,+x.rating||0)),notes:String(x.notes||''),added:+x.added||Date.now()});added++}
   return added;
 }
 
