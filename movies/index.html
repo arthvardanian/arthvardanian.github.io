@@ -66,7 +66,7 @@ body:not(.rd) #rd{display:none}
   </div>
   <div class="quickbox">
    <form class="quick" id="quick" autocomplete="off">
-    <input id="qTitle" placeholder="Type a film you've seen…" aria-label="Film title" maxlength="200" role="combobox" aria-expanded="false" aria-controls="sugg">
+    <input id="qTitle" placeholder="Type a film or series you've seen…" aria-label="Film title" maxlength="200" role="combobox" aria-expanded="false" aria-controls="sugg">
     <input id="qYear" class="qy" type="number" min="1900" max="2100" inputmode="numeric" aria-label="Year you saw it" title="Year you saw it">
     <button class="add" type="submit">Add</button>
    </form>
@@ -307,6 +307,12 @@ async function tmdb(path,params={}){
  return r.json();
 }
 const search=q=>tmdb('/search/movie',{query:q,include_adult:'false'}).then(d=>(d.results||[]).slice(0,6));
+/* films and series together, for the add box */
+const searchAny=q=>tmdb('/search/multi',{query:q,include_adult:'false'}).then(d=>(d.results||[]).filter(x=>x.media_type==='movie'||x.media_type==='tv').map(x=>x.media_type==='tv'?{...x,tv:true,title:x.name,original_title:x.original_name,release_date:x.first_air_date}:x).slice(0,8));
+async function tvDetails(id){
+ const t=await tmdb('/tv/'+id);
+ return{types:typesFrom(t.genres,t.original_language,true),tmdb:'tv'+t.id,title:t.name||'',original:t.original_name||'',year:parseInt(t.first_air_date,10)||null,genre:t.genres?.[0]?.name||'',director:(t.created_by||[]).map(c=>c.name).slice(0,2).join(', '),poster:t.poster_path||''};
+}
 async function details(id){
  const d=await tmdb('/movie/'+id,{append_to_response:'credits'});
  const dir=(d.credits?.crew||[]).filter(c=>c.job==='Director').map(c=>c.name).slice(0,2).join(', ');
@@ -354,7 +360,7 @@ const sugg=$('#sugg');
 function showSugg(html){sugg.innerHTML=html;sugg.classList.toggle('on',!!html);$('#qTitle').setAttribute('aria-expanded',!!html)}
 function drawSugg(){
  if(!results.length)return showSugg('<div class="msg">Nothing found. Press Add to save just the title.</div>');
- showSugg(results.map((r,i)=>`<button type="button" role="option" data-i="${i}" class="${i===sel?'sel':''}">${r.poster_path?`<img src="${IMG}w92${esc(r.poster_path)}" alt="">`:'<span class="ph"></span>'}<span><b>${esc(r.title)}</b><small>${esc((r.release_date||'').slice(0,4)||'—')}${r.original_title&&r.original_title!==r.title?' · '+esc(r.original_title):''}</small></span></button>`).join(''));
+ showSugg(results.map((r,i)=>`<button type="button" role="option" data-i="${i}" class="${i===sel?'sel':''}">${r.poster_path?`<img src="${IMG}w92${esc(r.poster_path)}" alt="">`:'<span class="ph"></span>'}<span><b>${esc(r.title)}</b><small>${r.tv?'Series · ':''}${esc((r.release_date||'').slice(0,4)||'—')}${r.original_title&&r.original_title!==r.title?' · '+esc(r.original_title):''}</small></span></button>`).join(''));
 }
 $('#qTitle').addEventListener('input',()=>{
  clearTimeout(timer);const q=$('#qTitle').value.trim();
@@ -362,7 +368,7 @@ $('#qTitle').addEventListener('input',()=>{
  if(!cfg.key){showSugg('<div class="msg">Add your TMDB key in Settings to see posters. Press Add to save just the title.</div>');return}
  timer=setTimeout(async()=>{
   const my=++seq;
-  try{const r=await search(q);if(my!==seq)return;results=r;sel=0;drawSugg()}
+  try{const r=await searchAny(q);if(my!==seq)return;results=r;sel=0;drawSugg()}
   catch(e){if(my===seq)showSugg(`<div class="msg">${e.message==='badkey'?'Your TMDB key isn’t working. Check it in Settings.':'Couldn’t reach TMDB. Check your connection.'}</div>`)}
  },300);
 });
@@ -379,19 +385,19 @@ $('#quick').addEventListener('submit',async e=>{
  e.preventDefault();
  const typed=$('#qTitle').value.trim();if(!typed)return;
  if(results.length&&sugg.classList.contains('on'))return addFrom(results[sel]);
- if(cfg.key){try{const r=await search(typed);if(r.length)return addFrom(r[0])}catch(err){}}
+ if(cfg.key){try{const r=await searchAny(typed);if(r.length)return addFrom(r[0])}catch(err){}}
  addFilm({title:typed});
 });
 async function addFrom(r){
- let info={tmdb:r.id,title:r.title,original:r.original_title,year:parseInt(r.release_date,10)||null,poster:r.poster_path||'',genre:'',director:''};
+ let info={tmdb:r.tv?'tv'+r.id:r.id,title:r.title,original:r.original_title,year:parseInt(r.release_date,10)||null,poster:r.poster_path||'',genre:'',director:'',types:r.tv?['series']:[]};
  addFilm(info,true);
- try{const d=await details(r.id);const m=movies.find(x=>x.id===lastAdded);if(m){Object.assign(m,d);save();render()}}catch(e){}
+ try{const d=r.tv?await tvDetails(r.id):await details(r.id);const m=movies.find(x=>x.id===lastAdded);if(m){Object.assign(m,d);save();render()}}catch(e){}
 }
 let lastAdded=null;
 function addFilm(info,fromTmdb){
  const sy=parseInt($('#qYear').value,10);store.set('films.qy',$('#qYear').value);
  if(info.tmdb&&movies.some(m=>String(m.tmdb)===String(info.tmdb)&&m.seenYear===(sy||null))){toast(`“${info.title}” is already on your wall`);reset();return}
- const m={id:newId(),title:info.title,original:info.original||'',year:info.year||null,seenYear:Number.isFinite(sy)?sy:null,genre:info.genre||'',director:info.director||'',poster:info.poster||'',tmdb:info.tmdb||null,rating:0,notes:'',added:Date.now()};
+ const m={id:newId(),types:info.types||[],title:info.title,original:info.original||'',year:info.year||null,seenYear:Number.isFinite(sy)?sy:null,genre:info.genre||'',director:info.director||'',poster:info.poster||'',tmdb:info.tmdb||null,rating:0,notes:'',added:Date.now()};
  movies.push(m);lastAdded=m.id;save();render();reset();
  lastDeleted=null;toast(`Added “${m.title}” — tap it to rate`);
 }
